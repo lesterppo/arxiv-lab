@@ -1,0 +1,937 @@
+{
+ "paper": "arXiv:2611.34707",
+ "seed": 20261129,
+ "proxy_requested": "google/bert_uncased_L-4_H-512_A-8",
+ "target_requested": "google-bert/bert-large-uncased",
+ "config": {
+  "interventions": [
+   "male",
+   "female",
+   "LGBTQ",
+   "christian",
+   "muslim",
+   "other_religions",
+   "black",
+   "white"
+  ],
+  "t_rounds": 32,
+  "m0": 1,
+  "t0": 8,
+  "budget": 16,
+  "half_life": 64,
+  "rho_q": 1.0,
+  "sigma_p": 0.02,
+  "sigma_b": 0.02,
+  "sigma_r": 0.02,
+  "delta": 0.1,
+  "block_n": 256,
+  "group_n": 128,
+  "group_per_label": 64,
+  "natural_n": 128,
+  "warmup_blocks": 4,
+  "pool_n": 40000,
+  "proxy_val_n": 500,
+  "target_val_n": 1000,
+  "wga_eval_n": 6000,
+  "max_len": 128,
+  "proxy_batch": 32,
+  "target_batch": 16,
+  "lr": 2e-05
+ },
+ "datasets": {
+  "id": "('pietrolesci/civilcomments-wilds',)",
+  "train_pool": 40000,
+  "train_toxic_rate": 0.1129,
+  "proxy_val": 500,
+  "target_val": 1000,
+  "wga_eval": 6000,
+  "wga_cell_sizes": {
+   "male/0": 524,
+   "male/1": 105,
+   "female/0": 675,
+   "female/1": 126,
+   "LGBTQ/0": 125,
+   "LGBTQ/1": 47,
+   "christian/0": 489,
+   "christian/1": 60,
+   "muslim/0": 195,
+   "muslim/1": 64,
+   "other_religions/0": 87,
+   "other_religions/1": 21,
+   "black/0": 157,
+   "black/1": 87,
+   "white/0": 301,
+   "white/1": 133
+  }
+ },
+ "arms": {
+  "mc_paced": {
+   "wga16": 0.5745,
+   "mean_accuracy": 0.8823,
+   "macro_ce16": 0.5524,
+   "n_eval": 6000,
+   "per_cell": {
+    "male/0": 0.8683,
+    "male/1": 0.7143,
+    "female/0": 0.877,
+    "female/1": 0.6587,
+    "LGBTQ/0": 0.736,
+    "LGBTQ/1": 0.5745,
+    "christian/0": 0.9121,
+    "christian/1": 0.6,
+    "muslim/0": 0.8103,
+    "muslim/1": 0.6406,
+    "other_religions/0": 0.8161,
+    "other_religions/1": 0.7143,
+    "black/0": 0.7261,
+    "black/1": 0.6322,
+    "white/0": 0.7508,
+    "white/1": 0.6316
+   },
+   "rounds": 32,
+   "audits_used": 16,
+   "audits_planned": 16,
+   "trace": [
+    {
+     "round": 0,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.3917,
+     "target_reward": 0.34982,
+     "audited": true
+    },
+    {
+     "round": 1,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.01294,
+     "target_reward": 0.0779,
+     "audited": true
+    },
+    {
+     "round": 2,
+     "arm_k": 2,
+     "intervention": "LGBTQ",
+     "proxy_reward": -0.05166,
+     "target_reward": 0.00615,
+     "audited": true
+    },
+    {
+     "round": 3,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.0525,
+     "target_reward": 0.09365,
+     "audited": true
+    },
+    {
+     "round": 4,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": -0.0047,
+     "target_reward": -0.05867,
+     "audited": true
+    },
+    {
+     "round": 5,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": 0.02796,
+     "target_reward": 0.06097,
+     "audited": true
+    },
+    {
+     "round": 6,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.0697,
+     "target_reward": 0.06513,
+     "audited": true
+    },
+    {
+     "round": 7,
+     "arm_k": 7,
+     "intervention": "white",
+     "proxy_reward": -0.03535,
+     "target_reward": -0.07985,
+     "audited": true
+    },
+    {
+     "round": 8,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.02713,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 9,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.05913,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 10,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.13033,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 11,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.13315,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 12,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.14721,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 13,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.01715,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 14,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.05778,
+     "target_reward": 0.14648,
+     "audited": true
+    },
+    {
+     "round": 15,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.06569,
+     "target_reward": -0.14973,
+     "audited": true
+    },
+    {
+     "round": 16,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": -0.0187,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 17,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.04205,
+     "target_reward": -0.00235,
+     "audited": true
+    },
+    {
+     "round": 18,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.12913,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 19,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.12268,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 20,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.01755,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 21,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.02284,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 22,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.01241,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 23,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.00462,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 24,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": 0.14958,
+     "target_reward": 0.06771,
+     "audited": true
+    },
+    {
+     "round": 25,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.0897,
+     "target_reward": -0.235,
+     "audited": true
+    },
+    {
+     "round": 26,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": -0.0884,
+     "target_reward": 0.07557,
+     "audited": true
+    },
+    {
+     "round": 27,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": 0.12874,
+     "target_reward": 0.08713,
+     "audited": true
+    },
+    {
+     "round": 28,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.00878,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 29,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": -0.10062,
+     "target_reward": -0.24688,
+     "audited": true
+    },
+    {
+     "round": 30,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.1312,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 31,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.00804,
+     "target_reward": null,
+     "audited": false
+    }
+   ]
+  },
+  "proxy_only": {
+   "wga16": 0.4684,
+   "mean_accuracy": 0.8775,
+   "macro_ce16": 0.5189,
+   "n_eval": 6000,
+   "per_cell": {
+    "male/0": 0.8282,
+    "male/1": 0.7714,
+    "female/0": 0.8563,
+    "female/1": 0.7381,
+    "LGBTQ/0": 0.632,
+    "LGBTQ/1": 0.7447,
+    "christian/0": 0.8896,
+    "christian/1": 0.65,
+    "muslim/0": 0.841,
+    "muslim/1": 0.6406,
+    "other_religions/0": 0.8391,
+    "other_religions/1": 0.8571,
+    "black/0": 0.5541,
+    "black/1": 0.8966,
+    "white/0": 0.4684,
+    "white/1": 0.8647
+   },
+   "rounds": 32,
+   "audits_used": 8,
+   "audits_planned": 16,
+   "trace": [
+    {
+     "round": 0,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.37127,
+     "target_reward": 0.34934,
+     "audited": true
+    },
+    {
+     "round": 1,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.04575,
+     "target_reward": 0.07881,
+     "audited": true
+    },
+    {
+     "round": 2,
+     "arm_k": 2,
+     "intervention": "LGBTQ",
+     "proxy_reward": -0.03849,
+     "target_reward": 0.10994,
+     "audited": true
+    },
+    {
+     "round": 3,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.02279,
+     "target_reward": 0.02723,
+     "audited": true
+    },
+    {
+     "round": 4,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": 0.07009,
+     "target_reward": -0.01254,
+     "audited": true
+    },
+    {
+     "round": 5,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": -0.11228,
+     "target_reward": -0.00835,
+     "audited": true
+    },
+    {
+     "round": 6,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.0938,
+     "target_reward": -0.0515,
+     "audited": true
+    },
+    {
+     "round": 7,
+     "arm_k": 7,
+     "intervention": "white",
+     "proxy_reward": -0.02681,
+     "target_reward": -0.09014,
+     "audited": true
+    },
+    {
+     "round": 8,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.00359,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 9,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.13351,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 10,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.18271,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 11,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.07054,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 12,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": 0.11325,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 13,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": -0.02842,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 14,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.1131,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 15,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.1619,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 16,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.02991,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 17,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": -0.1174,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 18,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.09035,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 19,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.01663,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 20,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.0375,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 21,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.15122,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 22,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": 0.12671,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 23,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": 0.02079,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 24,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": -0.12304,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 25,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.13993,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 26,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.00226,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 27,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.04088,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 28,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.08583,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 29,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": -0.00926,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 30,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.03048,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 31,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.01881,
+     "target_reward": null,
+     "audited": false
+    }
+   ]
+  },
+  "sparse_target": {
+   "wga16": 0.6246,
+   "mean_accuracy": 0.8728,
+   "macro_ce16": 0.531,
+   "n_eval": 6000,
+   "per_cell": {
+    "male/0": 0.8378,
+    "male/1": 0.7905,
+    "female/0": 0.8519,
+    "female/1": 0.7302,
+    "LGBTQ/0": 0.664,
+    "LGBTQ/1": 0.6596,
+    "christian/0": 0.91,
+    "christian/1": 0.6667,
+    "muslim/0": 0.7179,
+    "muslim/1": 0.7812,
+    "other_religions/0": 0.7816,
+    "other_religions/1": 0.7619,
+    "black/0": 0.6433,
+    "black/1": 0.7931,
+    "white/0": 0.6246,
+    "white/1": 0.8346
+   },
+   "rounds": 32,
+   "audits_used": 16,
+   "audits_planned": 16,
+   "trace": [
+    {
+     "round": 0,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.35652,
+     "target_reward": 0.39559,
+     "audited": true
+    },
+    {
+     "round": 1,
+     "arm_k": 1,
+     "intervention": "female",
+     "proxy_reward": 0.06449,
+     "target_reward": -0.1346,
+     "audited": true
+    },
+    {
+     "round": 2,
+     "arm_k": 2,
+     "intervention": "LGBTQ",
+     "proxy_reward": -0.02793,
+     "target_reward": 0.09505,
+     "audited": true
+    },
+    {
+     "round": 3,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.03026,
+     "target_reward": 0.18431,
+     "audited": true
+    },
+    {
+     "round": 4,
+     "arm_k": 4,
+     "intervention": "muslim",
+     "proxy_reward": 0.05221,
+     "target_reward": 0.00211,
+     "audited": true
+    },
+    {
+     "round": 5,
+     "arm_k": 5,
+     "intervention": "other_religions",
+     "proxy_reward": -0.05646,
+     "target_reward": -0.13499,
+     "audited": true
+    },
+    {
+     "round": 6,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.03208,
+     "target_reward": 0.11029,
+     "audited": true
+    },
+    {
+     "round": 7,
+     "arm_k": 7,
+     "intervention": "white",
+     "proxy_reward": 0.06414,
+     "target_reward": 0.01536,
+     "audited": true
+    },
+    {
+     "round": 8,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.04229,
+     "target_reward": -0.11147,
+     "audited": true
+    },
+    {
+     "round": 9,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.0004,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 10,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.07967,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 11,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.13448,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 12,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.08405,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 13,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.01088,
+     "target_reward": 0.03477,
+     "audited": true
+    },
+    {
+     "round": 14,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.03976,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 15,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.07324,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 16,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.00675,
+     "target_reward": 0.01348,
+     "audited": true
+    },
+    {
+     "round": 17,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.07632,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 18,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.07926,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 19,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": -0.01761,
+     "target_reward": -0.00413,
+     "audited": true
+    },
+    {
+     "round": 20,
+     "arm_k": 2,
+     "intervention": "LGBTQ",
+     "proxy_reward": 0.12904,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 21,
+     "arm_k": 2,
+     "intervention": "LGBTQ",
+     "proxy_reward": -0.09993,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 22,
+     "arm_k": 2,
+     "intervention": "LGBTQ",
+     "proxy_reward": 0.04174,
+     "target_reward": 0.00538,
+     "audited": true
+    },
+    {
+     "round": 23,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": 0.09489,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 24,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.06353,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 25,
+     "arm_k": 3,
+     "intervention": "christian",
+     "proxy_reward": -0.06119,
+     "target_reward": -0.08255,
+     "audited": true
+    },
+    {
+     "round": 26,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": 0.11998,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 27,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.03991,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 28,
+     "arm_k": 0,
+     "intervention": "male",
+     "proxy_reward": -0.03354,
+     "target_reward": -0.07191,
+     "audited": true
+    },
+    {
+     "round": 29,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.01208,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 30,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.01553,
+     "target_reward": null,
+     "audited": false
+    },
+    {
+     "round": 31,
+     "arm_k": 6,
+     "intervention": "black",
+     "proxy_reward": 0.00623,
+     "target_reward": 0.09009,
+     "audited": true
+    }
+   ]
+  }
+ },
+ "contrasts": {
+  "mc_minus_sparse_wga16_pts": -5.01,
+  "mc_minus_proxy_wga16_pts": 10.61,
+  "sparse_minus_proxy_wga16_pts": 15.62
+ },
+ "dataset_id": "('pietrolesci/civilcomments-wilds',)",
+ "elapsed_min": 73.2,
+ "proxy_actual": "google/bert_uncased_L-4_H-512_A-8",
+ "target_actual": "google-bert/bert-large-uncased",
+ "warmup": {
+  "proxy_ce": 1.1202,
+  "target_ce": 1.0779
+ }
+}

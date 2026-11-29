@@ -1,0 +1,15 @@
+{
+  "session": "bandits-1129b",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/tools/arxiv-lab/sessions/2026-11-29-2611.34707-mismatch-bandits/bandits_metrics.csv",
+    "/home/hatch/workspace/tools/arxiv-lab/sessions/2026-11-29-2611.34707-mismatch-bandits/bandits_results.json"
+  ],
+  "pid": "748",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-usw1b0-71vs7wtcuhjg",
+  "log_tail": "  \"id\": \"('pietrolesci/civilcomments-wilds',)\",\n  \"train_pool\": 40000,\n  \"train_toxic_rate\": 0.1129,\n  \"proxy_val\": 500,\n  \"target_val\": 1000,\n  \"wga_eval\": 6000,\n  \"wga_cell_sizes\": {\n   \"male/0\": 524,\n   \"male/1\": 105,\n   \"female/0\": 675,\n   \"female/1\": 126,\n   \"LGBTQ/0\": 125,\n   \"LGBTQ/1\": 47,\n   \"christian/0\": 489,\n   \"christian/1\": 60,\n   \"muslim/0\": 195,\n   \"muslim/1\": 64,\n   \"other_religions/0\": 87,\n   \"other_religions/1\": 21,\n   \"black/0\": 157,\n   \"black/1\": 87,\n   \"white/0\": 301,\n   \"white/1\": 133\n  }\n },\n \"contrasts\": {\n  \"mc_minus_sparse_wga16_pts\": -5.01,\n  \"mc_minus_proxy_wga16_pts\": 10.61,\n  \"sparse_minus_proxy_wga16_pts\": 15.62\n },\n \"dataset_id\": \"('pietrolesci/civilcomments-wilds',)\",\n \"elapsed_min\": 73.2,\n \"proxy_actual\": \"google/bert_uncased_L-4_H-512_A-8\",\n \"target_actual\": \"google-bert/bert-large-uncased\",\n \"warmup\": {\n  \"proxy_ce\": 1.1202,\n  \"target_ce\": 1.0779\n }\n}\nBANDITS_DONE\n"
+}

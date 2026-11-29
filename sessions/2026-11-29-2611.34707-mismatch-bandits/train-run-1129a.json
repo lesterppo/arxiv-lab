@@ -1,0 +1,15 @@
+{
+  "session": "bandits-1129",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/tools/arxiv-lab/sessions/2026-11-29-2611.34707-mismatch-bandits/bandits_metrics.csv",
+    "/home/hatch/workspace/tools/arxiv-lab/sessions/2026-11-29-2611.34707-mismatch-bandits/bandits_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ass1c2-38niv2uit6x1p",
+  "pid": "671",
+  "log_tail": "$ pip install -q 'transformers==5.20.2' datasets accelerate\nCUDA: Tesla T4 14.6 GiB\nproxy=google/bert_uncased_L-4_H-512_A-8 target=google-bert/bert-large-uncased\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\ncivil load ('civil_comments',) failed: HfUriError: Invalid HF URI 'hf://datasets/civil_comments@f2970eb3a55777454c94069077cc8d9b5866312d/.huggingface.yaml'. Repository id must be 'namespace/name', got 'civil_comments'.\ncivil load ('SetFit/civil_comments',) failed: DatasetNotFoundError: Dataset 'SetFit/civil_comments' doesn't exist on the Hub or cannot be accessed.\ncivil load ('wilds', 'civilcomments') failed: DatasetNotFoundError: Dataset 'wilds' doesn't exist on the Hub or cannot be accessed.\nNO DATASET LOADED -- recording BLOCKED and exiting\nBANDITS_DONE\n"
+}

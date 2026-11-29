@@ -1,0 +1,93 @@
+{
+ "paper": "arXiv:2611.33822",
+ "seed": 20261129,
+ "n_tasks": 200,
+ "methods": {
+  "metadecomp": {
+   "success_rate": 0.89,
+   "mean_tokens": 1664.8,
+   "mean_steps": 4.89,
+   "n": 200
+  },
+  "react": {
+   "success_rate": 0.815,
+   "mean_tokens": 3630.1,
+   "mean_steps": 5.655,
+   "n": 200
+  },
+  "cached_plan": {
+   "success_rate": 0.54,
+   "mean_tokens": 1336.4,
+   "mean_steps": 4.47,
+   "n": 200
+  },
+  "fixed_schema": {
+   "success_rate": 0.815,
+   "mean_tokens": 2262.1,
+   "mean_steps": 5.305,
+   "n": 200
+  },
+  "no_reprojection": {
+   "success_rate": 0.795,
+   "mean_tokens": 1921.7,
+   "mean_steps": 5.335,
+   "n": 200
+  },
+  "no_links": {
+   "success_rate": 0.76,
+   "mean_tokens": 4361.9,
+   "mean_steps": 5.645,
+   "n": 200
+  },
+  "no_refinement": {
+   "success_rate": 0.855,
+   "mean_tokens": 1740.8,
+   "mean_steps": 5.365,
+   "n": 200
+  }
+ },
+ "memory": {
+  "schema_fields": [
+   "found",
+   "possessed",
+   "placed",
+   "clean",
+   "grime"
+  ],
+  "expansions": [
+   "clean",
+   "grime"
+  ],
+  "n_methods": 45,
+  "n_states": 40,
+  "fixed_schema_fields": [
+   "found",
+   "possessed",
+   "placed"
+  ],
+  "noreproj_methods": 39
+ },
+ "transfer": {
+  "high": {
+   "visible": 0.94,
+   "hidden": 0.8533333333333334,
+   "delta_pp": 8.666666666666655,
+   "visible_tokens": 1711.2,
+   "hidden_tokens": 1435.2
+  },
+  "partial": {
+   "visible": 0.6066666666666667,
+   "hidden": 0.6466666666666666,
+   "delta_pp": -3.9999999999999925,
+   "visible_tokens": 2527.733333333333,
+   "hidden_tokens": 1676.8
+  },
+  "low": {
+   "visible": 0.3466666666666667,
+   "hidden": 0.3,
+   "delta_pp": 4.666666666666669,
+   "visible_tokens": 2334.5333333333333,
+   "hidden_tokens": 1738.4
+  }
+ }
+}
