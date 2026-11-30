@@ -1,0 +1,175 @@
+heldout-engine notify-late:0 success=True calls=1
+heldout-engine notify-late:1 success=True calls=1
+heldout-engine notify-late:2 success=True calls=1
+heldout-engine notify-late:3 success=True calls=1
+heldout-engine notify-late:4 success=True calls=1
+heldout-engine notify-late:5 success=True calls=1
+SUMMARY {
+ "move-alarm": {
+  "agent": {
+   "n": 6,
+   "success_rate": 1.0,
+   "mean_model_calls": 2.1666666666666665,
+   "mean_tokens": 1231.0,
+   "mean_seconds": 4.116666666666666
+  },
+  "engine": {
+   "n": 6,
+   "success_rate": 1.0,
+   "mean_model_calls": 0.0,
+   "mean_tokens": 0.0,
+   "mean_seconds": 0.0
+  },
+  "workflow": {
+   "family": "move-alarm",
+   "source_traces": 2,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "move_event",
+     "bindings": {
+      "event_id": [
+       "param",
+       "event_id"
+      ],
+      "new_start": [
+       "param_time_add_param",
+       "start",
+       "delta_min"
+      ]
+     }
+    }
+   ]
+  },
+  "compile_notes": {
+   "compiled_from": 2,
+   "dropped_skeleton": 1,
+   "dropped_uncompilable": 0
+  },
+  "call_reduction": null,
+  "token_reduction": null
+ },
+ "reschedule": {
+  "agent": {
+   "n": 6,
+   "success_rate": 1.0,
+   "mean_model_calls": 3.0,
+   "mean_tokens": 2536.8333333333335,
+   "mean_seconds": 13.833333333333334
+  },
+  "engine": {
+   "n": 6,
+   "success_rate": 1.0,
+   "mean_model_calls": 1.0,
+   "mean_tokens": 205.16666666666666,
+   "mean_seconds": 1.5333333333333332
+  },
+  "workflow": {
+   "family": "reschedule",
+   "source_traces": 2,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "find_free_slots",
+     "bindings": {
+      "day": [
+       "const",
+       "2026-12-01"
+      ],
+      "after": [
+       "param",
+       "after"
+      ],
+      "duration_min": [
+       "param",
+       "duration_min"
+      ],
+      "n": [
+       "const",
+       5
+      ]
+     }
+    },
+    {
+     "kind": "DECIDE",
+     "tool": "move_event",
+     "bindings": {
+      "event_id": [
+       "param",
+       "event_id"
+      ],
+      "new_start": [
+       "decide",
+       0,
+       null
+      ]
+     }
+    }
+   ]
+  },
+  "compile_notes": {
+   "compiled_from": 2,
+   "dropped_skeleton": 1,
+   "dropped_uncompilable": 0
+  },
+  "call_reduction": 3.0,
+  "token_reduction": 12.364744110479286
+ },
+ "notify-late": {
+  "agent": {
+   "n": 6,
+   "success_rate": 1.0,
+   "mean_model_calls": 2.6666666666666665,
+   "mean_tokens": 1305.8333333333333,
+   "mean_seconds": 6.3999999999999995
+  },
+  "engine": {
+   "n": 6,
+   "success_rate": 1.0,
+   "mean_model_calls": 1.0,
+   "mean_tokens": 280.1666666666667,
+   "mean_seconds": 2.2333333333333334
+  },
+  "workflow": {
+   "family": "notify-late",
+   "source_traces": 3,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "get_contact",
+     "bindings": {
+      "name": [
+       "param",
+       "recipient"
+      ]
+     }
+    },
+    {
+     "kind": "GENERATE",
+     "tool": "send_message",
+     "bindings": {
+      "recipient": [
+       "result_field",
+       0,
+       [
+        "contact",
+        "phone"
+       ]
+      ],
+      "text": [
+       "generate",
+       null
+      ]
+     }
+    }
+   ]
+  },
+  "compile_notes": {
+   "compiled_from": 3,
+   "dropped_skeleton": 0,
+   "dropped_uncompilable": 0
+  },
+  "call_reduction": 2.6666666666666665,
+  "token_reduction": 4.660916121356335
+ }
+}
