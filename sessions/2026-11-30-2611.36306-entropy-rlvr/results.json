@@ -1,0 +1,58 @@
+{
+  "paper": "2611.36306",
+  "seed": 20261130,
+  "tiers_tried": [
+    {
+      "tier": "qwen3.5-9b",
+      "model": "Qwen/Qwen3.5-9B",
+      "probe_ok": true,
+      "probe_secs": 1.4959235191345215
+    }
+  ],
+  "arms": {
+    "A-vanilla": {
+      "arm": "A-vanilla",
+      "model": "Qwen/Qwen3.5-9B",
+      "gated": false,
+      "steps_done": 5,
+      "stop_reason": "slow steps (mean last-5 243s > 90s)",
+      "final_eval_acc": 0.67,
+      "final_eval_correct": 67,
+      "final_eval_n": 100,
+      "mean_entropy_first5": 0.69378,
+      "mean_entropy_last5": 0.69378,
+      "max_entropy": 0.7603,
+      "mean_reward_first5": 0.475,
+      "mean_reward_last5": 0.475,
+      "mean_delta_H_hat": -6.6e-06,
+      "max_delta_H_hat": 7e-06,
+      "gate_fires": 0,
+      "tau": null,
+      "mean_step_time_s": 243.32407021522522
+    },
+    "B-gated": {
+      "arm": "B-gated",
+      "model": "Qwen/Qwen3.5-9B",
+      "gated": true,
+      "steps_done": 5,
+      "stop_reason": "slow steps (mean last-5 173s > 90s)",
+      "final_eval_acc": 0.63,
+      "final_eval_correct": 63,
+      "final_eval_n": 100,
+      "mean_entropy_first5": 0.61968,
+      "mean_entropy_last5": 0.61968,
+      "max_entropy": 0.8458,
+      "mean_reward_first5": 0.35,
+      "mean_reward_last5": 0.35,
+      "mean_delta_H_hat": 8e-07,
+      "max_delta_H_hat": 3e-06,
+      "gate_fires": 0,
+      "tau": 0.0001,
+      "mean_step_time_s": 172.98180541992187
+    }
+  },
+  "verdict": "PARTIAL",
+  "elapsed_s": 6022.875789880753,
+  "verdict_note": "Entropy tracking works (per-step entropy + dH_hat logged for both arms) but neither arm collapsed in this short run (5 steps/arm, 1 seed, 200 prompts); the stabilization claim is untested at this scale. Resume: extend steps/data with this driver (raise STEPS) and rerun.",
+  "resume": "Both arms staged in this session. Resume/extend: rerun colab_entropy_rlvr.py with STEPS raised; metrics CSV appends per run (rename /content/entropy_rlvr_metrics.csv first to keep runs separate)."
+}
