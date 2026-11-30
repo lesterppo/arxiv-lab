@@ -1,0 +1,16 @@
+{
+  "session": "entropy-rlvr-1130",
+  "account": "cyc236ha",
+  "gpu": "T4",
+  "log": "/content/entropy_rlvr_driver.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1130-entropy-rlvr-out/entropy_rlvr_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1130-entropy-rlvr-out/entropy_rlvr_results.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1130-entropy-rlvr-out/entropy_rlvr_progress.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-usw4b0-11k9vyf0biofb",
+  "pid": "483",
+  "log_tail": "rams, VRAM 7.12 GB allocated\n[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[  564.6s] probe forward+backward: 1.4s (loss 0.5470)\n[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[ 1181.1s] [baseline] frozen base held-out acc 0.000 (0/50)\n[ 1181.1s] [A-vanilla] eos_token_ids for generation: [248046, 248044]\n[ 1181.1s] arm A FAILED: TypeError: GRPOConfig.__init__() got an unexpected keyword argument 'warmup_ratio'\nTraceback (most recent call last):\n  File \"/content/colab_entropy_rlvr.py\", line 686, in main\n    sum_a = run_arm(base_model, tok, tier, model_id, \"A-vanilla\", False, STEPS,\n                    MAX_COMPLETION, train_prompts, train_golds,\n                    eval_prompts, eval_golds, prompt_to_gold)\n  File \"/content/colab_entropy_rlvr.py\", line 525, in run_arm\n    grpo_cfg = GRPOConfig(\n        output_dir=f\"/content/grpo_out_{arm_name}\",\n    ...<26 lines>...\n        generation_kwargs={\"eos_token_id\": eos_ids},\n    )\nTypeError: GRPOConfig.__init__() got an unexpected keyword argument 'warmup_ratio'\n[ 1181.1s] arm A failed \u2014 tier blocked, stopping (no arm B on a broken tier)\n[ 1181.1s] verdict: BLOCKED \u2014 \n[ 1181.1s] total elapsed 19.7 min\nTRAIN_DONE\n"
+}
