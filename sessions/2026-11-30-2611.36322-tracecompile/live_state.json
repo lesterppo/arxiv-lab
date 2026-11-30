@@ -1,0 +1,2381 @@
+{
+ "train": {
+  "move-alarm:0": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 30
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "07:30"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:30",
+       "end": "07:35",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 1097,
+   "seconds": 5.5,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm1\", \"new_start\": \"07:30\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:1": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 45
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "07:15"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "07:15",
+       "end": "07:20",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 913,
+   "seconds": 3.8,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm2\", \"new_start\": \"07:15\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:2": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 15
+   },
+   "steps": [
+    {
+     "tool": "list_events",
+     "args": {
+      "day": "2026-12-01"
+     },
+     "result": [
+      {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "06:30",
+       "end": "06:35",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      },
+      {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:00",
+       "end": "07:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      },
+      {
+       "id": "ev001",
+       "title": "Team standup",
+       "day": "2026-12-01",
+       "start": "09:00",
+       "end": "09:30",
+       "duration_min": 30,
+       "participants": [
+        "Ana"
+       ],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev002",
+       "title": "Design review",
+       "day": "2026-12-01",
+       "start": "10:30",
+       "end": "11:30",
+       "duration_min": 60,
+       "participants": [
+        "Bo",
+        "Cy"
+       ],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "12:00",
+       "end": "13:00",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev004",
+       "title": "Dentist",
+       "day": "2026-12-01",
+       "start": "15:00",
+       "end": "15:45",
+       "duration_min": 45,
+       "participants": [],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev005",
+       "title": "Focus block",
+       "day": "2026-12-01",
+       "start": "16:00",
+       "end": "18:00",
+       "duration_min": 120,
+       "participants": [],
+       "kind": "meeting"
+      }
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "07:15"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:15",
+       "end": "07:20",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 2490,
+   "seconds": 6.4,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"list_events\", \"args\": {\"day\": \"2026-12-01\"}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm1\", \"new_start\": \"07:15\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:0": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "after": "09:00",
+    "duration_min": 60,
+    "prefer": "11:00"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "09:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "09:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "18:00"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev002",
+      "new_start": "09:30"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev002",
+       "title": "Design review",
+       "day": "2026-12-01",
+       "start": "09:30",
+       "end": "10:30",
+       "duration_min": 60,
+       "participants": [
+        "Bo",
+        "Cy"
+       ],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 2231,
+   "seconds": 13.3,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"09:00\", \"duration_min\": 60, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev002\", \"new_start\": \"09:30\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:1": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev004",
+    "day": "2026-12-01",
+    "after": "13:00",
+    "duration_min": 45,
+    "prefer": "14:00"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "13:00",
+      "duration_min": 45,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "18:00",
+      "18:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev004",
+      "new_start": "14:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev004",
+       "title": "Dentist",
+       "day": "2026-12-01",
+       "start": "14:00",
+       "end": "14:45",
+       "duration_min": 45,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1923,
+   "seconds": 7.1,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"13:00\", \"duration_min\": 45, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev004\", \"new_start\": \"14:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:2": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "after": "08:00",
+    "duration_min": 30,
+    "prefer": "17:00"
+   },
+   "steps": [
+    {
+     "tool": "list_events",
+     "args": {
+      "day": "2026-12-01"
+     },
+     "result": [
+      {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "06:30",
+       "end": "06:35",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      },
+      {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:00",
+       "end": "07:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      },
+      {
+       "id": "ev001",
+       "title": "Team standup",
+       "day": "2026-12-01",
+       "start": "09:00",
+       "end": "09:30",
+       "duration_min": 30,
+       "participants": [
+        "Ana"
+       ],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev002",
+       "title": "Design review",
+       "day": "2026-12-01",
+       "start": "10:30",
+       "end": "11:30",
+       "duration_min": 60,
+       "participants": [
+        "Bo",
+        "Cy"
+       ],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "12:00",
+       "end": "13:00",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev004",
+       "title": "Dentist",
+       "day": "2026-12-01",
+       "start": "15:00",
+       "end": "15:45",
+       "duration_min": 45,
+       "participants": [],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev005",
+       "title": "Focus block",
+       "day": "2026-12-01",
+       "start": "16:00",
+       "end": "18:00",
+       "duration_min": 120,
+       "participants": [],
+       "kind": "meeting"
+      }
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev001",
+      "new_start": "18:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev001",
+       "title": "Team standup",
+       "day": "2026-12-01",
+       "start": "18:00",
+       "end": "18:30",
+       "duration_min": 30,
+       "participants": [
+        "Ana"
+       ],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 4203,
+   "seconds": 21.0,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"list_events\", \"args\": {\"day\": \"2026-12-01\"}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev001\", \"new_start\": \"18:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:0": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 15
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 15 minutes late to meeting ev001 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1434,
+   "seconds": 5.9,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Ana\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+100\", \"text\": \"I will be 15 minutes late to meeting ev001 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:1": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "recipient": "Bo",
+    "delay_min": 10
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Bo"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Bo",
+       "phone": "+200"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+200",
+      "text": "I will be 10 minutes late to meeting ev002 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+200"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1411,
+   "seconds": 5.1,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Bo\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+200\", \"text\": \"I will be 10 minutes late to meeting ev002 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:2": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 20
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 20 minutes late to meeting ev002 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1648,
+   "seconds": 13.3,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Ana\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+100\", \"text\": \"I will be 20 minutes late to meeting ev002 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  }
+ },
+ "workflows": {
+  "move-alarm": {
+   "family": "move-alarm",
+   "source_traces": 2,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "move_event",
+     "bindings": {
+      "event_id": [
+       "param",
+       "event_id"
+      ],
+      "new_start": [
+       "param_time_add_param",
+       "start",
+       "delta_min"
+      ]
+     }
+    }
+   ]
+  },
+  "reschedule": {
+   "family": "reschedule",
+   "source_traces": 2,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "find_free_slots",
+     "bindings": {
+      "day": [
+       "const",
+       "2026-12-01"
+      ],
+      "after": [
+       "param",
+       "after"
+      ],
+      "duration_min": [
+       "param",
+       "duration_min"
+      ],
+      "n": [
+       "const",
+       5
+      ]
+     }
+    },
+    {
+     "kind": "DECIDE",
+     "tool": "move_event",
+     "bindings": {
+      "event_id": [
+       "param",
+       "event_id"
+      ],
+      "new_start": [
+       "decide",
+       0,
+       null
+      ]
+     }
+    }
+   ]
+  },
+  "notify-late": {
+   "family": "notify-late",
+   "source_traces": 3,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "get_contact",
+     "bindings": {
+      "name": [
+       "param",
+       "recipient"
+      ]
+     }
+    },
+    {
+     "kind": "GENERATE",
+     "tool": "send_message",
+     "bindings": {
+      "recipient": [
+       "result_field",
+       0,
+       [
+        "contact",
+        "phone"
+       ]
+      ],
+      "text": [
+       "generate",
+       null
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "compile_notes": {
+  "move-alarm": {
+   "compiled_from": 2,
+   "dropped_skeleton": 1,
+   "dropped_uncompilable": 0
+  },
+  "reschedule": {
+   "compiled_from": 2,
+   "dropped_skeleton": 1,
+   "dropped_uncompilable": 0
+  },
+  "notify-late": {
+   "compiled_from": 3,
+   "dropped_skeleton": 0,
+   "dropped_uncompilable": 0
+  }
+ },
+ "heldout_agent": {
+  "move-alarm:0": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 30
+   },
+   "steps": [
+    {
+     "tool": "list_events",
+     "args": {
+      "day": "2026-12-01"
+     },
+     "result": [
+      {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "06:30",
+       "end": "06:35",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      },
+      {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:00",
+       "end": "07:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      },
+      {
+       "id": "ev001",
+       "title": "Team standup",
+       "day": "2026-12-01",
+       "start": "09:00",
+       "end": "09:30",
+       "duration_min": 30,
+       "participants": [
+        "Ana"
+       ],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev002",
+       "title": "Design review",
+       "day": "2026-12-01",
+       "start": "10:30",
+       "end": "11:30",
+       "duration_min": 60,
+       "participants": [
+        "Bo",
+        "Cy"
+       ],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "12:00",
+       "end": "13:00",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev004",
+       "title": "Dentist",
+       "day": "2026-12-01",
+       "start": "15:00",
+       "end": "15:45",
+       "duration_min": 45,
+       "participants": [],
+       "kind": "meeting"
+      },
+      {
+       "id": "ev005",
+       "title": "Focus block",
+       "day": "2026-12-01",
+       "start": "16:00",
+       "end": "18:00",
+       "duration_min": 120,
+       "participants": [],
+       "kind": "meeting"
+      }
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "07:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "07:00",
+       "end": "07:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 2588,
+   "seconds": 5.8,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"list_events\", \"args\": {\"day\": \"2026-12-01\"}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm2\", \"new_start\": \"07:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:1": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 60
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "08:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "08:00",
+       "end": "08:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 987,
+   "seconds": 3.7,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm1\", \"new_start\": \"08:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:2": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 20
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "06:50"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "06:50",
+       "end": "06:55",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 1035,
+   "seconds": 4.0,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm2\", \"new_start\": \"06:50\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:3": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 10
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "07:10"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:10",
+       "end": "07:15",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 947,
+   "seconds": 4.6,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm1\", \"new_start\": \"07:10\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:4": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 45
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "07:15"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "07:15",
+       "end": "07:20",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 928,
+   "seconds": 3.6,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm2\", \"new_start\": \"07:15\"}}",
+    "FINAL: done"
+   ]
+  },
+  "move-alarm:5": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 25
+   },
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "07:25"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:25",
+       "end": "07:30",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 901,
+   "seconds": 3.0,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"alarm1\", \"new_start\": \"07:25\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:0": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "after": "11:00",
+    "duration_min": 60,
+    "prefer": "13:30"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "11:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "18:00",
+      "18:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev003",
+      "new_start": "13:30"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "13:30",
+       "end": "14:30",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 2288,
+   "seconds": 12.4,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"11:00\", \"duration_min\": 60, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev003\", \"new_start\": \"13:30\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:1": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "after": "09:30",
+    "duration_min": 30,
+    "prefer": "10:00"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "09:30",
+      "duration_min": 30,
+      "n": 5
+     },
+     "result": [
+      "09:30",
+      "10:00",
+      "11:30",
+      "13:00",
+      "13:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev001",
+      "new_start": "10:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev001",
+       "title": "Team standup",
+       "day": "2026-12-01",
+       "start": "10:00",
+       "end": "10:30",
+       "duration_min": 30,
+       "participants": [
+        "Ana"
+       ],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1878,
+   "seconds": 7.3,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"09:30\", \"duration_min\": 30, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev001\", \"new_start\": \"10:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:2": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev004",
+    "day": "2026-12-01",
+    "after": "14:00",
+    "duration_min": 45,
+    "prefer": "16:30"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "14:00",
+      "duration_min": 45,
+      "n": 5
+     },
+     "result": [
+      "14:00",
+      "18:00",
+      "18:30",
+      "19:00",
+      "19:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev004",
+      "new_start": "18:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev004",
+       "title": "Dentist",
+       "day": "2026-12-01",
+       "start": "18:00",
+       "end": "18:45",
+       "duration_min": 45,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 3883,
+   "seconds": 19.9,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"14:00\", \"duration_min\": 45, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev004\", \"new_start\": \"18:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:3": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "after": "10:00",
+    "duration_min": 60,
+    "prefer": "12:30"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "10:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "18:00",
+      "18:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev002",
+      "new_start": "13:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev002",
+       "title": "Design review",
+       "day": "2026-12-01",
+       "start": "13:00",
+       "end": "14:00",
+       "duration_min": 60,
+       "participants": [
+        "Bo",
+        "Cy"
+       ],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1879,
+   "seconds": 6.7,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"10:00\", \"duration_min\": 60, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev002\", \"new_start\": \"13:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:4": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev005",
+    "day": "2026-12-01",
+    "after": "15:00",
+    "duration_min": 60,
+    "prefer": "18:00"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "15:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "18:00",
+      "18:30",
+      "19:00",
+      "19:30",
+      "20:00"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev005",
+      "new_start": "18:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev005",
+       "title": "Focus block",
+       "day": "2026-12-01",
+       "start": "18:00",
+       "end": "20:00",
+       "duration_min": 120,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 2589,
+   "seconds": 19.0,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"15:00\", \"duration_min\": 60, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev005\", \"new_start\": \"18:00\"}}",
+    "FINAL: done"
+   ]
+  },
+  "reschedule:5": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "after": "12:30",
+    "duration_min": 30,
+    "prefer": "15:00"
+   },
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "12:30",
+      "duration_min": 30,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "18:00"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev003",
+      "new_start": "14:30"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "14:30",
+       "end": "15:30",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 2704,
+   "seconds": 17.7,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"find_free_slots\", \"args\": {\"day\": \"2026-12-01\", \"after\": \"12:30\", \"duration_min\": 30, \"n\": 5}}",
+    "ACTION: {\"tool\": \"move_event\", \"args\": {\"event_id\": \"ev003\", \"new_start\": \"14:30\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:0": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "recipient": "Bo",
+    "delay_min": 5
+   },
+   "steps": [
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "Bo",
+      "text": "I will be 5 minutes late to meeting ev003 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "Bo"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 964,
+   "seconds": 8.6,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"Bo\", \"text\": \"I will be 5 minutes late to meeting ev003 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:1": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "recipient": "Bo",
+    "delay_min": 25
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Bo"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Bo",
+       "phone": "+200"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+200",
+      "text": "I will be 25 minutes late to meeting ev001 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+200"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1442,
+   "seconds": 5.2,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Bo\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+200\", \"text\": \"I will be 25 minutes late to meeting ev001 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:2": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 30
+   },
+   "steps": [
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "Ana",
+      "text": "I will be 30 minutes late to meeting ev002 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "Ana"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 2,
+   "tokens": 1063,
+   "seconds": 4.6,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"Ana\", \"text\": \"I will be 30 minutes late to meeting ev002 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:3": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev004",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 10
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 10 minutes late to meeting ev004 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1448,
+   "seconds": 7.2,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Ana\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+100\", \"text\": \"I will be 10 minutes late to meeting ev004 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:4": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 20
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 20 minutes late to meeting ev003 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1470,
+   "seconds": 7.0,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Ana\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+100\", \"text\": \"I will be 20 minutes late to meeting ev003 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  },
+  "notify-late:5": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 15
+   },
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 15 minutes late to meeting ev001 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ],
+   "success": true,
+   "model_calls": 3,
+   "tokens": 1448,
+   "seconds": 5.8,
+   "raw_replies": [
+    "ACTION: {\"tool\": \"get_contact\", \"args\": {\"name\": \"Ana\"}}",
+    "ACTION: {\"tool\": \"send_message\", \"args\": {\"recipient\": \"+100\", \"text\": \"I will be 15 minutes late to meeting ev001 on 2026-12-01.\"}}",
+    "FINAL: done"
+   ]
+  }
+ },
+ "heldout_engine": {
+  "move-alarm:0": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 30
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.0,
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "07:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "07:00",
+       "end": "07:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ]
+  },
+  "move-alarm:1": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 60
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.0,
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "08:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "08:00",
+       "end": "08:05",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ]
+  },
+  "move-alarm:2": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 20
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.0,
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "06:50"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "06:50",
+       "end": "06:55",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ]
+  },
+  "move-alarm:3": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 10
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.0,
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "07:10"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:10",
+       "end": "07:15",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ]
+  },
+  "move-alarm:4": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm2",
+    "day": "2026-12-01",
+    "start": "06:30",
+    "delta_min": 45
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.0,
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm2",
+      "new_start": "07:15"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm2",
+       "title": "Gym alarm",
+       "day": "2026-12-01",
+       "start": "07:15",
+       "end": "07:20",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ]
+  },
+  "move-alarm:5": {
+   "family": "move-alarm",
+   "params": {
+    "event_id": "alarm1",
+    "day": "2026-12-01",
+    "start": "07:00",
+    "delta_min": 25
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.0,
+   "steps": [
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "alarm1",
+      "new_start": "07:25"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "alarm1",
+       "title": "Morning alarm",
+       "day": "2026-12-01",
+       "start": "07:25",
+       "end": "07:30",
+       "duration_min": 5,
+       "participants": [],
+       "kind": "alarm"
+      }
+     }
+    }
+   ]
+  },
+  "reschedule:0": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "after": "11:00",
+    "duration_min": 60,
+    "prefer": "13:30"
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 188,
+   "seconds": 1.2,
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "11:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "18:00",
+      "18:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev003",
+      "new_start": "13:30"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "13:30",
+       "end": "14:30",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ]
+  },
+  "reschedule:1": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "after": "09:30",
+    "duration_min": 30,
+    "prefer": "10:00"
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 188,
+   "seconds": 2.0,
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "09:30",
+      "duration_min": 30,
+      "n": 5
+     },
+     "result": [
+      "09:30",
+      "10:00",
+      "11:30",
+      "13:00",
+      "13:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev001",
+      "new_start": "10:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev001",
+       "title": "Team standup",
+       "day": "2026-12-01",
+       "start": "10:00",
+       "end": "10:30",
+       "duration_min": 30,
+       "participants": [
+        "Ana"
+       ],
+       "kind": "meeting"
+      }
+     }
+    }
+   ]
+  },
+  "reschedule:2": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev004",
+    "day": "2026-12-01",
+    "after": "14:00",
+    "duration_min": 45,
+    "prefer": "16:30"
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 239,
+   "seconds": 1.7,
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "14:00",
+      "duration_min": 45,
+      "n": 5
+     },
+     "result": [
+      "14:00",
+      "18:00",
+      "18:30",
+      "19:00",
+      "19:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev004",
+      "new_start": "18:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev004",
+       "title": "Dentist",
+       "day": "2026-12-01",
+       "start": "18:00",
+       "end": "18:45",
+       "duration_min": 45,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ]
+  },
+  "reschedule:3": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "after": "10:00",
+    "duration_min": 60,
+    "prefer": "12:30"
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 221,
+   "seconds": 1.5,
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "10:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "18:00",
+      "18:30"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev002",
+      "new_start": "13:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev002",
+       "title": "Design review",
+       "day": "2026-12-01",
+       "start": "13:00",
+       "end": "14:00",
+       "duration_min": 60,
+       "participants": [
+        "Bo",
+        "Cy"
+       ],
+       "kind": "meeting"
+      }
+     }
+    }
+   ]
+  },
+  "reschedule:4": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev005",
+    "day": "2026-12-01",
+    "after": "15:00",
+    "duration_min": 60,
+    "prefer": "18:00"
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 188,
+   "seconds": 1.4,
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "15:00",
+      "duration_min": 60,
+      "n": 5
+     },
+     "result": [
+      "18:00",
+      "18:30",
+      "19:00",
+      "19:30",
+      "20:00"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev005",
+      "new_start": "18:00"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev005",
+       "title": "Focus block",
+       "day": "2026-12-01",
+       "start": "18:00",
+       "end": "20:00",
+       "duration_min": 120,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ]
+  },
+  "reschedule:5": {
+   "family": "reschedule",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "after": "12:30",
+    "duration_min": 30,
+    "prefer": "15:00"
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 207,
+   "seconds": 1.4,
+   "steps": [
+    {
+     "tool": "find_free_slots",
+     "args": {
+      "day": "2026-12-01",
+      "after": "12:30",
+      "duration_min": 30,
+      "n": 5
+     },
+     "result": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "18:00"
+     ]
+    },
+    {
+     "tool": "move_event",
+     "args": {
+      "event_id": "ev003",
+      "new_start": "14:30"
+     },
+     "result": {
+      "ok": true,
+      "event": {
+       "id": "ev003",
+       "title": "Lunch",
+       "day": "2026-12-01",
+       "start": "14:30",
+       "end": "15:30",
+       "duration_min": 60,
+       "participants": [],
+       "kind": "meeting"
+      }
+     }
+    }
+   ]
+  },
+  "notify-late:0": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "recipient": "Bo",
+    "delay_min": 5
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 233,
+   "seconds": 2.5,
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Bo"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Bo",
+       "phone": "+200"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+200",
+      "text": "I will be 5 minutes late to meeting ev003 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+200"
+     }
+    }
+   ]
+  },
+  "notify-late:1": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "recipient": "Bo",
+    "delay_min": 25
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 253,
+   "seconds": 2.1,
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Bo"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Bo",
+       "phone": "+200"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+200",
+      "text": "I will be 25 minutes late to meeting ev001 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+200"
+     }
+    }
+   ]
+  },
+  "notify-late:2": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev002",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 30
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 304,
+   "seconds": 2.3,
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 30 minutes late to meeting ev002 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ]
+  },
+  "notify-late:3": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev004",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 10
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 287,
+   "seconds": 2.1,
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 10 minutes late to meeting ev004 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ]
+  },
+  "notify-late:4": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev003",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 20
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 300,
+   "seconds": 2.1,
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "Ana, I will be 20 minutes late to meeting ev003 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ]
+  },
+  "notify-late:5": {
+   "family": "notify-late",
+   "params": {
+    "event_id": "ev001",
+    "day": "2026-12-01",
+    "recipient": "Ana",
+    "delay_min": 15
+   },
+   "success": true,
+   "engine_ok": true,
+   "model_calls": 1,
+   "tokens": 304,
+   "seconds": 2.3,
+   "steps": [
+    {
+     "tool": "get_contact",
+     "args": {
+      "name": "Ana"
+     },
+     "result": {
+      "ok": true,
+      "contact": {
+       "name": "Ana",
+       "phone": "+100"
+      }
+     }
+    },
+    {
+     "tool": "send_message",
+     "args": {
+      "recipient": "+100",
+      "text": "I will be 15 minutes late to meeting ev001 on 2026-12-01."
+     },
+     "result": {
+      "ok": true,
+      "sent_to": "+100"
+     }
+    }
+   ]
+  }
+ }
+}
