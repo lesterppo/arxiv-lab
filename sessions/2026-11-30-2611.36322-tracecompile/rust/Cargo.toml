@@ -1,0 +1,13 @@
+[package]
+name = "tracecompile"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the tracecompile mechanism (arXiv 2611.36322): compile successful agent traces into typed workflows (EXECUTE/DECIDE/GENERATE) and run them with an engine."
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "tracecompile"
+path = "src/main.rs"
+
+[dependencies]
+# No external dependencies: stdlib only, so the crate builds offline.
