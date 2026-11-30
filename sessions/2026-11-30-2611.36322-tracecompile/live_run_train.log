@@ -1,0 +1,104 @@
+train move-alarm:0 success=True calls=2 tokens=1097
+train move-alarm:1 success=True calls=2 tokens=913
+train move-alarm:2 success=True calls=3 tokens=2490
+compiled move-alarm: ['EXECUTE'] model_calls/run=0 note={'compiled_from': 2, 'dropped_skeleton': 1, 'dropped_uncompilable': 0}
+train reschedule:0 success=True calls=3 tokens=2231
+train reschedule:1 success=True calls=3 tokens=1923
+train reschedule:2 success=True calls=3 tokens=4203
+compiled reschedule: ['EXECUTE', 'DECIDE'] model_calls/run=1 note={'compiled_from': 2, 'dropped_skeleton': 1, 'dropped_uncompilable': 0}
+train notify-late:0 success=False calls=3 tokens=1434
+train notify-late:1 success=False calls=3 tokens=1411
+train notify-late:2 success=False calls=3 tokens=1648
+compile FAILED notify-late: no successful traces
+SUMMARY {
+ "move-alarm": {
+  "agent": null,
+  "engine": null,
+  "workflow": {
+   "family": "move-alarm",
+   "source_traces": 2,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "move_event",
+     "bindings": {
+      "event_id": [
+       "param",
+       "event_id"
+      ],
+      "new_start": [
+       "param_time_add_param",
+       "start",
+       "delta_min"
+      ]
+     }
+    }
+   ]
+  },
+  "compile_notes": {
+   "compiled_from": 2,
+   "dropped_skeleton": 1,
+   "dropped_uncompilable": 0
+  }
+ },
+ "reschedule": {
+  "agent": null,
+  "engine": null,
+  "workflow": {
+   "family": "reschedule",
+   "source_traces": 2,
+   "nodes": [
+    {
+     "kind": "EXECUTE",
+     "tool": "find_free_slots",
+     "bindings": {
+      "day": [
+       "const",
+       "2026-12-01"
+      ],
+      "after": [
+       "param",
+       "after"
+      ],
+      "duration_min": [
+       "param",
+       "duration_min"
+      ],
+      "n": [
+       "const",
+       5
+      ]
+     }
+    },
+    {
+     "kind": "DECIDE",
+     "tool": "move_event",
+     "bindings": {
+      "event_id": [
+       "param",
+       "event_id"
+      ],
+      "new_start": [
+       "decide",
+       0,
+       null
+      ]
+     }
+    }
+   ]
+  },
+  "compile_notes": {
+   "compiled_from": 2,
+   "dropped_skeleton": 1,
+   "dropped_uncompilable": 0
+  }
+ },
+ "notify-late": {
+  "agent": null,
+  "engine": null,
+  "workflow": null,
+  "compile_notes": {
+   "error": "no successful traces"
+  }
+ }
+}
