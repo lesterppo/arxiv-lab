@@ -1,0 +1,3 @@
+kind,step,arm,model,mean_reward,mean_entropy,delta_H_hat,gate_fired,gate_scale,tau,lr,loss,step_time_s,eval_n,eval_correct,eval_acc,notes
+tier,,,Qwen/Qwen3.5-9B,,,,,,,,,,,,,"{""tier"": ""qwen3.5-9b"", ""probe_ok"": true, ""probe_secs"": 1.4}"
+eval,0,baseline,Qwen/Qwen3.5-9B,,,,,,,,,,50,0,0.0,
