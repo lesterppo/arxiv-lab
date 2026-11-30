@@ -1,0 +1,17 @@
+kind,step,arm,model,mean_reward,mean_entropy,delta_H_hat,gate_fired,gate_scale,tau,lr,loss,step_time_s,eval_n,eval_correct,eval_acc,notes
+tier,,,Qwen/Qwen3.5-9B,,,,,,,,,,,,,"{""tier"": ""qwen3.5-9b"", ""probe_ok"": true, ""probe_secs"": 1.5}"
+eval,0,baseline,Qwen/Qwen3.5-9B,,,,,,,,,,50,7,0.14,fmt_rate=1.00
+step,1,A-vanilla,Qwen/Qwen3.5-9B,0.25,0.6577,-8e-06,0,1.0,,5e-05,-0.0,250.8,,,,
+step,2,A-vanilla,Qwen/Qwen3.5-9B,0.5,0.6565,-1e-06,0,1.0,,4.99229333433282e-05,0.0,232.6,,,,
+step,3,A-vanilla,Qwen/Qwen3.5-9B,0.5,0.6405,7e-06,0,1.0,,4.9692208514878444e-05,0.0,244.4,,,,
+step,4,A-vanilla,Qwen/Qwen3.5-9B,0.5,0.7603,-1.1e-05,0,1.0,,4.9309248009941914e-05,0.0,237.4,,,,
+step,5,A-vanilla,Qwen/Qwen3.5-9B,0.625,0.7539,-2e-05,0,1.0,,4.877641290737884e-05,-0.0,251.4,,,,
+eval,5,A-vanilla,Qwen/Qwen3.5-9B,,,,,,,,,,100,67,0.67,final fmt_rate=0.99
+arm_summary,,A-vanilla,Qwen/Qwen3.5-9B,,0.69378,,,,,,,,100,,0.67,"{""arm"": ""A-vanilla"", ""model"": ""Qwen/Qwen3.5-9B"", ""gated"": false, ""steps_done"": 5, ""stop_reason"": ""slow steps (mean last-5 243s > 90s)"", ""final_eval_acc"": 0.67, ""final_eval_correct"": 67, ""final_eval_n"": 100, ""mean_entropy_first5"": 0.69378, ""mean_entropy_last5"": 0.69378, ""max_entropy"": 0.7603, ""mean_reward_first5"": 0.475, ""mean_reward_last5"": 0.475, ""mean_delta_H_hat"": -6.6e-06, ""max_delta_H_hat"": 7e-06, ""gate_fires"": 0, ""tau"": null, ""mean_step_time_s"": 243.32407021522522}"
+step,1,B-gated,Qwen/Qwen3.5-9B,0.125,0.697,3e-06,0,1.0,,5e-05,-0.0,181.3,,,,gate warmup
+step,2,B-gated,Qwen/Qwen3.5-9B,0.125,0.6018,-2e-06,0,1.0,,4.980286753286195e-05,-0.0,161.6,,,,gate warmup
+step,3,B-gated,Qwen/Qwen3.5-9B,0.25,0.4481,1e-06,0,1.0,0.0001,4.9214579028215776e-05,-0.0,174.4,,,,
+step,4,B-gated,Qwen/Qwen3.5-9B,0.75,0.8458,2e-06,0,1.0,0.0001,4.8244412147206284e-05,0.0,167.0,,,,
+step,5,B-gated,Qwen/Qwen3.5-9B,0.5,0.5057,-0.0,0,1.0,0.0001,4.690766700109659e-05,0.0,180.6,,,,
+eval,5,B-gated,Qwen/Qwen3.5-9B,,,,,,,,,,100,63,0.63,final fmt_rate=0.99
+arm_summary,,B-gated,Qwen/Qwen3.5-9B,,0.61968,,,,,,,,100,,0.63,"{""arm"": ""B-gated"", ""model"": ""Qwen/Qwen3.5-9B"", ""gated"": true, ""steps_done"": 5, ""stop_reason"": ""slow steps (mean last-5 173s > 90s)"", ""final_eval_acc"": 0.63, ""final_eval_correct"": 63, ""final_eval_n"": 100, ""mean_entropy_first5"": 0.61968, ""mean_entropy_last5"": 0.61968, ""max_entropy"": 0.8458, ""mean_reward_first5"": 0.35, ""mean_reward_last5"": 0.35, ""mean_delta_H_hat"": 8e-07, ""max_delta_H_hat"": 3e-06, ""gate_fires"": 0, ""tau"": 0.0001, ""mean_step_time_s"": 172.98180541992187}"
