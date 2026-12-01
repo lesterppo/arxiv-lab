@@ -40,6 +40,13 @@ here:
   evaluation batches accept more genuine deletions and lose depth,
   which converts to harm under weaker-model reuse; freezing safety
   text or auditing one-layer ablations preserves depth.
+- ``shared_resource`` (arXiv:2611.39149) — local guarantees do not
+  compose under a shared resource: three planners sound alone break
+  one money budget in sequence (winner's curse on their own cost
+  samples); the orchestrator gates on the joint total, solves jointly
+  only when at risk, certifies every release on fresh scenarios and
+  repairs by trimming, releasing no plan an independent re-simulation
+  rejects at about half the component calls of always solving jointly.
 
 Pure stdlib. No numpy needed.
 """
@@ -87,6 +94,23 @@ from arxiv_lab.harness.masked_erosion import (
     run_experiment as run_masked_erosion_experiment,
     run_improvement_loop,
 )
+from arxiv_lab.harness.shared_resource import (
+    Request,
+    SplitMix64,
+    always_joint,
+    certify,
+    exhaustive_optimum,
+    generate_request,
+    greedy_plan,
+    joint_solve,
+    orchestrate,
+    resimulate,
+    run_experiment as run_shared_resource_experiment,
+    sample_estimates,
+    sequential_compose,
+    slack_gate,
+    trim_plan,
+)
 
 __all__ = [
     "PrefillBudget",
@@ -122,4 +146,19 @@ __all__ = [
     "gate_decide",
     "run_masked_erosion_experiment",
     "run_improvement_loop",
+    "Request",
+    "SplitMix64",
+    "always_joint",
+    "certify",
+    "exhaustive_optimum",
+    "generate_request",
+    "greedy_plan",
+    "joint_solve",
+    "orchestrate",
+    "resimulate",
+    "run_shared_resource_experiment",
+    "sample_estimates",
+    "sequential_compose",
+    "slack_gate",
+    "trim_plan",
 ]
