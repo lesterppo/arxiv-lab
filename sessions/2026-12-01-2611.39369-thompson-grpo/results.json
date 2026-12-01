@@ -1,0 +1,426 @@
+{
+  "paper": "2611.39369",
+  "seed_data": 20261130,
+  "seed_train": 20261201,
+  "tiers_tried": [
+    {
+      "tier": "qwen3.5-9b",
+      "model": "Qwen/Qwen3.5-9B",
+      "probe_ok": true,
+      "probe_secs": 1.5275287628173828
+    }
+  ],
+  "arms": {
+    "A-uniform": {
+      "arm": "A-uniform",
+      "model": "Qwen/Qwen3.5-9B",
+      "tsc": false,
+      "steps_done": 6,
+      "stop_reason": null,
+      "final_eval_acc": 0.43,
+      "final_eval_correct": 43,
+      "final_eval_n": 100,
+      "train_rollouts": 48,
+      "cum_zero_var_frac": 0.16666666666666666,
+      "zero_var_frac_per_step": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_entropy": 0.7102166666666667,
+      "mean_reward": 0.4166666666666667,
+      "mean_step_time_s": 152.05980304876962,
+      "selections": [],
+      "group_log": [
+        {
+          "step": 1,
+          "prompts": [
+            58,
+            20
+          ],
+          "varied": [
+            0,
+            1
+          ]
+        },
+        {
+          "step": 2,
+          "prompts": [
+            50,
+            35
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 3,
+          "prompts": [
+            14,
+            5
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 4,
+          "prompts": [
+            2,
+            6
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 5,
+          "prompts": [
+            9,
+            26
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 6,
+          "prompts": [
+            31,
+            55
+          ],
+          "varied": [
+            1,
+            0
+          ]
+        }
+      ],
+      "observed_prompts": 0,
+      "posterior_means_final": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.667,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.333,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "B-tsc": {
+      "arm": "B-tsc",
+      "model": "Qwen/Qwen3.5-9B",
+      "tsc": true,
+      "steps_done": 6,
+      "stop_reason": null,
+      "final_eval_acc": 0.44,
+      "final_eval_correct": 44,
+      "final_eval_n": 100,
+      "train_rollouts": 48,
+      "cum_zero_var_frac": 0.3333333333333333,
+      "zero_var_frac_per_step": [
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_entropy": 0.5896666666666667,
+      "mean_reward": 0.2708333333333333,
+      "mean_step_time_s": 150.77118015289307,
+      "selections": [
+        {
+          "batch": 0,
+          "chosen": [
+            2,
+            41
+          ],
+          "sampled_scores": [
+            0.9863,
+            0.9774
+          ],
+          "posterior_means": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "batch": 1,
+          "chosen": [
+            52,
+            51
+          ],
+          "sampled_scores": [
+            0.9991,
+            0.9329
+          ],
+          "posterior_means": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "batch": 2,
+          "chosen": [
+            49,
+            59
+          ],
+          "sampled_scores": [
+            0.9742,
+            0.9237
+          ],
+          "posterior_means": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "batch": 3,
+          "chosen": [
+            59,
+            57
+          ],
+          "sampled_scores": [
+            0.9986,
+            0.9902
+          ],
+          "posterior_means": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "batch": 4,
+          "chosen": [
+            38,
+            4
+          ],
+          "sampled_scores": [
+            0.997,
+            0.9787
+          ],
+          "posterior_means": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "batch": 5,
+          "chosen": [
+            10,
+            45
+          ],
+          "sampled_scores": [
+            0.9919,
+            0.9401
+          ],
+          "posterior_means": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "group_log": [
+        {
+          "step": 1,
+          "prompts": [
+            2,
+            41
+          ],
+          "varied": [
+            0,
+            1
+          ]
+        },
+        {
+          "step": 2,
+          "prompts": [
+            52,
+            51
+          ],
+          "varied": [
+            0,
+            0
+          ]
+        },
+        {
+          "step": 3,
+          "prompts": [
+            49,
+            59
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 4,
+          "prompts": [
+            59,
+            57
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 5,
+          "prompts": [
+            38,
+            4
+          ],
+          "varied": [
+            1,
+            1
+          ]
+        },
+        {
+          "step": 6,
+          "prompts": [
+            10,
+            45
+          ],
+          "varied": [
+            0,
+            1
+          ]
+        }
+      ],
+      "observed_prompts": 11,
+      "posterior_means_final": [
+        0.5,
+        0.5,
+        0.333,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.333,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.667,
+        0.5,
+        0.5,
+        0.5,
+        0.667,
+        0.5,
+        0.5,
+        0.5,
+        0.667,
+        0.5,
+        0.333,
+        0.333,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.667,
+        0.5,
+        0.75
+      ]
+    }
+  },
+  "verdict": "PARTIAL",
+  "elapsed_s": 7501.460038661957,
+  "baseline_acc": 0.14,
+  "accuracy_gain_per_rollout": {
+    "A-uniform": 0.0060416666666666665,
+    "B-tsc": 0.0062499999999999995
+  },
+  "zero_var_reduction_rel": -1.0,
+  "verdict_note": "Both arms completed, but 6 steps/arm over a 60-prompt pool (12 prompt-observations/arm) is too short for the Beta posterior to separate the arms cleanly; see zero-variance fractions and accuracies. Resume: extend STEPS and rerun this driver.",
+  "resume": "Both arms staged in this session. Resume/extend: rerun colab_thompson_grpo.py with STEPS raised; metrics CSV appends per run (rename /content/thompson_grpo_metrics.csv first to keep runs separate)."
+}
