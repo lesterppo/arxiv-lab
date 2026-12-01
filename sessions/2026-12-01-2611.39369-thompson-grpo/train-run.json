@@ -1,0 +1,16 @@
+{
+  "session": "thompson-grpo-1201",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1201-thompson-grpo-out/thompson_grpo_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1201-thompson-grpo-out/thompson_grpo_results.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1201-thompson-grpo-out/thompson_grpo_progress.json"
+  ],
+  "pid": "702",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ass1c2-1ixvvq4qz4kfs",
+  "log_tail": "': '1', 'completions/mean_terminated_length': '0', 'completions/min_terminated_length': '0', 'completions/max_terminated_length': '0', 'rewards/reward_fn/mean': '0.25', 'rewards/reward_fn/std': '0.4629', 'reward': '0.25', 'reward_std': '0.4629', 'frac_reward_zero_std': '0', 'entropy': '0.5244', 'clip_ratio/low_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/high_max': '0', 'clip_ratio/region_mean': '0', 'step_time': '145.2', 'epoch': '0.6667'}\n[ 5782.7s] [reward] step 5: groups=2 zero_var=0.00 mean_reward=0.375\n\n 83%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e | 5/6 [25:06<05:43, 343.49s/it][ 5843.8s] [B-tsc] step 5: reward 0.375 entropy 0.643 zero_var 0.0 cum_zero_var 0.3 chosen [10, 45] loss nan 159s/step\n\n                                              \n\n 83%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e | 5/6 [25:06<05:43, 343.49s/it]{'loss': None, 'grad_norm': '0.6562', 'learning_rate': '1.25e-05', 'num_tokens': '1.144e+04', 'completions/mean_length': '128', 'completions/min_length': '128', 'completions/max_length': '128', 'completions/clipped_ratio': '1', 'completions/mean_terminated_length': '0', 'completions/min_terminated_length': '0', 'completions/max_terminated_length': '0', 'rewards/reward_fn/mean': '0.375', 'rewards/reward_fn/std': '0.5175', 'reward': '0.375', 'reward_std': '0.5175', 'frac_reward_zero_std': '0', 'entropy': '0.6432', 'clip_ratio/low_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/high_max': '0', 'clip_ratio/region_mean': '0', 'step_time': '157.2', 'epoch': '0.8333'}\n[ 5943.1s] [reward] step 6: groups=2 zero_var=0.50 mean_reward=0.250\n\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 6/6 [27:48<00:00, 281.95s/it][ 6006.2s] [B-tsc] step 6: reward 0.250 entropy 0.690 zero_var 0.5 cum_zero_var 0.3333333333333333 chosen [10, 45] loss nan 162s/step\n\n                                              \n\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 6/6 [27:48<00:00, 281.95s/it]\n                                              \n\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 6/6 [27:48<00:00, 281.95s/it]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 6/6 [27:48<00:00, 278.16s/it]\n"
+}
