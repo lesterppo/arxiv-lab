@@ -1,0 +1,67 @@
+kind,regime,chi,optimizer,lr,step,arm,model,loss,step_time_s,eval_n,eval_correct,eval_acc,final_loss,steps_to_target,speedup_vs_sgd,notes
+synthetic,isotropic,1.0,sgd,0.05,,,,,,,,,0.0417,44.0,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgd,0.1,,,,,,,,,0.0861,22.0,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgd,0.2,,,,,,,,,0.1821,11.0,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgd,0.5,,,,,,,,,0.5457,,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgdm,0.05,,,,,,,,,0.4127,8.0,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgdm,0.1,,,,,,,,,0.8457,5.0,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgdm,0.2,,,,,,,,,1.7375,,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,sgdm,0.5,,,,,,,,,4.7528,,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,muon,0.02,,,,,,,,,0.2826,110.5,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,muon,0.05,,,,,,,,,0.5754,,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,muon,0.1,,,,,,,,,0.9248,,,"seeds=[0, 1] steps=1000"
+synthetic,isotropic,1.0,muon,0.2,,,,,,,,,1.618,,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgd,0.05,,,,,,,,,0.003,43.5,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgd,0.1,,,,,,,,,0.0062,21.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgd,0.2,,,,,,,,,0.0133,10.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgd,0.5,,,,,,,,,0.0395,4.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgdm,0.05,,,,,,,,,0.03,7.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgdm,0.1,,,,,,,,,0.0606,5.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgdm,0.2,,,,,,,,,0.1289,3.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,sgdm,0.5,,,,,,,,,0.3574,6.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,muon,0.02,,,,,,,,,0.0338,104.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,muon,0.05,,,,,,,,,0.082,71.0,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,muon,0.1,,,,,,,,,0.1974,54.5,,"seeds=[0, 1] steps=1000"
+synthetic,top4,12.116,muon,0.2,,,,,,,,,0.5935,132.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgd,0.05,,,,,,,,,0.0006,43.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgd,0.1,,,,,,,,,0.0013,21.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgd,0.2,,,,,,,,,0.0029,10.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgd,0.5,,,,,,,,,0.0089,4.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgdm,0.05,,,,,,,,,0.0068,7.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgdm,0.1,,,,,,,,,0.0141,5.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgdm,0.2,,,,,,,,,0.0315,3.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,sgdm,0.5,,,,,,,,,0.0783,6.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,muon,0.02,,,,,,,,,0.0091,103.5,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,muon,0.05,,,,,,,,,0.0408,71.0,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,muon,0.1,,,,,,,,,0.1309,54.5,,"seeds=[0, 1] steps=1000"
+synthetic,rank1,56.642,muon,0.2,,,,,,,,,0.6317,40.0,,"seeds=[0, 1] steps=1000"
+chi,,,,,,B,Qwen/Qwen3.5-9B,,,,,,,,,loraB_qproj_L27 chi=2.14 m=16 top_frac=0.27 eff_rank=7.5 K=16
+eval,,,,,,baseline,Qwen/Qwen3.5-9B,,,50,7,0.14,,,,
+step,,,adamw,0.0001,1,probe-adamw-0.0001,Qwen/Qwen3.5-9B,0.7513,26.6,,,,,,,
+step,,,adamw,0.0001,2,probe-adamw-0.0001,Qwen/Qwen3.5-9B,0.5825,30.0,,,,,,,
+step,,,adamw,0.0001,3,probe-adamw-0.0001,Qwen/Qwen3.5-9B,0.5319,30.3,,,,,,,
+step,,,adamw,0.0001,4,probe-adamw-0.0001,Qwen/Qwen3.5-9B,0.4334,30.4,,,,,,,
+step,,,adamw,0.0002,1,probe-adamw-0.0002,Qwen/Qwen3.5-9B,0.7513,26.7,,,,,,,
+step,,,adamw,0.0002,2,probe-adamw-0.0002,Qwen/Qwen3.5-9B,0.5434,29.9,,,,,,,
+step,,,adamw,0.0002,3,probe-adamw-0.0002,Qwen/Qwen3.5-9B,0.4714,30.3,,,,,,,
+step,,,adamw,0.0002,4,probe-adamw-0.0002,Qwen/Qwen3.5-9B,0.4119,30.4,,,,,,,
+step,,,adamw,0.0005,1,probe-adamw-0.0005,Qwen/Qwen3.5-9B,0.7513,26.6,,,,,,,
+step,,,adamw,0.0005,2,probe-adamw-0.0005,Qwen/Qwen3.5-9B,0.4864,29.8,,,,,,,
+step,,,adamw,0.0005,3,probe-adamw-0.0005,Qwen/Qwen3.5-9B,0.4743,30.2,,,,,,,
+step,,,adamw,0.0005,4,probe-adamw-0.0005,Qwen/Qwen3.5-9B,0.403,30.4,,,,,,,
+step,,,muon,0.005,1,probe-muon-0.005,Qwen/Qwen3.5-9B,0.7513,27.7,,,,,,,
+step,,,muon,0.005,2,probe-muon-0.005,Qwen/Qwen3.5-9B,0.4853,30.8,,,,,,,
+step,,,muon,0.005,3,probe-muon-0.005,Qwen/Qwen3.5-9B,0.477,31.3,,,,,,,
+step,,,muon,0.005,4,probe-muon-0.005,Qwen/Qwen3.5-9B,0.4113,31.6,,,,,,,
+step,,,muon,0.02,1,probe-muon-0.02,Qwen/Qwen3.5-9B,0.7513,27.8,,,,,,,
+step,,,muon,0.02,2,probe-muon-0.02,Qwen/Qwen3.5-9B,0.9013,31.0,,,,,,,
+step,,,muon,0.02,3,probe-muon-0.02,Qwen/Qwen3.5-9B,0.8499,31.3,,,,,,,
+step,,,muon,0.02,4,probe-muon-0.02,Qwen/Qwen3.5-9B,0.7509,31.5,,,,,,,
+step,,,muon,0.05,1,probe-muon-0.05,Qwen/Qwen3.5-9B,0.7513,27.7,,,,,,,
+step,,,muon,0.05,2,probe-muon-0.05,Qwen/Qwen3.5-9B,2.3427,30.9,,,,,,,
+step,,,muon,0.05,3,probe-muon-0.05,Qwen/Qwen3.5-9B,9.272,31.3,,,,,,,
+step,,,muon,0.05,4,probe-muon-0.05,Qwen/Qwen3.5-9B,9.9776,31.5,,,,,,,
+step,,,adamw,0.0005,1,B-adamw,Qwen/Qwen3.5-9B,0.7513,26.7,,,,,,,
+step,,,adamw,0.0005,2,B-adamw,Qwen/Qwen3.5-9B,0.4864,29.8,,,,,,,
+step,,,adamw,0.0005,3,B-adamw,Qwen/Qwen3.5-9B,0.4743,30.2,,,,,,,
+step,,,adamw,0.0005,4,B-adamw,Qwen/Qwen3.5-9B,0.403,30.4,,,,,,,
