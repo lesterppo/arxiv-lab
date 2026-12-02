@@ -1,0 +1,20 @@
+[package]
+name = "tame-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the TAME acceptance model from lesterppo/arxiv-lab (arXiv:2611.40416): tolerance, anchor, margin and held-out evaluation data for self-improvement loops"
+license = "MIT"
+
+[lib]
+name = "tame_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tame"
+path = "src/bin/tame.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
