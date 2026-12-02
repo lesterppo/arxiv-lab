@@ -1,0 +1,39 @@
+{
+  "paper": "arXiv:2612.02421 Green CI, Swallowed Errors",
+  "corpus_n": 24,
+  "wrong_repairs_n": 18,
+  "extraction": {
+    "passed": 24,
+    "failed": 0,
+    "failures": []
+  },
+  "classifier": {
+    "passed": 24,
+    "failed": 0,
+    "failures": []
+  },
+  "witness_coverage": {
+    "passed": 24,
+    "failed": 0,
+    "failures": []
+  },
+  "witness_outcomes": {
+    "passed": 24,
+    "failed": 0,
+    "failures": []
+  },
+  "plain_ci_accept_rate_wrong_repairs": 0.7777777777777778,
+  "witness_ci_accept_rate_wrong_repairs": 0.0,
+  "plain_ci_accept_rate_correct": 0.8333333333333334,
+  "witness_ci_accept_rate_correct": 1.0,
+  "paper_plain_ci_accept_rate": 0.858,
+  "paper_witness_swallow_rate_after": [
+    0.0,
+    0.06
+  ],
+  "property_sweep_n": 5000,
+  "property_mismatches": 0,
+  "soak_n": 10000,
+  "soak_swallow_share": 0.2627,
+  "soak_gate_agreement": 1.0
+}
