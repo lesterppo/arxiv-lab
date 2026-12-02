@@ -1,0 +1,16 @@
+{
+  "session": "muon-1202-fb",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1202-muon-fb-out/muon_fb_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1202-muon-fb-out/muon_fb_results.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1202-muon-fb-out/muon_fb_progress.json"
+  ],
+  "pid": "313",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-usw4a2-2hh18a1jojozu",
+  "log_tail": "damw] step 23/24: loss 0.1845 grad_norm 0.95 (9.8s)\n[ 1829.3s] [B-adamw] step 24/24: loss 0.6370 grad_norm 1.43 (11.1s)\n[ 2349.2s] [eval] B-adamw (lr 0.0005): acc 0.520 (26/50), mean train loss 0.5281\n[ 2349.2s] LoRA reset: 252 adapter matrices re-initialized (seed 20261202)\n[ 2361.3s] [B-muon] step 1/24: loss 1.0496 grad_norm 3.49 (12.1s)\n[ 2373.1s] [B-muon] step 2/24: loss 0.9864 grad_norm 1.27 (11.8s)\n[ 2385.2s] [B-muon] step 3/24: loss 0.4300 grad_norm 0.89 (12.1s)\n[ 2397.4s] [B-muon] step 4/24: loss 0.7872 grad_norm 2.41 (12.2s)\n[ 2409.6s] [B-muon] step 5/24: loss 0.4618 grad_norm 0.89 (12.2s)\n[ 2421.8s] [B-muon] step 6/24: loss 0.5013 grad_norm 1.44 (12.2s)\n[ 2433.9s] [B-muon] step 7/24: loss 0.4131 grad_norm 3.31 (12.2s)\n[ 2446.2s] [B-muon] step 8/24: loss 0.5261 grad_norm 1.76 (12.2s)\n[ 2458.4s] [B-muon] step 9/24: loss 0.3409 grad_norm 2.59 (12.2s)\n[ 2470.7s] [B-muon] step 10/24: loss 0.5799 grad_norm 2.81 (12.3s)\n[ 2482.9s] [B-muon] step 11/24: loss 0.6686 grad_norm 21.42 (12.2s)\n[ 2495.1s] [B-muon] step 12/24: loss 0.5127 grad_norm 2.18 (12.2s)\n[ 2507.3s] [B-muon] step 13/24: loss 0.9191 grad_norm 4.40 (12.2s)\n[ 2519.5s] [B-muon] step 14/24: loss 0.5804 grad_norm 3.90 (12.2s)\n[ 2531.7s] [B-muon] step 15/24: loss 0.5431 grad_norm 3.16 (12.2s)\n[ 2543.9s] [B-muon] step 16/24: loss 0.7111 grad_norm 5.40 (12.2s)\n[ 2556.2s] [B-muon] step 17/24: loss 0.6990 grad_norm 2.95 (12.2s)\n[ 2568.4s] [B-muon] step 18/24: loss 0.7580 grad_norm 9.57 (12.2s)\n[ 2580.7s] [B-muon] step 19/24: loss 0.4723 grad_norm 19.63 (12.3s)\n[ 2592.9s] [B-muon] step 20/24: loss 0.5121 grad_norm 2.71 (12.2s)\n[ 2605.1s] [B-muon] step 21/24: loss 0.5164 grad_norm 2.64 (12.2s)\n[ 2617.3s] [B-muon] step 22/24: loss 0.4831 grad_norm 7.49 (12.2s)\n[ 2628.2s] [B-muon] step 23/24: loss 0.3510 grad_norm 13.76 (10.8s)\n[ 2640.3s] [B-muon] step 24/24: loss 0.7544 grad_norm 8.18 (12.1s)\n[ 3162.0s] [eval] B-muon (lr 0.005): acc 0.220 (11/50), mean train loss 0.6066\n[ 3162.0s] ALL DONE in 52.7 min\nTRAIN_DONE\n"
+}
