@@ -1,0 +1,16 @@
+{
+  "session": "pessprm-1203d",
+  "account": "cyc236ha",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1203-pessprm-out4/pess_prm_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1203-pessprm-out4/pess_prm_results.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1203-pessprm-out4/pess_prm_progress.json"
+  ],
+  "pid": "535",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-usw4a0-3vfu1bj09hs9y",
+  "log_tail": "4951457, \"nearest_error_source_accuracy\": 0.9514563106796117, \"arm\": \"pessimistic\", \"model\": \"Qwen/Qwen3.5-9B\", \"tier\": \"qwen3.5-9b\", \"loss_first5\": 2.422668972611427, \"loss_last5\": 0.8325293438509107, \"opt_steps\": 60, \"lora_r\": 32, \"lora_alpha\": 64}\n[  1988.4s] === arm: binary (LoRA r=32) ===\n/usr/local/lib/python3.13/dist-packages/peft/mapping_func.py:148: UserWarning: You are trying to modify a model with PEFT for a second time. If you want to reload the model with a different config, make sure to call `.unload()` before.\n  warnings.warn(\n/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py:342: UserWarning: Already found a `peft_config` attribute in the model. This will lead to having multiple adapters in the model. Make sure to know what you are doing!\n  warnings.warn(\n[  1996.1s] probe training step loss 2.5280 (VRAM 7.35 GB)\n[  1996.1s] trainable: LoRA 58.2M + heads 45.1K; VRAM 7.35 GB\n[  2019.5s] [binary] step 1/60: loss 0.0813 (VRAM 7.79 GB)\n[  2249.0s] [binary] step 10/60: loss 0.7583 (VRAM 7.79 GB)\n[  2516.9s] [binary] step 20/60: loss 0.0000 (VRAM 7.79 GB)\n[  2775.4s] [binary] step 30/60: loss 0.2447 (VRAM 7.79 GB)\n[  3028.9s] [binary] step 40/60: loss 0.0001 (VRAM 7.79 GB)\n[  3297.2s] [binary] step 50/60: loss 0.0001 (VRAM 7.79 GB)\n[  3555.7s] [binary] step 60/60: loss 0.0004 (VRAM 7.79 GB)\n[  3555.7s] [binary] loss first-5 1.0357 -> last-5 0.0001\n[  3689.1s] [binary] eval: {\"error_f1\": 1.0, \"naive_error_f1\": 0.9576547231270358, \"macro_f1\": 0.4869109947643979, \"inherited_accuracy\": 0.0, \"source_accuracy\": 0.1650485436893204, \"source_accuracy_undetected\": 0.0, \"n_inherited\": 103, \"n_inherited_undetected\": 0, \"first_error_source_accuracy\": 0.8932038834951457, \"nearest_error_source_accuracy\": 0.3883495145631068, \"arm\": \"binary\", \"model\": \"Qwen/Qwen3.5-9B\", \"tier\": \"qwen3.5-9b\", \"loss_first5\": 1.0356578469276427, \"loss_last5\": 0.00012786893821612467, \"opt_steps\": 60, \"lora_r\": 32, \"lora_alpha\": 64}\n[  3689.2s] ALL DONE in 61.5 min\nTRAIN_DONE\n"
+}
