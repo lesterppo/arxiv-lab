@@ -1,0 +1,24 @@
+[package]
+name = "pessimistic-prm-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the pessimistic process-supervision mechanism from lesterppo/arxiv-lab (arXiv:2612.04036): 3-label step supervision with source-indexed revision"
+license = "MIT"
+
+[lib]
+name = "pessimistic_prm_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pessprm-verify"
+path = "src/bin/verify.rs"
+
+[[bin]]
+name = "pessprm-parity"
+path = "src/bin/parity.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
