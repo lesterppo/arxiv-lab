@@ -1,0 +1,90 @@
+{
+    "distribution": {
+        "n_runs": 5000,
+        "ks": 0.008800000000000002,
+        "mean_shared": 0.02990342731343116,
+        "mean_indep": 0.010400669871192082,
+        "var_shared": 6.9131450855077805,
+        "var_indep": 6.946959217038242,
+        "var_ratio": 0.9951325277039876,
+        "shared_runs_identical": true,
+        "second_run_cost_tokens": 0,
+        "second_run_hits": 4
+    },
+    "ab": {
+        "n_pairs": 5000,
+        "true_delta": 0.5,
+        "mean_diff_shared": 0.4917235592193286,
+        "mean_diff_indep": 0.4449853046609658,
+        "var_diff_shared": 8.161748990005268,
+        "var_diff_indep": 14.066447698673702,
+        "var_ratio": 0.5802281546018775,
+        "analytic_var_ratio": 0.5714285714285714,
+        "pair_cost_ratio": 0.625,
+        "pairs_needed_ratio": 0.5802281546018775,
+        "matched_precision_cost_ratio": 0.36264259662617343
+    },
+    "replicates": {
+        "n_sets": 5000,
+        "n_reps": 8,
+        "var_mean_numbered": 5.959556702010872,
+        "var_mean_shared": 6.9131450855077805,
+        "var_mean_replicate": 0.8610568468429636,
+        "var_mean_independent": 0.8610568468429636,
+        "ratio_numbered": 6.921211675932186,
+        "ratio_shared": 8.028674425915778,
+        "ratio_replicate": 1,
+        "frac_sets_all_identical_numbered": 0,
+        "frac_sets_all_identical_shared": 1,
+        "frac_sets_all_identical_replicate": 0,
+        "frac_sets_all_identical_independent": 0,
+        "analytic_ratio_numbered": 7,
+        "analytic_ratio_shared": 8
+    },
+    "savings": {
+        "pipeline": {
+            "full_tokens": 900,
+            "edit_tokens": 400,
+            "token_ratio": 0.4444444444444444,
+            "full_cpu": 90,
+            "edit_cpu": 40,
+            "cpu_ratio": 0.4444444444444444,
+            "speedup": 2.25,
+            "executed_edit": [
+                5,
+                6,
+                7,
+                8
+            ]
+        },
+        "repair": {
+            "full_tokens": 1000,
+            "edit_tokens": 350,
+            "token_ratio": 0.35,
+            "full_cpu": 150,
+            "edit_cpu": 60,
+            "cpu_ratio": 0.4,
+            "speedup": 2.857142857142857,
+            "executed_edit": [
+                3,
+                5
+            ]
+        }
+    },
+    "nonmodel": {
+        "numbered": {
+            "run1_tokens": 1500,
+            "run2_tokens": 1500,
+            "run2_cost_ratio": 1,
+            "a_identical": false,
+            "b_identical": false
+        },
+        "shared": {
+            "run1_tokens": 1500,
+            "run2_tokens": 0,
+            "run2_cost_ratio": 0,
+            "a_identical": true,
+            "b_identical": true
+        }
+    }
+}
