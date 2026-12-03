@@ -1,0 +1,67 @@
+{
+  "paper": "2612.04036",
+  "model": "Qwen/Qwen3.5-9B",
+  "tier": "qwen3.5-9b",
+  "tiers_tried": [
+    {
+      "tier": "qwen3.5-9b",
+      "model": "Qwen/Qwen3.5-9B",
+      "probe_ok": true
+    }
+  ],
+  "config": {
+    "train_n": 240,
+    "eval_n": 120,
+    "opt_steps": 60,
+    "batch": 2,
+    "grad_accum": 4,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "lora_lr": 0.0001,
+    "head_lr": 0.001,
+    "lambda_source": 1.0,
+    "tau": 0.5
+  },
+  "arms": {
+    "pessimistic": {
+      "error_f1": 0.9794520547945206,
+      "naive_error_f1": 0.9576547231270358,
+      "macro_f1": 0.9625104436780454,
+      "inherited_accuracy": 0.4854368932038835,
+      "source_accuracy": 0.5339805825242718,
+      "source_accuracy_undetected": 0.6666666666666666,
+      "n_inherited": 103,
+      "n_inherited_undetected": 3,
+      "first_error_source_accuracy": 0.8932038834951457,
+      "nearest_error_source_accuracy": 0.9514563106796117,
+      "arm": "pessimistic",
+      "model": "Qwen/Qwen3.5-9B",
+      "tier": "qwen3.5-9b",
+      "loss_first5": 2.422668972611427,
+      "loss_last5": 0.8325293438509107,
+      "opt_steps": 60,
+      "lora_r": 32,
+      "lora_alpha": 64
+    },
+    "binary": {
+      "error_f1": 1.0,
+      "naive_error_f1": 0.9576547231270358,
+      "macro_f1": 0.4869109947643979,
+      "inherited_accuracy": 0.0,
+      "source_accuracy": 0.1650485436893204,
+      "source_accuracy_undetected": 0.0,
+      "n_inherited": 103,
+      "n_inherited_undetected": 0,
+      "first_error_source_accuracy": 0.8932038834951457,
+      "nearest_error_source_accuracy": 0.3883495145631068,
+      "arm": "binary",
+      "model": "Qwen/Qwen3.5-9B",
+      "tier": "qwen3.5-9b",
+      "loss_first5": 1.0356578469276427,
+      "loss_last5": 0.00012786893821612467,
+      "opt_steps": 60,
+      "lora_r": 32,
+      "lora_alpha": 64
+    }
+  }
+}
