@@ -1,0 +1,20 @@
+[package]
+name = "copula-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the Copula sharing mechanism from lesterppo/arxiv-lab (arXiv:2612.00629): purpose-keyed sharing of stochastic DAG nodes across runs, numbered-cache baseline, variance and savings experiments"
+license = "MIT"
+
+[lib]
+name = "copula_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "copula"
+path = "src/bin/copula.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
