@@ -1,0 +1,32 @@
+{
+    "ab_200k": {
+        "n_pairs": 200000,
+        "true_delta": 0.5,
+        "mean_diff_shared": 0.5045859790210652,
+        "mean_diff_indep": 0.5009129149153867,
+        "var_diff_shared": 8.008910678121975,
+        "var_diff_indep": 13.950989490971368,
+        "var_ratio": 0.5740747409569109,
+        "analytic_var_ratio": 0.5714285714285714,
+        "pair_cost_ratio": 0.625,
+        "pairs_needed_ratio": 0.5740747409569109,
+        "matched_precision_cost_ratio": 0.3587967130980693
+    },
+    "replicates_100k": {
+        "n_sets": 100000,
+        "n_reps": 8,
+        "var_mean_numbered": 6.078452071121448,
+        "var_mean_shared": 6.964814088994773,
+        "var_mean_replicate": 0.8693426185461085,
+        "var_mean_independent": 0.8693426185461085,
+        "ratio_numbered": 6.992009757081818,
+        "ratio_shared": 8.011587077880469,
+        "ratio_replicate": 1,
+        "frac_sets_all_identical_numbered": 0,
+        "frac_sets_all_identical_shared": 1,
+        "frac_sets_all_identical_replicate": 0,
+        "frac_sets_all_identical_independent": 0,
+        "analytic_ratio_numbered": 7,
+        "analytic_ratio_shared": 8
+    }
+}
