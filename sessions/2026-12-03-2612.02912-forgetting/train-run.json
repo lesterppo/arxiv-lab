@@ -1,0 +1,16 @@
+{
+  "session": "forget-1203d",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1203-forget-out/forget_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1203-forget-out/forget_results.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1203-forget-out/forget_progress.json"
+  ],
+  "pid": "432",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ass1c2-1ii3vdyu210zk",
+  "log_tail": "878 (14.5s)\n[ 4890.4s] [causal-restore] step 5/24: loss 0.5138 (14.5s)\n[ 4904.8s] [causal-restore] step 6/24: loss 0.4882 (14.4s)\n[ 4919.3s] [causal-restore] step 7/24: loss 0.2640 (14.5s)\n[ 4933.9s] [causal-restore] step 8/24: loss 0.2304 (14.5s)\n[ 4948.4s] [causal-restore] step 9/24: loss 0.4282 (14.5s)\n[ 4962.8s] [causal-restore] step 10/24: loss 0.5723 (14.4s)\n[ 4977.4s] [causal-restore] step 11/24: loss 0.5639 (14.6s)\n[ 4991.9s] [causal-restore] step 12/24: loss 0.5855 (14.5s)\n[ 5006.4s] [causal-restore] step 13/24: loss 0.3204 (14.5s)\n[ 5021.0s] [causal-restore] step 14/24: loss 0.9030 (14.6s)\n[ 5035.4s] [causal-restore] step 15/24: loss 0.5020 (14.5s)\n[ 5049.9s] [causal-restore] step 16/24: loss 0.3009 (14.5s)\n[ 5064.5s] [causal-restore] step 17/24: loss 0.2416 (14.5s)\n[ 5079.1s] [causal-restore] step 18/24: loss 0.5848 (14.6s)\n[ 5093.7s] [causal-restore] step 19/24: loss 0.2302 (14.6s)\n[ 5108.3s] [causal-restore] step 20/24: loss 0.5084 (14.6s)\n[ 5122.8s] [causal-restore] step 21/24: loss 0.5383 (14.5s)\n[ 5137.4s] [causal-restore] step 22/24: loss 0.3616 (14.6s)\n[ 5152.0s] [causal-restore] step 23/24: loss 0.6149 (14.6s)\n[ 5166.6s] [causal-restore] step 24/24: loss 0.5604 (14.6s)\n[ 5203.2s] [causal] collected X for 19 targets (512 tokens each)\n[ 6152.5s] [causal:principal] acc 0.600 (30/50) | forget dNLL -0.0221 (ratio vs source None) | KL 0.42249\n[ 6152.7s] [causal] FAILED: RuntimeError: Expected all tensors to be on the same device, but got mat2 is on cpu, different from other tensors on cuda:0 (when checking argument in method wrapper_CUDA_mm)\n[ 6152.8s] [analysis] KL on new task: Spearman None, pooled isotonic R2 None, LOO []\n[ 6152.8s] [analysis] weight distance ||dW||_F: Spearman None, pooled isotonic R2 None, LOO []\n[ 6152.8s] [analysis] K-FAC tr(dW^T G dW Sigma): Spearman None, pooled isotonic R2 None, LOO []\n[ 6152.8s] [analysis] gradient-free ||dW||_Sigma^2: Spearman None, pooled isotonic R2 None, LOO []\n[ 6152.8s] ALL DONE in 102.5 min\nTRAIN_DONE\n"
+}
