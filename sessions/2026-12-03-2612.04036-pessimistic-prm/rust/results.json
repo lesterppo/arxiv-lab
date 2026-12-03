@@ -1,0 +1,90 @@
+{
+  "paper": "2612.04036",
+  "verify_seed_42": {
+    "source_accuracy": {
+      "n_inherited": 2147,
+      "n_undetected": 532,
+      "prm_overall": 0.749,
+      "prm_undetected": 0.421,
+      "first_error_overall": 0.441,
+      "first_error_undetected": 0.0,
+      "nearest_error_overall": 0.504,
+      "nearest_error_undetected": 0.0
+    },
+    "error_detection_f1": {
+      "n_traces": 2000,
+      "ours": 0.855,
+      "binary": 0.689,
+      "naive": 0.768
+    },
+    "macro_f1": 0.788,
+    "inherited_accuracy": 0.677,
+    "revision": {
+      "n_traces_with_error": 938,
+      "predicted_source": 0.717,
+      "first_error": 0.697,
+      "n_undetected": 244,
+      "predicted_source_undetected": 0.533,
+      "first_error_undetected": 0.107
+    },
+    "scrm": {
+      "n_questions": 2000,
+      "n_traces": 4,
+      "ours": 0.77,
+      "binary": 0.766,
+      "naive": 0.745
+    }
+  },
+  "verify_seed_12345": {
+    "source_accuracy": {
+      "n_inherited": 2183,
+      "n_undetected": 541,
+      "prm_overall": 0.751,
+      "prm_undetected": 0.41,
+      "first_error_overall": 0.407,
+      "first_error_undetected": 0.0,
+      "nearest_error_overall": 0.467,
+      "nearest_error_undetected": 0.0
+    },
+    "error_detection_f1": {
+      "n_traces": 2000,
+      "ours": 0.862,
+      "binary": 0.692,
+      "naive": 0.76
+    },
+    "macro_f1": 0.788,
+    "inherited_accuracy": 0.692,
+    "revision": {
+      "n_traces_with_error": 949,
+      "predicted_source": 0.707,
+      "first_error": 0.69,
+      "n_undetected": 236,
+      "predicted_source_undetected": 0.441,
+      "first_error_undetected": 0.085
+    },
+    "scrm": {
+      "n_questions": 2000,
+      "n_traces": 4,
+      "ours": 0.77,
+      "binary": 0.766,
+      "naive": 0.745
+    }
+  },
+  "cargo_tests": {
+    "unit": 13,
+    "deep": 6,
+    "passed": 19,
+    "failed": 0
+  },
+  "parity_sweep": {
+    "cases": 700,
+    "trace_cases": 500,
+    "scrm_cases": 200,
+    "mismatches": 0,
+    "worst_float_diff": 1.11e-16
+  },
+  "soak": {
+    "traces": 100000,
+    "note": "in deep tests, ~0.1s"
+  }
+}
