@@ -47,6 +47,15 @@ here:
   only when at risk, certifies every release on fresh scenarios and
   repairs by trimming, releasing no plan an independent re-simulation
   rejects at about half the component calls of always solving jointly.
+- ``copula`` (arXiv:2612.00629) — sound sharing of stochastic nodes
+  across runs of agentic systems: sharing a node's sample never
+  changes the distribution any one run sees, only the correlation
+  between runs, so sharing is keyed by purpose (single-run outputs
+  and A/B comparisons share the nodes an edit did not change;
+  replicate means draw independently); the numbered-cache baseline
+  re-reads earlier runs' samples for replicates and numbers model
+  calls only, so a random non-model call upstream forces costly
+  downstream re-execution.
 
 Pure stdlib. No numpy needed.
 """
@@ -111,6 +120,28 @@ from arxiv_lab.harness.shared_resource import (
     slack_gate,
     trim_plan,
 )
+from arxiv_lab.harness.copula import (
+    AB_DAG,
+    NONMODEL_DAG,
+    PIPELINE_DAG,
+    REPAIR_DAG,
+    Dag,
+    Node,
+    Store,
+    analytic_ab_var_ratio,
+    analytic_replicate_ratio,
+    experiment_ab,
+    experiment_distribution,
+    experiment_nonmodel,
+    experiment_replicates,
+    experiment_savings,
+    ks_statistic,
+    policy_for_purpose,
+    run_ab_pair,
+    run_all_experiments,
+    run_dag,
+    run_replicate_set,
+)
 
 __all__ = [
     "PrefillBudget",
@@ -161,4 +192,24 @@ __all__ = [
     "sequential_compose",
     "slack_gate",
     "trim_plan",
+    "AB_DAG",
+    "NONMODEL_DAG",
+    "PIPELINE_DAG",
+    "REPAIR_DAG",
+    "Dag",
+    "Node",
+    "Store",
+    "analytic_ab_var_ratio",
+    "analytic_replicate_ratio",
+    "experiment_ab",
+    "experiment_distribution",
+    "experiment_nonmodel",
+    "experiment_replicates",
+    "experiment_savings",
+    "ks_statistic",
+    "policy_for_purpose",
+    "run_ab_pair",
+    "run_all_experiments",
+    "run_dag",
+    "run_replicate_set",
 ]
