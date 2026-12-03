@@ -104,4 +104,16 @@ details, App. D metrics). AGENT 4, TUNE 4.
 
 ## Push + verify
 
-[PENDING — after the training track lands.]
+Pushed 23 files to `lesterppo/arxiv-lab` via `gh-ai file-write`
+(session README/RUN_LOG/driver/results/metrics/progress/4×
+train-run JSONs; `src/arxiv_lab/agent/pessimistic_prm.py`;
+`tests/test_pessimistic_prm_cpu.py`; rust Cargo.toml/Cargo.lock/
+README/results.json/src lib+2 bins/tests unit+deep+parity_sweep+
+parity_cases). Secrets check clean. Blob-sha verified **23/23**:
+16 via `workflow/verify_push.py` (the 9 "unverified" entries it
+lists are all `rust/target/` build-fingerprint JSONs — never pushed,
+correctly so) + 7 by hand against the recursive tree API
+(`verify_push.py`'s TEXT_EXT omits `.rs`/`.toml`/`.lock`):
+Cargo.toml, Cargo.lock, lib.rs, verify.rs, parity.rs, unit.rs,
+deep.rs — all match. `rust/target/` and `__pycache__/` were never
+pushed.
