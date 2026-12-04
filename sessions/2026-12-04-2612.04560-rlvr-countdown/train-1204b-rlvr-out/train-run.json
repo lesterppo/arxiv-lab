@@ -1,0 +1,16 @@
+{
+  "session": "rlvr-1204b",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-04-2612.04560-rlvr-countdown/train-1204b-rlvr-out/rlvr_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-04-2612.04560-rlvr-countdown/train-1204b-rlvr-out/rlvr_results.json",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-04-2612.04560-rlvr-countdown/train-1204b-rlvr-out/rlvr_progress.json"
+  ],
+  "pid": "772",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-use1c0-2sbbcs2apk2w",
+  "log_tail": "wards/reward_fn/mean': '0', 'rewards/reward_fn/std': '0', 'reward': '0', 'reward_std': '0', 'frac_reward_zero_std': '1', 'entropy': '0.6158', 'clip_ratio/low_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/high_max': '0', 'clip_ratio/region_mean': '0', 'step_time': '139.8', 'epoch': '0.1333'}\n{'train_runtime': '1129', 'train_samples_per_second': '0.057', 'train_steps_per_second': '0.007', 'train_loss': '-3.26e-09', 'epoch': '0.1333'}\n[ 9867.6s] [eval:seed20261206] countdown acc 0.100 (3/30) mean_words 66.0 degenerate 0\n[10170.9s] [eval:seed20261206] gsm_standard: strict 0.150 flex 0.000 (3/20)\n[10475.4s] [eval:seed20261206] gsm_trainfmt: strict 0.150 flex 0.150 (3/20)\n[11175.8s] [eval:seed20261206] pass@4: countdown 0.667\n[11175.8s] [seed20261206] summary: {\"seed\": 20261206, \"model\": \"Qwen/Qwen3.5-9B\", \"steps_done\": 8, \"stop_reason\": null, \"train_rollouts\": 64, \"cum_zero_var_frac\": 0.6875, \"zero_var_frac_per_step\": [0.5, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 1.0], \"mean_entropy\": 0.569325, \"mean_entropy_per_step\": [0.6964, 0.5686, 0.5067, 0.5478, 0.6082, 0.522, 0.4891, 0.6158], \"mean_reward\": 0.09375, \"mean_words_per_step\": [60.5, 57.0, 63.2, 56.0, 58.6, 60.4, 59.1, 59.2], \"mean_step_time_s\": 141.07581987977028, \"eval\": {\"countdown_acc\": 0.1, \"countdown_correct\": 3, \"countdown_n\": 30, \"countdown_mean_words\": 66.03333333333333, \"countdown_degenerate\": 0, \"gsm_standard_strict\": 0.15, \"gsm_standard_flex\": 0.0, \"gsm_trainfmt_strict\": 0.15, \"gsm_trainfmt_flex\": 0.15, \"pass4_countdown\": 0.6666666666666666}}\n[11175.9s] verdict: SUPPORTED \u2014 All 3 GRPO seeds completed on Qwen/Qwen3.5-9B. Countdown accs [0.133, 0.1, 0.1] (spread 3.3pp); early-shortening seeds []; GSM8K strict-vs-flex gaps [-0.05, -0.05, -0.15]; pass@4 Countdown deltas vs base [0.083, -0.083, 0.333]. Directional reproduction of the paper's evaluation-gap phenomena at bounded scale (3 seeds, 8 steps, pass@4 proxy for pass@64) \u2014 see analysis.\n[11175.9s] total elapsed 186.3 min\nTRAIN_DONE\n"
+}
