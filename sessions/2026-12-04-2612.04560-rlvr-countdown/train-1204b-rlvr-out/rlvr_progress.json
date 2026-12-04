@@ -1,0 +1,12 @@
+{
+  "status": "SUPPORTED",
+  "elapsed_s": 11175.903367042542,
+  "tiers_tried": [
+    {
+      "tier": "qwen3.5-9b",
+      "model": "Qwen/Qwen3.5-9B",
+      "probe_ok": true,
+      "probe_secs": 1.4356672763824463
+    }
+  ]
+}
