@@ -117,3 +117,86 @@ correctly so) + 7 by hand against the recursive tree API
 Cargo.toml, Cargo.lock, lib.rs, verify.rs, parity.rs, unit.rs,
 deep.rs — all match. `rust/target/` and `__pycache__/` were never
 pushed.
+
+## Retry staged 2026-12-04 (not yet run, awaiting Peter's tap)
+
+- New driver `colab_pessimistic_prm_retry.py` (Dec 3 driver untouched as
+  the record): OPT_STEPS 60 -> 150, TRAIN_N 240 -> 600, new-error-while-
+  active 0.05 -> 0.20 (inherit 0.85 -> 0.70, correction 0.10 unchanged),
+  operands 2-12 -> 2-29, and `model.unload()` before each `del model`
+  (probe-OOM path + arm cleanup) to kill the PEFT double-wrap warning
+  the Dec 3 binary arm hit (see train-run-1203d.json log tail).
+- Verified 2026-12-04 ~17:20 HKT, CPU-only: `python3
+  colab_pessimistic_prm_retry.py --smoke` prints clean traces;
+  2000-trace comparison vs Dec 3 generator (seed 42): traces with
+  >=2 independent errors 5.6% -> 15.2%, mean errors/trace 0.45 -> 0.59,
+  any-error rate ~39% unchanged, label mix ~unchanged, 0 label/source
+  invariant violations in either generator. Syntax OK; diff vs Dec 3
+  driver confined to the intended lines.
+- Planned account cyc236es (per 2026-12-04 08:33 HKT note), after the
+  Dec 4 12:20 daily run; est. 2-2.5x the Dec 3 61.5 min (~2-2.5 h).
+  NOTE: the Dec 4 daily training leg landed on kyu008008 by capacity
+  fallback, so rotation now reads 2026-12-04 kyu008008 and Dec 5 daily
+  picks kyu009009 -- the morning note's "tomorrow kyu008008" side
+  effect is stale. Run the retry on cyc236es EXPLICITLY (not --rotate)
+  so tomorrow's pick is untouched. Tokens: all 5 rotation accounts
+  confirmed OK by watchdog Dec 3 night; re-check on provision failure.
+- The Dec 3 `colab_pessimistic_prm.py` + README retry recipe are NOT
+  edited; this retry file is the launch artifact. Push the retry
+  results + this file only after a run completes.
+
+## Retry 2026-12-04 (Peter tapped "今晚跑" 22:29 HKT)
+
+- Launch 22:30 HKT Dec 4, session `pessprm-1204-retry`, driver
+  `colab_pessimistic_prm_retry.py` (150 steps, TRAIN_N 600, harder
+  data), isolated registry `colab-registry-pessprm-1204-retry.json`,
+  out-dir `train-1204-pessprm-retry-out`. Monitor killed TWICE by
+  SIGTERM (VM replacement); re-attached both times with `train
+  --watch-only --pid 599` (same session/registry/results/out-dir/
+  done-marker). Final watch-only completed DONE in 164.5 min total.
+- cyc236es (explicit, `--max-accounts 1`, NOT --rotate): attempt 1
+  PROVISION_FAILED `auth-expired` (22:30), attempt 2 `capacity`,
+  attempt 3 `capacity`, attempt 4 in retry loop `auth-expired`
+  again — 3 attempts over ~15 min, all failed. Token re-check
+  (`token status`): cyc236es access token was refreshed 22:30 HKT
+  (expiry 23:30 HKT) and train's pre-flight refresh SUCCEEDED, so
+  the refresh token is ALIVE — the Dec 3 "dead refresh token, needs
+  fresh browser OAuth" diagnosis is CONTRADICTED. The `auth-expired`
+  label comes from `parse_error` matching any "auth"+"expired/
+  invalid" text in `new` output, and the raw CLI log shows the
+  assign GET returning 200 with a token; the failure is inside
+  session creation, not token refresh. Do NOT send Peter for a
+  fresh OAuth on this evidence; cyc236es needs a fresh look at the
+  `new` failure instead (or a later retry — it may be transient /
+  capacity misclassified).
+- Recorded fallback: cyc236ha (explicit `--account`, `--max-accounts
+  1`, NOT --rotate), provisioned 22:47 HKT, endpoint
+  gpu-t4-s-ass1c0-bjy8bdjjd3fd, driver PID 599. Rotation file stayed
+  `2026-12-04 kyu008008` throughout; Dec 5 daily pick kyu009009
+  untouched. Retry loop script saved as `retry_loop.sh`.
+- Results (Qwen3.5-9B NF4 QLoRA r=32/alpha=64, 150 steps/arm, 600
+  train / 120 eval): pessimistic loss 2.284 -> 0.424 (Dec 3:
+  2.423 -> 0.833); error F1 0.9946 vs binary 1.0 (ceiling HOLDS —
+  criterion (b) fails); source acc. 0.615 vs first-error 0.738 /
+  nearest-error 1.0 (criterion (a) fails); inherited acc. 0.615
+  (Dec 3: 0.485); macro-F1 0.997; n_inherited 122, undetected-source
+  subset n=0. Binary loss 0.646 -> 0.0000, error F1 1.0, naive F1
+  0.927. Files: `pess_prm_results_retry.json`,
+  `pess_prm_metrics_retry.csv`, `pess_prm_progress_retry.json`,
+  `train-run-1204-retry.json` (+ 3 cyc236es attempt JSONs).
+- `unload()` fix HELD: 0 UserWarnings in the log tail, no PEFT
+  double-wrap mentions; binary probe loss 0.786 (fresh adapter).
+  The Dec 3 binary-arm caveat is closed.
+- Interpretation: nearest-error is a near-ORACLE on this generator
+  BY CONSTRUCTION — an inherited step's source is by definition
+  the latest ERROR step (the active error) unless a correction
+  intervened, so as error detection approaches perfection
+  (F1 0.995) nearest-error -> 1.0 and no learned head can beat it.
+  The undetected-source subset — the paper's key discriminator —
+  has n=0 here, so it cannot even be evaluated. The retry improves
+  the head (source 0.534 -> 0.615, inherited 0.485 -> 0.615, loss
+  0.833 -> 0.424) but the test design cannot discriminate the
+  paper's source claim at this scale. A fairer next test needs
+  traces where the source is NOT the nearest error (e.g. an older
+  error re-activated after a correction, interleaved error chains).
+  Verdict stays PARTIAL.
