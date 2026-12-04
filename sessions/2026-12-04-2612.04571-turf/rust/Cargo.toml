@@ -1,0 +1,20 @@
+[package]
+name = "turf-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the TURF uncertainty mechanism from lesterppo/arxiv-lab (arXiv:2612.04571): outcome-grounded risk ranking for tool-interacting LLM agents from repeated rollouts, plus the Bayesian adaptive stopping rule"
+license = "MIT"
+
+[lib]
+name = "turf_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "turf"
+path = "src/bin/turf.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
