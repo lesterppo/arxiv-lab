@@ -1,0 +1,16 @@
+{
+  "session": "pessprm-1204-retry",
+  "account": "cyc236ha",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1204-pessprm-retry-out/pess_prm_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1204-pessprm-retry-out/pess_prm_results.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1204-pessprm-retry-out/pess_prm_progress.json"
+  ],
+  "pid": "599",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ass1c0-bjy8bdjjd3fd",
+  "log_tail": ", \"arm\": \"pessimistic\", \"model\": \"Qwen/Qwen3.5-9B\", \"tier\": \"qwen3.5-9b\", \"loss_first5\": 2.283575567603111, \"loss_last5\": 0.42380302964738803, \"opt_steps\": 150, \"lora_r\": 32, \"lora_alpha\": 64}\n[  5103.5s] === arm: binary (LoRA r=32) ===\n[  5111.2s] probe training step loss 0.7859 (VRAM 7.35 GB)\n[  5111.2s] trainable: LoRA 58.2M + heads 45.1K; VRAM 7.35 GB\n[  5141.8s] [binary] step 1/150: loss 0.8052 (VRAM 7.79 GB)\n[  5417.7s] [binary] step 10/150: loss 1.3966 (VRAM 7.79 GB)\n[  5709.3s] [binary] step 20/150: loss 0.0480 (VRAM 7.79 GB)\n[  6007.5s] [binary] step 30/150: loss 0.0489 (VRAM 7.79 GB)\n[  6333.6s] [binary] step 40/150: loss 0.0342 (VRAM 7.79 GB)\n[  6630.4s] [binary] step 50/150: loss 0.0020 (VRAM 7.79 GB)\n[  6958.8s] [binary] step 60/150: loss 0.0003 (VRAM 7.79 GB)\n[  7264.9s] [binary] step 70/150: loss 0.0004 (VRAM 7.79 GB)\n[  7571.2s] [binary] step 80/150: loss 0.0000 (VRAM 7.79 GB)\n[  7867.0s] [binary] step 90/150: loss 0.0000 (VRAM 7.79 GB)\n[  8160.6s] [binary] step 100/150: loss 0.0000 (VRAM 7.79 GB)\n[  8477.3s] [binary] step 110/150: loss 0.0000 (VRAM 7.79 GB)\n[  8779.5s] [binary] step 120/150: loss 0.0000 (VRAM 7.79 GB)\n[  9098.7s] [binary] step 130/150: loss 0.0000 (VRAM 7.79 GB)\n[  9410.1s] [binary] step 140/150: loss 0.0000 (VRAM 7.79 GB)\n[  9717.2s] [binary] step 150/150: loss 0.0000 (VRAM 7.79 GB)\n[  9717.2s] [binary] loss first-5 0.6459 -> last-5 0.0000\n[  9869.2s] [binary] eval: {\"error_f1\": 1.0, \"naive_error_f1\": 0.9273182957393484, \"macro_f1\": 0.5026881720430108, \"inherited_accuracy\": 0.0, \"source_accuracy\": 0.26229508196721313, \"source_accuracy_undetected\": 0.0, \"n_inherited\": 122, \"n_inherited_undetected\": 0, \"first_error_source_accuracy\": 0.7377049180327869, \"nearest_error_source_accuracy\": 0.4344262295081967, \"arm\": \"binary\", \"model\": \"Qwen/Qwen3.5-9B\", \"tier\": \"qwen3.5-9b\", \"loss_first5\": 0.645872437953949, \"loss_last5\": 4.909582713708005e-07, \"opt_steps\": 150, \"lora_r\": 32, \"lora_alpha\": 64}\n[  9869.3s] ALL DONE in 164.5 min\nTRAIN_DONE\n"
+}
