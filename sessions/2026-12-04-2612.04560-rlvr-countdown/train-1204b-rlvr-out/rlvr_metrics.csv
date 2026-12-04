@@ -1,0 +1,47 @@
+kind,step,seed,model,mean_reward,mean_entropy,mean_completion_words,zero_var_frac,cum_zero_var_frac,lr,loss,step_time_s,eval_n,eval_correct,eval_acc,notes
+tier,,,Qwen/Qwen3.5-9B,,,,,,,,,,,,"{""tier"": ""qwen3.5-9b"", ""probe_ok"": true, ""probe_secs"": 1.4}"
+eval,,baseline,Qwen/Qwen3.5-9B,,,70.2,,,,,,30,4,0.1333,countdown greedy degenerate=0
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,20,2,0.1,gsm_standard flex=0.050 (1/20)
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,20,3,0.15,gsm_trainfmt flex=0.100 (2/20)
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,20,3,0.15,gsm_noformat flex=0.150 (3/20)
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,12,,0.3333,pass@4 countdown
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,12,,0.6667,pass@4 gsm
+step,1,seed20261204,Qwen/Qwen3.5-9B,0.0,0.5985,55.5,1.0,1.0,4.8096988312782174e-05,,139.5,,,,
+step,2,seed20261204,Qwen/Qwen3.5-9B,0.0,0.6168,56.6,1.0,1.0,4.267766952966369e-05,,140.1,,,,
+step,3,seed20261204,Qwen/Qwen3.5-9B,0.0,0.5961,59.5,1.0,1.0,3.456708580912725e-05,,140.1,,,,
+step,4,seed20261204,Qwen/Qwen3.5-9B,0.125,0.5631,59.5,0.5,0.875,2.5e-05,,141.5,,,,
+step,5,seed20261204,Qwen/Qwen3.5-9B,0.0,0.6722,61.4,1.0,0.9,1.5432914190872757e-05,,140.3,,,,
+step,6,seed20261204,Qwen/Qwen3.5-9B,0.0,0.6289,59.1,1.0,0.9167,7.3223304703363135e-06,,139.8,,,,
+step,7,seed20261204,Qwen/Qwen3.5-9B,0.25,0.6164,60.4,0.0,0.7857,1.9030116872178316e-06,,143.1,,,,
+step,8,seed20261204,Qwen/Qwen3.5-9B,0.0,0.6324,59.0,1.0,0.8125,0.0,,140.1,,,,
+eval,,seed20261204,Qwen/Qwen3.5-9B,,,71.4,,,,,,30,4,0.1333,countdown greedy degenerate=0
+eval,,seed20261204,Qwen/Qwen3.5-9B,,,,,,,,,20,2,0.1,gsm_standard flex=0.050 (1/20)
+eval,,seed20261204,Qwen/Qwen3.5-9B,,,,,,,,,20,4,0.2,gsm_trainfmt flex=0.150 (3/20)
+eval,,seed20261204,Qwen/Qwen3.5-9B,,,,,,,,,12,,0.4167,pass@4 countdown
+seed_summary,,seed20261204,Qwen/Qwen3.5-9B,,,,,0.8125,,,,30,,0.1333,"{""seed"": 20261204, ""model"": ""Qwen/Qwen3.5-9B"", ""steps_done"": 8, ""stop_reason"": null, ""train_rollouts"": 64, ""cum_zero_var_frac"": 0.8125, ""zero_var_frac_per_step"": [1.0, 1.0, 1.0, 0.5, 1.0, 1.0, 0.0, 1.0], ""mean_entropy"": 0.61555, ""mean_entropy_per_step"": [0.5985, 0.6168, 0.5961, 0.5631, 0.6722, 0.6289, 0.6164, 0.6324], ""mean_reward"": 0.046875, ""mean_words_per_step"": [55.5, 56.6, 59.5, 59.5, 61.4, 59.1, 60.4, 59.0], ""mean_step_time_s"": 140.57972261309624, ""eval"": {""countdown_acc"": 0.13333333333333333, ""countdown_correct"": 4, ""countdown_n"": 30, ""countdown_mean_words"": 71.43333333333334, ""countdown_degenerate"": 0, ""gsm_standard_strict"": 0.1, ""gsm_standard_flex"": 0.05, ""gsm_trainfmt_strict"": 0.2, ""gsm_trainfmt_flex"": 0.15, ""pass4_countdown"": 0.4166666666666667}}"
+step,1,seed20261205,Qwen/Qwen3.5-9B,0.0,0.6247,57.8,1.0,1.0,4.8096988312782174e-05,,139.0,,,,
+step,2,seed20261205,Qwen/Qwen3.5-9B,0.0,0.6634,61.4,1.0,1.0,4.267766952966369e-05,,139.8,,,,
+step,3,seed20261205,Qwen/Qwen3.5-9B,0.0,0.5989,62.8,1.0,1.0,3.456708580912725e-05,,139.4,,,,
+step,4,seed20261205,Qwen/Qwen3.5-9B,0.0,0.6326,58.1,1.0,1.0,2.5e-05,,139.2,,,,
+step,5,seed20261205,Qwen/Qwen3.5-9B,0.0,0.5821,58.6,1.0,1.0,1.5432914190872757e-05,,139.3,,,,
+step,6,seed20261205,Qwen/Qwen3.5-9B,0.25,0.6561,60.8,0.0,0.8333,7.3223304703363135e-06,,142.6,,,,
+step,7,seed20261205,Qwen/Qwen3.5-9B,0.125,0.581,55.1,0.5,0.7857,1.9030116872178316e-06,,140.9,,,,
+step,8,seed20261205,Qwen/Qwen3.5-9B,0.25,0.5234,59.8,0.5,0.75,0.0,,140.7,,,,
+eval,,seed20261205,Qwen/Qwen3.5-9B,,,72.2,,,,,,30,3,0.1,countdown greedy degenerate=0
+eval,,seed20261205,Qwen/Qwen3.5-9B,,,,,,,,,20,2,0.1,gsm_standard flex=0.050 (1/20)
+eval,,seed20261205,Qwen/Qwen3.5-9B,,,,,,,,,20,3,0.15,gsm_trainfmt flex=0.100 (2/20)
+eval,,seed20261205,Qwen/Qwen3.5-9B,,,,,,,,,12,,0.25,pass@4 countdown
+seed_summary,,seed20261205,Qwen/Qwen3.5-9B,,,,,0.75,,,,30,,0.1,"{""seed"": 20261205, ""model"": ""Qwen/Qwen3.5-9B"", ""steps_done"": 8, ""stop_reason"": null, ""train_rollouts"": 64, ""cum_zero_var_frac"": 0.75, ""zero_var_frac_per_step"": [1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.5, 0.5], ""mean_entropy"": 0.607775, ""mean_entropy_per_step"": [0.6247, 0.6634, 0.5989, 0.6326, 0.5821, 0.6561, 0.581, 0.5234], ""mean_reward"": 0.078125, ""mean_words_per_step"": [57.8, 61.4, 62.8, 58.1, 58.6, 60.8, 55.1, 59.8], ""mean_step_time_s"": 140.10711762309074, ""eval"": {""countdown_acc"": 0.1, ""countdown_correct"": 3, ""countdown_n"": 30, ""countdown_mean_words"": 72.2, ""countdown_degenerate"": 0, ""gsm_standard_strict"": 0.1, ""gsm_standard_flex"": 0.05, ""gsm_trainfmt_strict"": 0.15, ""gsm_trainfmt_flex"": 0.1, ""pass4_countdown"": 0.25}}"
+step,1,seed20261206,Qwen/Qwen3.5-9B,0.125,0.6964,60.5,0.5,0.5,4.8096988312782174e-05,,140.6,,,,
+step,2,seed20261206,Qwen/Qwen3.5-9B,0.0,0.5686,57.0,1.0,0.75,4.267766952966369e-05,,140.8,,,,
+step,3,seed20261206,Qwen/Qwen3.5-9B,0.0,0.5067,63.2,1.0,0.8333,3.456708580912725e-05,,140.3,,,,
+step,4,seed20261206,Qwen/Qwen3.5-9B,0.0,0.5478,56.0,1.0,0.875,2.5e-05,,139.6,,,,
+step,5,seed20261206,Qwen/Qwen3.5-9B,0.0,0.6082,58.6,1.0,0.9,1.5432914190872757e-05,,140.2,,,,
+step,6,seed20261206,Qwen/Qwen3.5-9B,0.25,0.522,60.4,0.0,0.75,7.3223304703363135e-06,,143.5,,,,
+step,7,seed20261206,Qwen/Qwen3.5-9B,0.375,0.4891,59.1,0.0,0.6429,1.9030116872178316e-06,,142.7,,,,
+step,8,seed20261206,Qwen/Qwen3.5-9B,0.0,0.6158,59.2,1.0,0.6875,0.0,,140.9,,,,
+eval,,seed20261206,Qwen/Qwen3.5-9B,,,66.0,,,,,,30,3,0.1,countdown greedy degenerate=0
+eval,,seed20261206,Qwen/Qwen3.5-9B,,,,,,,,,20,3,0.15,gsm_standard flex=0.000 (0/20)
+eval,,seed20261206,Qwen/Qwen3.5-9B,,,,,,,,,20,3,0.15,gsm_trainfmt flex=0.150 (3/20)
+eval,,seed20261206,Qwen/Qwen3.5-9B,,,,,,,,,12,,0.6667,pass@4 countdown
+seed_summary,,seed20261206,Qwen/Qwen3.5-9B,,,,,0.6875,,,,30,,0.1,"{""seed"": 20261206, ""model"": ""Qwen/Qwen3.5-9B"", ""steps_done"": 8, ""stop_reason"": null, ""train_rollouts"": 64, ""cum_zero_var_frac"": 0.6875, ""zero_var_frac_per_step"": [0.5, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 1.0], ""mean_entropy"": 0.569325, ""mean_entropy_per_step"": [0.6964, 0.5686, 0.5067, 0.5478, 0.6082, 0.522, 0.4891, 0.6158], ""mean_reward"": 0.09375, ""mean_words_per_step"": [60.5, 57.0, 63.2, 56.0, 58.6, 60.4, 59.1, 59.2], ""mean_step_time_s"": 141.07581987977028, ""eval"": {""countdown_acc"": 0.1, ""countdown_correct"": 3, ""countdown_n"": 30, ""countdown_mean_words"": 66.03333333333333, ""countdown_degenerate"": 0, ""gsm_standard_strict"": 0.15, ""gsm_standard_flex"": 0.0, ""gsm_trainfmt_strict"": 0.15, ""gsm_trainfmt_flex"": 0.15, ""pass4_countdown"": 0.6666666666666666}}"
