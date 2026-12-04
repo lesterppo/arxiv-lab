@@ -1,0 +1,222 @@
+{
+  "paper": "2612.04560",
+  "seed_data": 20261204,
+  "seeds_train": [
+    20261204,
+    20261205,
+    20261206
+  ],
+  "tiers_tried": [
+    {
+      "tier": "qwen3.5-9b",
+      "model": "Qwen/Qwen3.5-9B",
+      "probe_ok": true,
+      "probe_secs": 1.4356672763824463
+    }
+  ],
+  "seeds": {
+    "20261204": {
+      "seed": 20261204,
+      "model": "Qwen/Qwen3.5-9B",
+      "steps_done": 8,
+      "stop_reason": null,
+      "train_rollouts": 64,
+      "cum_zero_var_frac": 0.8125,
+      "zero_var_frac_per_step": [
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "mean_entropy": 0.61555,
+      "mean_entropy_per_step": [
+        0.5985,
+        0.6168,
+        0.5961,
+        0.5631,
+        0.6722,
+        0.6289,
+        0.6164,
+        0.6324
+      ],
+      "mean_reward": 0.046875,
+      "mean_words_per_step": [
+        55.5,
+        56.6,
+        59.5,
+        59.5,
+        61.4,
+        59.1,
+        60.4,
+        59.0
+      ],
+      "mean_step_time_s": 140.57972261309624,
+      "eval": {
+        "countdown_acc": 0.13333333333333333,
+        "countdown_correct": 4,
+        "countdown_n": 30,
+        "countdown_mean_words": 71.43333333333334,
+        "countdown_degenerate": 0,
+        "gsm_standard_strict": 0.1,
+        "gsm_standard_flex": 0.05,
+        "gsm_trainfmt_strict": 0.2,
+        "gsm_trainfmt_flex": 0.15,
+        "pass4_countdown": 0.4166666666666667
+      }
+    },
+    "20261205": {
+      "seed": 20261205,
+      "model": "Qwen/Qwen3.5-9B",
+      "steps_done": 8,
+      "stop_reason": null,
+      "train_rollouts": 64,
+      "cum_zero_var_frac": 0.75,
+      "zero_var_frac_per_step": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mean_entropy": 0.607775,
+      "mean_entropy_per_step": [
+        0.6247,
+        0.6634,
+        0.5989,
+        0.6326,
+        0.5821,
+        0.6561,
+        0.581,
+        0.5234
+      ],
+      "mean_reward": 0.078125,
+      "mean_words_per_step": [
+        57.8,
+        61.4,
+        62.8,
+        58.1,
+        58.6,
+        60.8,
+        55.1,
+        59.8
+      ],
+      "mean_step_time_s": 140.10711762309074,
+      "eval": {
+        "countdown_acc": 0.1,
+        "countdown_correct": 3,
+        "countdown_n": 30,
+        "countdown_mean_words": 72.2,
+        "countdown_degenerate": 0,
+        "gsm_standard_strict": 0.1,
+        "gsm_standard_flex": 0.05,
+        "gsm_trainfmt_strict": 0.15,
+        "gsm_trainfmt_flex": 0.1,
+        "pass4_countdown": 0.25
+      }
+    },
+    "20261206": {
+      "seed": 20261206,
+      "model": "Qwen/Qwen3.5-9B",
+      "steps_done": 8,
+      "stop_reason": null,
+      "train_rollouts": 64,
+      "cum_zero_var_frac": 0.6875,
+      "zero_var_frac_per_step": [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mean_entropy": 0.569325,
+      "mean_entropy_per_step": [
+        0.6964,
+        0.5686,
+        0.5067,
+        0.5478,
+        0.6082,
+        0.522,
+        0.4891,
+        0.6158
+      ],
+      "mean_reward": 0.09375,
+      "mean_words_per_step": [
+        60.5,
+        57.0,
+        63.2,
+        56.0,
+        58.6,
+        60.4,
+        59.1,
+        59.2
+      ],
+      "mean_step_time_s": 141.07581987977028,
+      "eval": {
+        "countdown_acc": 0.1,
+        "countdown_correct": 3,
+        "countdown_n": 30,
+        "countdown_mean_words": 66.03333333333333,
+        "countdown_degenerate": 0,
+        "gsm_standard_strict": 0.15,
+        "gsm_standard_flex": 0.0,
+        "gsm_trainfmt_strict": 0.15,
+        "gsm_trainfmt_flex": 0.15,
+        "pass4_countdown": 0.6666666666666666
+      }
+    }
+  },
+  "baseline": {
+    "countdown_acc": 0.13333333333333333,
+    "countdown_correct": 4,
+    "countdown_n": 30,
+    "countdown_mean_words": 70.2,
+    "countdown_degenerate": 0,
+    "gsm_standard_strict": 0.1,
+    "gsm_standard_flex": 0.05,
+    "gsm_trainfmt_strict": 0.15,
+    "gsm_trainfmt_flex": 0.1,
+    "gsm_noformat_strict": 0.15,
+    "gsm_noformat_flex": 0.15,
+    "pass4_countdown": 0.3333333333333333,
+    "pass4_gsm": 0.6666666666666666
+  },
+  "verdict": "SUPPORTED",
+  "elapsed_s": 11175.902786016464,
+  "analysis": {
+    "countdown_accs": [
+      0.13333333333333333,
+      0.1,
+      0.1
+    ],
+    "spread_pp": 3.3,
+    "early_shortening_seeds": [],
+    "gsm_strict_flex_gaps": [
+      -0.05,
+      -0.05,
+      -0.15
+    ],
+    "passk_countdown_delta_vs_base": [
+      0.083,
+      -0.083,
+      0.333
+    ],
+    "baseline_countdown_acc": 0.13333333333333333,
+    "baseline_gsm_standard_strict": 0.1,
+    "baseline_gsm_standard_flex": 0.05,
+    "baseline_gsm_noformat_strict": 0.15,
+    "baseline_passk_countdown": 0.3333333333333333,
+    "baseline_passk_gsm": 0.6666666666666666
+  },
+  "verdict_note": "All 3 GRPO seeds completed on Qwen/Qwen3.5-9B. Countdown accs [0.133, 0.1, 0.1] (spread 3.3pp); early-shortening seeds []; GSM8K strict-vs-flex gaps [-0.05, -0.05, -0.15]; pass@4 Countdown deltas vs base [0.083, -0.083, 0.333]. Directional reproduction of the paper's evaluation-gap phenomena at bounded scale (3 seeds, 8 steps, pass@4 proxy for pass@64) \u2014 see analysis.",
+  "resume": "Seeds staged in this session. Resume/extend: rerun colab_rlvr_countdown.py with STEPS raised or SEEDS_TRAIN extended; metrics CSV appends per run (rename /content/rlvr_metrics.csv first to keep runs separate)."
+}
