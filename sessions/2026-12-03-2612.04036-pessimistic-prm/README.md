@@ -157,6 +157,25 @@ reload the base model per arm (or `.unload()`) to kill the PEFT
 double-wrap. Needs a working Colab account/token; cyc236es and
 kyu009009 refresh tokens appear dead (fresh browser OAuth needed).
 
+### Retry 2026-12-04 — ran, verdict unchanged (PARTIAL)
+
+Retry ran on cyc236ha (recorded fallback after 3 failed cyc236es
+provisions; rotation untouched, Dec 5 daily pick kyu009009 intact):
+150 steps, TRAIN_N 600, harder data, DONE in 164.5 min. Pessimistic
+loss 2.284 -> 0.424, source acc. 0.615 (Dec 3: 0.534), inherited
+acc. 0.615 (0.485) — the head improves, but both decision criteria
+still fail: error F1 0.9946 vs binary 1.0 (ceiling holds) and source
+acc. still loses to first-error 0.738 / nearest-error 1.0. The
+nearest-error heuristic is a near-oracle on this generator by
+construction (an inherited step's source IS the latest ERROR step),
+and the undetected-source subset is n=0, so the design cannot
+discriminate the paper's source claim at this scale. The `unload()`
+fix held (no PEFT warning; binary arm clean). Token note corrected:
+cyc236es's refresh token proved ALIVE on re-check (refresh
+succeeded 22:30 HKT Dec 4) — its provision failures are a session-
+creation issue, not a dead token; no fresh OAuth needed on this
+evidence. See RUN_LOG.md "Retry 2026-12-04" for the full record.
+
 ## Honest limits
 
 - All CPU/Rust numbers use a SIMULATED PRM with stated detection
