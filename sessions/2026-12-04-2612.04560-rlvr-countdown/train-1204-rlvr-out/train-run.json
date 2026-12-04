@@ -1,0 +1,11 @@
+{
+  "session": "rlvr-1204",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": null,
+  "downloaded": [],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ass1c3-130qj8doylru1",
+  "pid": "683"
+}
