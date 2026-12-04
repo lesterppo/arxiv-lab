@@ -1,0 +1,6 @@
+kind,step,seed,model,mean_reward,mean_entropy,mean_completion_words,zero_var_frac,cum_zero_var_frac,lr,loss,step_time_s,eval_n,eval_correct,eval_acc,notes
+tier,,,Qwen/Qwen3.5-9B,,,,,,,,,,,,"{""tier"": ""qwen3.5-9b"", ""probe_ok"": true, ""probe_secs"": 1.4}"
+eval,,baseline,Qwen/Qwen3.5-9B,,,70.4,,,,,,50,7,0.14,countdown greedy degenerate=0
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,30,2,0.0667,gsm_standard flex=0.033 (1/30)
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,30,3,0.1,gsm_trainfmt flex=0.067 (2/30)
+eval,,baseline,Qwen/Qwen3.5-9B,,,,,,,,,30,3,0.1,gsm_noformat flex=0.100 (3/30)
