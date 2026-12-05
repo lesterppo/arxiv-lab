@@ -176,6 +176,49 @@ succeeded 22:30 HKT Dec 4) — its provision failures are a session-
 creation issue, not a dead token; no fresh OAuth needed on this
 evidence. See RUN_LOG.md "Retry 2026-12-04" for the full record.
 
+### V3 2026-12-05 — ran, verdict unchanged (PARTIAL)
+
+Peter tapped run 15:59 HKT. V3 generator (staged that morning):
+two interleaved tracks A/B with independent state, half of ERRORs
+operand slips, "Using {carried}," cue dropped; same format,
+TRAIN_N 600, OPT_STEPS 150, Qwen3.5-9B NF4 QLoRA r=32/alpha=64.
+Criteria fixed in advance: (a) source acc. beats BOTH heuristics;
+(b) undetected-source subset reported with n, gated only if n>=20;
+error F1 vs binary reported, not gated.
+
+The combined two-arm run was reclaimed 3x (16/78/51 min) amid
+capacity failures, so the arms were split into separate ~90-min
+sessions (ARM env in the driver; config/criteria unchanged).
+Pessimistic arm DONE on ppoppo205 (`pessprm-1205-v3p1`,
+11:33–13:10 UTC): loss 3.757 -> 0.582; **source acc. 0.613 vs
+first-error 0.601 / nearest-error 0.815** (n_inherited 173) —
+criterion (a) FAILS: the head now beats first-error but not
+nearest-error. Undetected-source subset n=0 again (criterion (b)
+not gated). Error F1 0.970, naive F1 0.794, macro-F1 0.972,
+inherited acc. 0.549.
+
+Interpretation: the generator redesign worked as designed —
+measured nearest-error 0.815 matches the perfect-detection
+prediction (0.815), so nearest is no longer an oracle — but the
+learned source head (0.613) still does not beat it at 150 steps /
+600 traces. Operand slips did not create an undetected-source
+subset: detection F1 0.970 means nearly every source step is
+flagged. This is a negative result for the head at this scale,
+not a test-design artifact this time. Two tracks deviate from
+the paper's single chain, so v3 tests the source-attribution
+mechanism, not the MedQA claim; verdict stays PARTIAL.
+
+Binary arm BLOCKED: 19 provision attempts (b0-b18, 13:10-16:01 UTC,
+ppoppo205/kyu008008 alternating) all gpu-unavailable/capacity, so
+error F1 vs binary is unreported this run (reported-not-gated
+criterion; pessimistic error F1 0.970 stands alone).
+
+Files: `colab_pessimistic_prm_v3.py`,
+`pess_prm_results_v3_pessimistic.json`,
+`pess_prm_metrics_v3_pessimistic.csv`,
+`pess_prm_progress_v3_pessimistic.json`,
+`train-run-1205-v3-pessimistic.json`.
+
 ## Honest limits
 
 - All CPU/Rust numbers use a SIMULATED PRM with stated detection
