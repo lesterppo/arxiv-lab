@@ -32,8 +32,20 @@ from arxiv_lab.memory.matrix_steps import (
     procedure_sign_vector,
 )
 
+from arxiv_lab.memory.longmemos import (
+    AppendOnlyStore,
+    LexicalRAG,
+    LongMemOS,
+    RollingSummary,
+    TruncatedContext,
+    extract_fact,
+    split_utf8_chunks,
+)
+
 __all__ = ["MemoryStore", "naive_store_intervention", "cmp_balanced_design",
            "auc", "ConversationWorld", "ProfileStore", "compare",
            "run_setting", "window_chunks", "DeltaMatrix", "EpisodicMemory",
            "Episode", "HashEmbedder", "ProcedureRecord", "Step",
-           "consolidate_episodes", "fnv1a_64", "procedure_sign_vector"]
+           "consolidate_episodes", "fnv1a_64", "procedure_sign_vector",
+           "AppendOnlyStore", "LexicalRAG", "LongMemOS", "RollingSummary",
+           "TruncatedContext", "extract_fact", "split_utf8_chunks"]
