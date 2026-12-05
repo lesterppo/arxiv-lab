@@ -1,0 +1,16 @@
+{
+  "session": "pessprm-1205-v3p1",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1205-pessprm-v3-pessimistic-out/pess_prm_metrics_v3.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1205-pessprm-v3-pessimistic-out/pess_prm_results_v3.json",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/train-1205-pessprm-v3-pessimistic-out/pess_prm_progress_v3.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-usw4a2-2tg8p7kxgnz04",
+  "pid": "596",
+  "log_tail": "2<00:00,  5.90it/s]\n[   509.3s] loaded Qwen/Qwen3.5-9B: 5.49B params, VRAM 7.12 GB allocated\n[   509.3s] === model: Qwen/Qwen3.5-9B NF4 QLoRA (tier qwen3.5-9b) ===\n[   510.5s] tokenized: max len 214 tokens; steps/trace 5-9\n[   510.5s] hidden size 4096\n[   510.5s] === arm: pessimistic (LoRA r=32) ===\n[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[   518.7s] probe training step loss 2.6939 (VRAM 7.35 GB)\n[   518.7s] trainable: LoRA 58.2M + heads 49.2K; VRAM 7.35 GB\n[   546.7s] [pessimistic] step 1/150: loss 5.2638 (VRAM 7.79 GB)\n[   852.0s] [pessimistic] step 10/150: loss 1.7509 (VRAM 7.79 GB)\n[  1183.1s] [pessimistic] step 20/150: loss 5.7984 (VRAM 7.79 GB)\n[  1517.3s] [pessimistic] step 30/150: loss 5.2633 (VRAM 7.79 GB)\n[  1857.5s] [pessimistic] step 40/150: loss 1.1719 (VRAM 7.79 GB)\n[  2199.6s] [pessimistic] step 50/150: loss 3.2399 (VRAM 7.79 GB)\n[  2539.4s] [pessimistic] step 60/150: loss 7.7017 (VRAM 7.79 GB)\n[  2878.0s] [pessimistic] step 70/150: loss 0.9745 (VRAM 7.79 GB)\n[  3228.0s] [pessimistic] step 80/150: loss 0.3796 (VRAM 7.79 GB)\n[  3556.5s] [pessimistic] step 90/150: loss 0.9749 (VRAM 7.79 GB)\n[  3889.4s] [pessimistic] step 100/150: loss 0.3124 (VRAM 7.79 GB)\n[  4233.5s] [pessimistic] step 110/150: loss 0.0714 (VRAM 7.79 GB)\n[  4574.4s] [pessimistic] step 120/150: loss 0.8550 (VRAM 7.79 GB)\n[  4912.7s] [pessimistic] step 130/150: loss 0.8673 (VRAM 7.79 GB)\n[  5249.8s] [pessimistic] step 140/150: loss 0.0446 (VRAM 7.79 GB)\n[  5592.4s] [pessimistic] step 150/150: loss 0.0306 (VRAM 7.79 GB)\n[  5592.4s] [pessimistic] loss first-5 3.7570 -> last-5 0.5822\n"
+}
