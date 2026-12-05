@@ -200,3 +200,32 @@ pushed.
   traces where the source is NOT the nearest error (e.g. an older
   error re-activated after a correction, interleaved error chains).
   Verdict stays PARTIAL.
+
+## V3 2026-12-05 (Peter tapped run 15:59 HKT)
+
+- Pre-launch: today's daily sessions banked (2612.03585 BLOCKED,
+  2612.04831 SUPPORTED), no live daily Colab session; rotation file
+  `2026-12-05 kyu009009` verified at launch and unchanged after.
+- Driver `colab_pessimistic_prm_v3.py`: retry driver with v3
+  generator swapped in (two interleaved tracks, operand slips,
+  cue dropped); smoke + invariants re-verified in-driver
+  (20,000 traces: first-error 0.662, nearest-error 0.815,
+  0 violations). TRAIN_N 600, OPT_STEPS 150, Qwen3.5-9B NF4 QLoRA
+  r=32/alpha=64, explicit account, NOT --rotate, isolated registry.
+- Combined two-arm attempts: ppoppo205 upload not-found (a),
+  capacity (b,c,d,f), RECLAIMED at step ~20 (h, ppoppo205, 16 min),
+  capacity (i,j), RECLAIMED at step ~120 pessimistic (k, kyu008008,
+  78 min; monitor killed by VM replacement, re-attached
+  --watch-only --pid 749), RECLAIMED (l, ppoppo205, 51 min),
+  capacity (m,n). Split arms via ARM env (config/criteria
+  unchanged): pessimistic p0 gpu-unavailable, **p1 DONE ppoppo205
+  11:33–13:10 UTC**. Binary arm: provision failures b0–b15
+  (gpu-unavailable/capacity) across ppoppo205/kyu008008; further attempts b16-b18 also
+  provision-failed; binary arm BLOCKED (19 attempts, 13:10-16:01 UTC).
+- Pessimistic results: loss 3.757 -> 0.582; source acc. 0.613 vs
+  first-error 0.601 / nearest-error 0.815 (n_inherited 173) —
+  criterion (a) FAILS (beats first, not nearest); undetected
+  subset n=0 (not gated); error F1 0.970, naive 0.794, macro-F1
+  0.972, inherited acc. 0.549. Nearest-error measured 0.815 =
+  perfect-detection prediction: generator no longer oracle, head
+  still below it. Verdict stays PARTIAL.
