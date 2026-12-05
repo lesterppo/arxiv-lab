@@ -1,0 +1,33 @@
+{
+ "stage": "arms_done",
+ "results": {
+  "seed": 20261205,
+  "steps": 40,
+  "batch": 4,
+  "lr": 0.0002,
+  "resident_layers": 8,
+  "arms": {
+   "standard": {
+    "arm": "standard",
+    "model": "Qwen/Qwen3.5-9B",
+    "layer_prefix": "model.layers",
+    "n_layers": 32,
+    "vram_after_load_gb": 7.122,
+    "trainable_params": 43278336,
+    "eval_loss_pre": 0.6991306636120095,
+    "exact_pre": 0.0,
+    "train_wall_s": 188.4,
+    "steps_done": 40,
+    "loss_first5": 0.2588,
+    "loss_last5": 0.0,
+    "mean_step_s": 4.71,
+    "median_step_s": 4.83,
+    "eval_loss_post": 5.843317705601963e-07,
+    "exact_post": 0.15,
+    "peak_vram_gb": 8.311
+   }
+  },
+  "model_used": "Qwen/Qwen3.5-9B",
+  "streamed_error": "ValueError: Some modules are dispatched on the CPU or the disk. Make sure you have enough GPU RAM to fit the quantized model. If you want to dispatch the model on the CPU or the disk while keeping these modules in 32-bit, you need to set `llm_int8_enable_fp32_cpu_offload=True` and pass a custom `device_map` to `from_pretrained`. Check https://huggingface.co/docs/transformers/main/en/main_classes/quantization#offload-between-cpu-and-gpu for more details. "
+ }
+}
