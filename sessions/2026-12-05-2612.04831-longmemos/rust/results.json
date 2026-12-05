@@ -1,0 +1,16 @@
+{
+  "verify": "PASS",
+  "benchmark_users_200": {
+    "longmemos": {"cur": "14352/14352", "upd": "4424/4424", "prev": "4424/4424", "abstain": "4848/4848", "stale": 0},
+    "rag_top1": {"cur": "10981/14352", "upd": "1053/4424", "prev": "0/4424", "abstain": "4848/4848", "stale": 3371},
+    "rag_top5_majority": {"cur": "11423/14352", "upd": "1495/4424", "prev": "0/4424", "abstain": "4848/4848", "stale": 2929},
+    "rolling_summary": {"cur": "4763/14352", "upd": "1839/4424", "prev": "0/4424", "abstain": "4848/4848", "stale": 37},
+    "truncated40": {"cur": "3931/14352", "upd": "1737/4424", "prev": "217/4424", "abstain": "4848/4848", "stale": 0}
+  },
+  "parity_vs_python": "0 mismatches (all integer counts, hash-chain sample e22b4912..., sha256(abc) known vector)",
+  "cargo_test_release_offline": "6 unit + 6 deep passed (soak 2000 users x 240 turns inside deep suite)",
+  "divergences": [
+    "extract_fact is hand-written string parsing (std has no regex); agrees with Python regexes on all generated templates + chatter + unseen phrasing, checked in unit tests",
+    "SHA-256 implemented from spec in std-only Rust; verified against known vectors and Python hashlib chain sample"
+  ]
+}
