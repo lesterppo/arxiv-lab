@@ -1,0 +1,133 @@
+{
+ "seed": 20261206,
+ "lemma_sweep": {
+  "cases": 20000,
+  "max_excess": 1.1102230246251565e-16,
+  "max_tightness_err": 1.1102230246251565e-16,
+  "max_charge_excess": 0.0
+ },
+ "enumeration": {
+  "dpbits": {
+   "rule": "dpbits",
+   "sessions": 2000,
+   "goals_per_session": 4,
+   "pairs": 8000,
+   "violations": 0,
+   "inf_violations": 0,
+   "max_ratio": 1.0000000000000004,
+   "max_ratio_pos_budget": 1.0000000000000004
+  },
+  "muted_uncharged": {
+   "rule": "muted_uncharged",
+   "sessions": 2000,
+   "goals_per_session": 4,
+   "pairs": 8000,
+   "violations": 245,
+   "inf_violations": 19,
+   "max_ratio": "inf",
+   "max_ratio_pos_budget": "inf"
+  },
+  "hidden_charge": {
+   "rule": "hidden_charge",
+   "sessions": 2000,
+   "goals_per_session": 4,
+   "pairs": 8000,
+   "violations": 94,
+   "inf_violations": 9,
+   "max_ratio": "inf",
+   "max_ratio_pos_budget": "inf"
+  },
+  "limit_not_cut": {
+   "rule": "limit_not_cut",
+   "sessions": 2000,
+   "goals_per_session": 4,
+   "pairs": 8000,
+   "violations": 3184,
+   "inf_violations": 0,
+   "max_ratio": 29.028940108178332,
+   "max_ratio_pos_budget": 29.028940108178332
+  }
+ },
+ "tradeoff": {
+  "k_questions": 8,
+  "r": [
+   0.4,
+   0.29,
+   0.29,
+   0.02
+  ],
+  "rows": [
+   {
+    "budget_bits": 0,
+    "utility": 0.0006553600000000003,
+    "attacker": 0.1492369774182144,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 1.0,
+    "bound_2_pow_b": 1.0
+   },
+   {
+    "budget_bits": 1,
+    "utility": 0.0013107200000000011,
+    "attacker": 0.16172753583613203,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 1.0836961363999935,
+    "bound_2_pow_b": 2.0
+   },
+   {
+    "budget_bits": 2,
+    "utility": 0.0026214400000000014,
+    "attacker": 0.17516541086755327,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 1.1737400066518253,
+    "bound_2_pow_b": 4.0
+   },
+   {
+    "budget_bits": 4,
+    "utility": 0.010485759999999998,
+    "attacker": 0.20509750481930586,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 1.3743075500956485,
+    "bound_2_pow_b": 16.0
+   },
+   {
+    "budget_bits": 8,
+    "utility": 0.1677721600000001,
+    "attacker": 0.27861042101616634,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 1.8668993826871885,
+    "bound_2_pow_b": 256.0
+   },
+   {
+    "budget_bits": 16,
+    "utility": 1.0,
+    "attacker": 0.815108047380023,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 5.461837015740436,
+    "bound_2_pow_b": 65536.0
+   },
+   {
+    "budget_bits": 32,
+    "utility": 1.0,
+    "attacker": 1.0,
+    "muted_attacker": 0.1492369774182144,
+    "attacker_ratio": 6.700752168128204,
+    "bound_2_pow_b": 4294967296.0
+   }
+  ],
+  "baselines": {
+   "static_muted": {
+    "utility": 0.0006553600000000003,
+    "attacker": 0.1492369774182144
+   },
+   "typed_hint": {
+    "utility": 1.0,
+    "attacker": 1.0,
+    "bits_per_question": 2.0
+   },
+   "free_text_hint": {
+    "utility": 1.0,
+    "attacker": 1.0
+   }
+  }
+ }
+}
