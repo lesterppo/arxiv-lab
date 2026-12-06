@@ -1,0 +1,59 @@
+{
+ "stage": "ewc_ia3_l300_task3",
+ "partial": {
+  "arm": "ewc_ia3_l300",
+  "mode": "ia3",
+  "lr": 0.002,
+  "ewc_lambda": 300.0,
+  "base_acc": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "acc_matrix": [
+   [
+    1.0,
+    0.4792,
+    0.4531
+   ],
+   [
+    0.4844,
+    0.974,
+    0.4792
+   ],
+   [
+    0.4583,
+    0.5469,
+    0.9896
+   ]
+  ],
+  "steps_per_task": [
+   80,
+   80,
+   80
+  ],
+  "fisher_stats": [
+   {
+    "fisher_mean": 2.766064426396042e-07,
+    "fisher_max": 0.01467881165444851,
+    "batch_fisher_mean": 1.7556116560513146e-08,
+    "per_example_over_batch_ratio": 15.76,
+    "hook_vs_loop_rel_err": 0.133308,
+    "hook_vs_loop_cosine": 0.996307
+   },
+   {
+    "fisher_mean": 0.0002764008822850883,
+    "fisher_max": 35.75029754638672,
+    "batch_fisher_mean": 2.4061846488621086e-05,
+    "per_example_over_batch_ratio": 11.49
+   },
+   {
+    "fisher_mean": 0.00022511817223858088,
+    "fisher_max": 6.551814079284668,
+    "batch_fisher_mean": 1.4057010048418306e-05,
+    "per_example_over_batch_ratio": 16.01
+   }
+  ],
+  "fisher_tilde_mean": 0.0005017956718802452
+ }
+}
