@@ -1,0 +1,20 @@
+[package]
+name = "dpbits-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the DP-Bits priced-guidance mechanism from lesterppo/arxiv-lab (arXiv:2612.05556): lambda mixing bounding q(a) <= 2^l r(a), per-source bit charging, Appendix-D exact enumeration with ablations, exact utility/security tradeoff"
+license = "MIT"
+
+[lib]
+name = "dpbits_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dpbits"
+path = "src/bin/dpbits.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
