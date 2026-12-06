@@ -1,0 +1,16 @@
+{
+  "session": "ewc-1206",
+  "account": "cyc236ha",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "train-1206-out/ewc_metrics.csv",
+    "train-1206-out/ewc_results.json",
+    "train-1206-out/ewc_progress.json"
+  ],
+  "pid": "814",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-usw4a3-1bzs2ab9qx1ng",
+  "log_tail": " 0.979 loss 0.2782\n[ 4358.9s] [seq_lora] after task 3: acc [0.4635, 0.5052, 0.9792] steps 40\n[ 4358.9s] [seq_lora] DONE final [0.4635, 0.5052, 0.9792] avg 0.6493 forgetting 0.5027 wall 1044.4s\n[ 4358.9s] optional arm: lambda30 gain 0.0000 <= 0.01, running ewc_ia3_l300\n[ 4418.4s] [ewc_ia3_l300] base acc [0.5, 0.5, 0.5]\n[ 4621.5s] [ewc_ia3_l300] task 1 step 40 acc 0.750 loss 0.5188\n[ 4805.4s] [ewc_ia3_l300] task 1 step 80 acc 1.000 loss 0.0121\n[ 4865.1s] [ewc_ia3_l300] after task 1: acc [1.0, 0.4792, 0.4531] steps 80\n[ 4885.1s] Fisher verify {'hook_vs_loop_rel_err': 0.133308, 'hook_vs_loop_cosine': 0.996307}\n[ 4930.0s] [ewc_ia3_l300] Fisher task 1: {'fisher_mean': 2.766064426396042e-07, 'fisher_max': 0.01467881165444851, 'batch_fisher_mean': 1.7556116560513146e-08, 'per_example_over_batch_ratio': 15.76, 'hook_vs_loop_rel_err': 0.133308, 'hook_vs_loop_cosine': 0.996307}\n[ 5133.8s] [ewc_ia3_l300] task 2 step 40 acc 0.891 loss 0.4701\n[ 5318.3s] [ewc_ia3_l300] task 2 step 80 acc 0.974 loss 0.0673\n[ 5377.5s] [ewc_ia3_l300] after task 2: acc [0.4844, 0.974, 0.4792] steps 80\n[ 5426.9s] [ewc_ia3_l300] Fisher task 2: {'fisher_mean': 0.0002764008822850883, 'fisher_max': 35.75029754638672, 'batch_fisher_mean': 2.4061846488621086e-05, 'per_example_over_batch_ratio': 11.49}\n[ 5630.2s] [ewc_ia3_l300] task 3 step 40 acc 0.896 loss 0.5619\n[ 5813.9s] [ewc_ia3_l300] task 3 step 80 acc 0.990 loss 0.2873\n[ 5873.4s] [ewc_ia3_l300] after task 3: acc [0.4583, 0.5469, 0.9896] steps 80\n[ 5922.8s] [ewc_ia3_l300] Fisher task 3: {'fisher_mean': 0.00022511817223858088, 'fisher_max': 6.551814079284668, 'batch_fisher_mean': 1.4057010048418306e-05, 'per_example_over_batch_ratio': 16.01}\n[ 5922.9s] [ewc_ia3_l300] DONE final [0.4583, 0.5469, 0.9896] avg 0.6649 forgetting 0.4844 wall 1504.4s\n[ 5922.9s] VERDICT NEGATIVE {\"learned_immediate_ge_0.85\": true, \"seq_ia3_forgets_less_than_lora\": false, \"ewc_ia3_final_gt_seq_ia3\": false, \"forgetting_gap_lora_minus_ia3_pp\": -2.34, \"ewc_gain_pp\": 0.0}\nTRAIN_DONE\n"
+}
