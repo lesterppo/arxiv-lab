@@ -1,0 +1,200 @@
+{
+  "article": "arXiv:2612.07766",
+  "exactness": {
+    "cases": 4200,
+    "decided": 1666,
+    "unknown": 2534,
+    "dec_mismatch": 0,
+    "rel_mismatch": 0,
+    "cert_bad": 0,
+    "pipeline_bad": 0,
+    "pipeline_random_bad": 0,
+    "by_kind": {
+      "tree": 1470,
+      "dnf": 1050,
+      "cnf": 840,
+      "nested": 630,
+      "threshold": 210
+    }
+  },
+  "asymmetry": {
+    "ground_quoted_accepted": true,
+    "ground_unquoted_rejected_unknown": true,
+    "revise_unquoted_rejected": true,
+    "revise_quoted_accepted": true,
+    "quoted_revision_flips_decision": true,
+    "commit_unquoted_assumed": true,
+    "commit_default_only_Q": true,
+    "commit_no_default_outside_Q": true,
+    "unknown_not_false": true,
+    "irrelevant_atom_excluded": true
+  },
+  "sim_primary_equal_error": {
+    "none": {
+      "accuracy": 0.7421666666666666,
+      "ci95": [
+        0.7343398402460465,
+        0.7499934930872868
+      ],
+      "mean_revisited": 0.0
+    },
+    "ager": {
+      "accuracy": 0.8054166666666667,
+      "ci95": [
+        0.7983334818463281,
+        0.8124998514870052
+      ],
+      "mean_revisited": 2.47025
+    },
+    "exhaustive": {
+      "accuracy": 0.8123333333333334,
+      "ci95": [
+        0.8053473723522206,
+        0.8193192943144461
+      ],
+      "mean_revisited": 12.0
+    },
+    "random": {
+      "accuracy": 0.7508333333333334,
+      "ci95": [
+        0.7430943806395707,
+        0.758572286027096
+      ],
+      "mean_revisited": 2.47025
+    },
+    "ager_minus_exhaustive_pp": {
+      "mean": -0.6916666666666667,
+      "ci95": [
+        -1.1202364302017078,
+        -0.26309690313162565
+      ]
+    },
+    "cases": 12000,
+    "per_seed": [
+      {
+        "none": {
+          "accuracy": 0.736,
+          "mean_revisited": 0.0
+        },
+        "ager": {
+          "accuracy": 0.806,
+          "mean_revisited": 2.47025
+        },
+        "exhaustive": {
+          "accuracy": 0.81325,
+          "mean_revisited": 12.0
+        },
+        "random": {
+          "accuracy": 0.745,
+          "mean_revisited": 2.47025
+        }
+      },
+      {
+        "none": {
+          "accuracy": 0.74925,
+          "mean_revisited": 0.0
+        },
+        "ager": {
+          "accuracy": 0.8025,
+          "mean_revisited": 2.46925
+        },
+        "exhaustive": {
+          "accuracy": 0.8095,
+          "mean_revisited": 12.0
+        },
+        "random": {
+          "accuracy": 0.7565,
+          "mean_revisited": 2.46925
+        }
+      },
+      {
+        "none": {
+          "accuracy": 0.74125,
+          "mean_revisited": 0.0
+        },
+        "ager": {
+          "accuracy": 0.80775,
+          "mean_revisited": 2.47125
+        },
+        "exhaustive": {
+          "accuracy": 0.81425,
+          "mean_revisited": 12.0
+        },
+        "random": {
+          "accuracy": 0.751,
+          "mean_revisited": 2.47125
+        }
+      }
+    ]
+  },
+  "sim_focused_reader": {
+    "none": {
+      "accuracy": 0.762,
+      "ci95": [
+        0.7488024887800767,
+        0.7751975112199233
+      ],
+      "mean_revisited": 0.0
+    },
+    "ager": {
+      "accuracy": 0.835,
+      "ci95": [
+        0.8234969956098417,
+        0.8465030043901582
+      ],
+      "mean_revisited": 2.45275
+    },
+    "exhaustive": {
+      "accuracy": 0.85075,
+      "ci95": [
+        0.8397070724092295,
+        0.8617929275907705
+      ],
+      "mean_revisited": 12.0
+    },
+    "ager_minus_exhaustive_pp": {
+      "mean": -1.575,
+      "ci95": [
+        -2.250516608546456,
+        -0.8994833914535443
+      ]
+    },
+    "cases": 4000,
+    "per_seed": [
+      {
+        "none": {
+          "accuracy": 0.762,
+          "mean_revisited": 0.0
+        },
+        "ager": {
+          "accuracy": 0.835,
+          "mean_revisited": 2.45275
+        },
+        "exhaustive": {
+          "accuracy": 0.85075,
+          "mean_revisited": 12.0
+        }
+      }
+    ]
+  },
+  "sim_params": {
+    "drop": 0.3,
+    "flip": 0.12,
+    "quote_pass": 0.9,
+    "atoms": 12,
+    "focused_reinspection_flip": 0.06
+  },
+  "parity": {
+    "cases": 600,
+    "path": "rust/parity_cases.txt"
+  },
+  "criteria": {
+    "E1_exactness_zero_mismatch": true,
+    "S1_ager_ge_exhaustive_minus_1pp": true,
+    "S2_ager_ge_none_plus_2pp": true,
+    "S3_revisits_ge_15pct_fewer": true,
+    "S4_ager_beats_random": true,
+    "pct_fewer_revisited": 79.41458333333333
+  },
+  "verdict": "SUPPORTED"
+}
