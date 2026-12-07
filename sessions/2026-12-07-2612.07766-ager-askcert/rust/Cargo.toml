@@ -1,0 +1,20 @@
+[package]
+name = "askcert-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the AGER/AskCert certificate-guided evidence reinspection mechanism from lesterppo/arxiv-lab (arXiv:2612.07766): ROBDD Dec/Rel, greedy-deletion subset-minimal certificates, Ground/Revise/Commit provenance asymmetry, Algorithm 1 pipeline"
+license = "MIT"
+
+[lib]
+name = "askcert_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "askcert"
+path = "src/bin/askcert.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
