@@ -1,0 +1,20 @@
+[package]
+name = "f2r-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the First-to-Repeat Sampling mechanism from lesterppo/arxiv-lab (arXiv:2612.08857): first-repeat stopping rule, exact race DP, exact plurality MV"
+license = "MIT"
+
+[lib]
+name = "f2r_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "f2r"
+path = "src/bin/f2r.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
