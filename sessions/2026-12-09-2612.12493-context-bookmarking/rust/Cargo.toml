@@ -1,0 +1,20 @@
+[package]
+name = "context-bookmarking-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of Context Bookmarking (arXiv:2612.12493) from lesterppo/arxiv-lab: cascade eviction by semantic cost, deterministic pointers, single-load exact recovery"
+license = "MIT"
+
+[lib]
+name = "context_bookmarking_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "verify"
+path = "src/bin/verify.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
