@@ -43,7 +43,20 @@ from arxiv_lab.multiagent.signed_manifest import (
     verify_manifest,
 )
 
+from arxiv_lab.multiagent.tmerge import (
+    AgentTask as TMergeAgentTask,
+    Step as TMergeStep,
+    naive_merge as tmerge_naive_merge,
+    serial_execute as tmerge_serial_execute,
+    tmerge,
+)
+
 __all__ = [
+    "TMergeAgentTask",
+    "TMergeStep",
+    "tmerge",
+    "tmerge_naive_merge",
+    "tmerge_serial_execute",
     "generate_prior_shift_data",
     "train_softmax_regression",
     "accuracy",
