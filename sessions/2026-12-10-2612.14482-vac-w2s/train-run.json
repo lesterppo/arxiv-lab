@@ -1,0 +1,15 @@
+{
+  "session": "train-1210-0422",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "vac_metrics.csv",
+    "vac_results.json"
+  ],
+  "pid": "1346",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usc1f0-uhs0bbz3cz2h",
+  "log_tail": "0.6992, \"margin\": 1.1526, \"elapsed_s\": 2884}\n[ 2892.3s] vac_s1 step 0 loss 1.1331\n[ 2975.8s] vac_s1 step 10 loss 0.6889\n[ 3059.3s] vac_s1 step 20 loss 0.5761\n[ 3142.9s] vac_s1 step 30 loss 0.6466\n[ 3226.5s] vac_s1 step 40 loss 0.6646\n[ 3301.7s] vac_s1 step 49 loss 0.5419\n[ 3341.0s] ARM {\"arm\": \"vac\", \"seed\": 1, \"acc\": 0.9102, \"margin\": 0.7832, \"elapsed_s\": 3341}\n[ 3349.4s] rawpick_invalid_s1 step 0 loss 1.0123\n[ 3432.9s] rawpick_invalid_s1 step 10 loss 0.6884\n[ 3516.4s] rawpick_invalid_s1 step 20 loss 0.691\n[ 3599.9s] rawpick_invalid_s1 step 30 loss 0.6951\n[ 3683.4s] rawpick_invalid_s1 step 40 loss 0.6891\n[ 3758.6s] rawpick_invalid_s1 step 49 loss 0.6902\n[ 3797.8s] ARM {\"arm\": \"rawpick_invalid\", \"seed\": 1, \"acc\": 0.5547, \"margin\": 0.0233, \"elapsed_s\": 3798}\n[ 3806.2s] gold_s1 step 0 loss 0.9484\n[ 3889.6s] gold_s1 step 10 loss 1.5139\n[ 3973.1s] gold_s1 step 20 loss 0.5847\n[ 4056.5s] gold_s1 step 30 loss 0.4222\n[ 4139.5s] gold_s1 step 40 loss 0.2623\n[ 4214.1s] gold_s1 step 49 loss 0.0436\n[ 4252.9s] ARM {\"arm\": \"gold\", \"seed\": 1, \"acc\": 0.8711, \"margin\": 3.3102, \"elapsed_s\": 4253}\n[ 4253.0s] SUMMARY {\"base_s0\": {\"arm\": \"base\", \"seed\": 0, \"acc\": 0.4961, \"margin\": -0.0229, \"elapsed_s\": 611}, \"raw_weak_s0\": {\"arm\": \"raw_weak\", \"seed\": 0, \"acc\": 0.7109, \"margin\": 0.9292, \"elapsed_s\": 1064}, \"vac_s0\": {\"arm\": \"vac\", \"seed\": 0, \"acc\": 0.9219, \"margin\": 0.6785, \"elapsed_s\": 1518}, \"rawpick_invalid_s0\": {\"arm\": \"rawpick_invalid\", \"seed\": 0, \"acc\": 0.5234, \"margin\": 0.0059, \"elapsed_s\": 1972}, \"gold_s0\": {\"arm\": \"gold\", \"seed\": 0, \"acc\": 0.957, \"margin\": 5.2336, \"elapsed_s\": 2427}, \"raw_weak_s1\": {\"arm\": \"raw_weak\", \"seed\": 1, \"acc\": 0.6992, \"margin\": 1.1526, \"elapsed_s\": 2884}, \"vac_s1\": {\"arm\": \"vac\", \"seed\": 1, \"acc\": 0.9102, \"margin\": 0.7832, \"elapsed_s\": 3341}, \"rawpick_invalid_s1\": {\"arm\": \"rawpick_invalid\", \"seed\": 1, \"acc\": 0.5547, \"margin\": 0.0233, \"elapsed_s\": 3798}, \"gold_s1\": {\"arm\": \"gold\", \"seed\": 1, \"acc\": 0.8711, \"margin\": 3.3102, \"elapsed_s\": 4253}}\nTRAIN_DONE\n"
+}
