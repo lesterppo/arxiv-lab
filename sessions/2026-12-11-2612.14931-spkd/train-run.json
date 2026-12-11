@@ -1,0 +1,15 @@
+{
+  "session": "train-1211-0421",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-11-2612.14931-spkd/spkd_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-11-2612.14931-spkd/spkd_results.json"
+  ],
+  "pid": "366",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usw1b2-2c9yvji88fzla",
+  "log_tail": "\"invalid\": 0.0}}, \"sequential_s1_after1\": {\"task1\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"uniform_kd_s1_after1\": {\"task1\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"spkd_s1_after1\": {\"task1\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"sequential_s1_after2\": {\"task1\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task2\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"uniform_kd_s1_after2\": {\"task1\": {\"exact\": 0.5, \"first\": 0.5, \"invalid\": 0.0}, \"task2\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"spkd_s1_after2\": {\"task1\": {\"exact\": 0.6875, \"first\": 0.6875, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.8438, \"first\": 0.8438, \"invalid\": 0.0}}, \"sequential_s1_after3\": {\"task1\": {\"exact\": 0.0, \"first\": 1.0, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task3\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"uniform_kd_s1_after3\": {\"task1\": {\"exact\": 0.2812, \"first\": 1.0, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.4062, \"first\": 0.4062, \"invalid\": 0.0}, \"task3\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"spkd_s1_after3\": {\"task1\": {\"exact\": 0.7656, \"first\": 1.0, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task3\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"sequential_s1_after4\": {\"task1\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.0, \"first\": 0.5, \"invalid\": 0.0}, \"task3\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task4\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"uniform_kd_s1_after4\": {\"task1\": {\"exact\": 0.0, \"first\": 0.0781, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.0, \"first\": 1.0, \"invalid\": 0.0}, \"task3\": {\"exact\": 0.0, \"first\": 0.4062, \"invalid\": 0.0}, \"task4\": {\"exact\": 1.0, \"first\": 1.0, \"invalid\": 0.0}}, \"spkd_s1_after4\": {\"task1\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task2\": {\"exact\": 0.5, \"first\": 1.0, \"invalid\": 0.0}, \"task3\": {\"exact\": 0.0, \"first\": 0.0, \"invalid\": 0.0}, \"task4\": {\"exact\": 0.9062, \"first\": 1.0, \"invalid\": 0.0}}}\nTRAIN_DONE\n"
+}
