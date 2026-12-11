@@ -1,0 +1,20 @@
+[package]
+name = "signalguard-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of SignalGuard multiplicity ledger (arXiv:2612.15333) from lesterppo/arxiv-lab"
+license = "MIT"
+
+[lib]
+name = "signalguard_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "verify"
+path = "src/bin/verify.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
