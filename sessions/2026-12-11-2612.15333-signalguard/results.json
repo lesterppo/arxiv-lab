@@ -1,0 +1,64 @@
+{
+  "null": {
+    "naive": {
+      "any_report_rate": 0.83,
+      "planted_recovery": 0.0675,
+      "mean_reports": 5.26
+    },
+    "bonferroni_ledger": {
+      "any_report_rate": 0.05,
+      "planted_recovery": 0.0,
+      "mean_reports": 0.058
+    },
+    "signalguard": {
+      "any_report_rate": 0.0975,
+      "planted_recovery": 0.0,
+      "mean_reports": 0.14
+    },
+    "bh_no_ledger": {
+      "any_report_rate": 0.0625,
+      "planted_recovery": 0.0025,
+      "mean_reports": 0.193
+    },
+    "perm_maxt": {
+      "any_report_rate": 0.0475,
+      "planted_recovery": 0.0,
+      "mean_reports": 0.05
+    },
+    "m": 92,
+    "m_eff_mean": 48.12,
+    "perm_z_thr_mean": 3.303
+  },
+  "planted": {
+    "naive": {
+      "any_report_rate": 1.0,
+      "planted_recovery": 0.945,
+      "mean_reports": 15.953
+    },
+    "bonferroni_ledger": {
+      "any_report_rate": 0.665,
+      "planted_recovery": 0.5525,
+      "mean_reports": 1.945
+    },
+    "signalguard": {
+      "any_report_rate": 0.74,
+      "planted_recovery": 0.615,
+      "mean_reports": 2.515
+    },
+    "bh_no_ledger": {
+      "any_report_rate": 0.685,
+      "planted_recovery": 0.62,
+      "mean_reports": 4.315
+    },
+    "perm_maxt": {
+      "any_report_rate": 0.66,
+      "planted_recovery": 0.555,
+      "mean_reports": 1.867
+    },
+    "m": 92,
+    "m_eff_mean": 48.11,
+    "perm_z_thr_mean": 3.306
+  },
+  "fisher_naive_vs_sg_null_p": 8.079108676445892e-107,
+  "verdict": "SUPPORTED"
+}
