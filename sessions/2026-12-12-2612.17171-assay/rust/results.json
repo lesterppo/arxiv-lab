@@ -1,0 +1,7 @@
+{
+  "unit_tests": "6/6 passed",
+  "deep_tests": "6/6 passed",
+  "deep_coverage": "divergence nodes vs brute-force oracle (2000 random pools), SPRT LLR identity + tie-insertion invariance + boundary sweep (5000), SPRT false-accept under H0 (4000 trials, rate < 0.16 at alpha=0.10), sign test vs Pascal oracle + monotonicity (all n<=60), metrics/naive properties (2000), soak 200k trajectories + 1e6 SPRT updates + 8-thread identity",
+  "parity": "300/300 cases, 0 mismatches (numeric comparison, tol 1e-9)",
+  "verdict": "SUPPORTED (Python primary; Rust leg verified)"
+}
