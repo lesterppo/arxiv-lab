@@ -1,0 +1,475 @@
+{
+  "pooled": {
+    "naive": {
+      "tp": 273,
+      "fp": 165,
+      "fn": 43,
+      "tn": 479,
+      "precision": 0.6232876712328768,
+      "recall": 0.8639240506329114,
+      "f1": 0.7241379310344828,
+      "true_keep_rate": 0.8639240506329114,
+      "false_keep_rate": 0.2562111801242236,
+      "false_keep_ci95": [
+        0.2240097802824535,
+        0.2913038395900586
+      ],
+      "true_keep_ci95": [
+        0.8217230378099494,
+        0.897382919638988
+      ],
+      "heldout_success": 0.49742968750000005,
+      "mean_rollouts": 240.0,
+      "keep_rate_by_type": {
+        "helpful": 0.8708333333333333,
+        "placebo": 0.0875,
+        "harmful": 0.0,
+        "spurious": 0.8666666666666667
+      }
+    },
+    "assay": {
+      "tp": 230,
+      "fp": 1,
+      "fn": 86,
+      "tn": 643,
+      "precision": 0.9956709956709957,
+      "recall": 0.7278481012658228,
+      "f1": 0.8409506398537476,
+      "true_keep_rate": 0.7278481012658228,
+      "false_keep_rate": 0.0015527950310559005,
+      "false_keep_ci95": [
+        0.0002741520075457953,
+        0.00874286696746291
+      ],
+      "true_keep_ci95": [
+        0.6762577669633894,
+        0.7739650933524671
+      ],
+      "heldout_success": 0.5037747395833333,
+      "mean_rollouts": 147.79375,
+      "keep_rate_by_type": {
+        "helpful": 0.9083333333333333,
+        "placebo": 0.0,
+        "harmful": 0.0,
+        "spurious": 0.05416666666666667
+      }
+    },
+    "paired_no_heldout": {
+      "tp": 302,
+      "fp": 160,
+      "fn": 14,
+      "tn": 484,
+      "precision": 0.6536796536796536,
+      "recall": 0.9556962025316456,
+      "f1": 0.7763496143958869,
+      "true_keep_rate": 0.9556962025316456,
+      "false_keep_rate": 0.2484472049689441,
+      "false_keep_ci95": [
+        0.21663042576214517,
+        0.2832473221317845
+      ],
+      "true_keep_ci95": [
+        0.9270169867788545,
+        0.9734287338528582
+      ],
+      "heldout_success": 0.4998723958333333,
+      "mean_rollouts": 120.31875,
+      "keep_rate_by_type": {
+        "helpful": 0.9833333333333333,
+        "placebo": 0.0,
+        "harmful": 0.0,
+        "spurious": 0.9416666666666667
+      }
+    },
+    "keep_none_success": 0.46179817708333337,
+    "oracle_success": 0.50906640625,
+    "n_instances": 960,
+    "n_beneficial": 316,
+    "beneficial_by_type": {
+      "helpful": 240,
+      "placebo": 10,
+      "harmful": 0,
+      "spurious": 66
+    }
+  },
+  "per_seed": {
+    "20261212": {
+      "naive": {
+        "tp": 65,
+        "fp": 41,
+        "fn": 13,
+        "tn": 121,
+        "precision": 0.6132075471698113,
+        "recall": 0.8333333333333334,
+        "f1": 0.7065217391304348,
+        "true_keep_rate": 0.8333333333333334,
+        "false_keep_rate": 0.25308641975308643,
+        "false_keep_ci95": [
+          0.19238655876352928,
+          0.32522542761383333
+        ],
+        "true_keep_ci95": [
+          0.7354422072155546,
+          0.8999314902683655
+        ],
+        "heldout_success": 0.49369270833333334,
+        "mean_rollouts": 240.0,
+        "keep_rate_by_type": {
+          "helpful": 0.8333333333333334,
+          "placebo": 0.08333333333333333,
+          "harmful": 0.0,
+          "spurious": 0.85
+        }
+      },
+      "assay": {
+        "tp": 53,
+        "fp": 1,
+        "fn": 25,
+        "tn": 161,
+        "precision": 0.9814814814814815,
+        "recall": 0.6794871794871795,
+        "f1": 0.803030303030303,
+        "true_keep_rate": 0.6794871794871795,
+        "false_keep_rate": 0.006172839506172839,
+        "false_keep_ci95": [
+          0.00109046202853268,
+          0.034133510726192307
+        ],
+        "true_keep_ci95": [
+          0.5696044750171564,
+          0.7725198236280314
+        ],
+        "heldout_success": 0.497921875,
+        "mean_rollouts": 150.89166666666668,
+        "keep_rate_by_type": {
+          "helpful": 0.8333333333333334,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.06666666666666667
+        }
+      },
+      "paired_no_heldout": {
+        "tp": 75,
+        "fp": 40,
+        "fn": 3,
+        "tn": 122,
+        "precision": 0.6521739130434783,
+        "recall": 0.9615384615384616,
+        "f1": 0.7772020725388602,
+        "true_keep_rate": 0.9615384615384616,
+        "false_keep_rate": 0.24691358024691357,
+        "false_keep_ci95": [
+          0.18688454474231633,
+          0.3186677412944803
+        ],
+        "true_keep_ci95": [
+          0.8929137832970124,
+          0.9868344132191849
+        ],
+        "heldout_success": 0.49730208333333337,
+        "mean_rollouts": 120.125,
+        "keep_rate_by_type": {
+          "helpful": 1.0,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.9166666666666666
+        }
+      },
+      "keep_none_success": 0.46089583333333334,
+      "oracle_success": 0.5052864583333333,
+      "n_instances": 240,
+      "n_beneficial": 78,
+      "beneficial_by_type": {
+        "helpful": 60,
+        "placebo": 3,
+        "harmful": 0,
+        "spurious": 15
+      }
+    },
+    "20261213": {
+      "naive": {
+        "tp": 80,
+        "fp": 38,
+        "fn": 9,
+        "tn": 113,
+        "precision": 0.6779661016949152,
+        "recall": 0.898876404494382,
+        "f1": 0.7729468599033816,
+        "true_keep_rate": 0.898876404494382,
+        "false_keep_rate": 0.25165562913907286,
+        "false_keep_ci95": [
+          0.18918551648503332,
+          0.3264485250128586
+        ],
+        "true_keep_ci95": [
+          0.8188613249575372,
+          0.9458820659362002
+        ],
+        "heldout_success": 0.502484375,
+        "mean_rollouts": 240.0,
+        "keep_rate_by_type": {
+          "helpful": 0.9333333333333333,
+          "placebo": 0.05,
+          "harmful": 0.0,
+          "spurious": 0.9833333333333333
+        }
+      },
+      "assay": {
+        "tp": 61,
+        "fp": 0,
+        "fn": 28,
+        "tn": 151,
+        "precision": 1.0,
+        "recall": 0.6853932584269663,
+        "f1": 0.8133333333333332,
+        "true_keep_rate": 0.6853932584269663,
+        "false_keep_rate": 0.0,
+        "false_keep_ci95": [
+          0.0,
+          0.02480987021575597
+        ],
+        "true_keep_ci95": [
+          0.5829530796367399,
+          0.7724910316237295
+        ],
+        "heldout_success": 0.5056145833333333,
+        "mean_rollouts": 151.3,
+        "keep_rate_by_type": {
+          "helpful": 0.9166666666666666,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.1
+        }
+      },
+      "paired_no_heldout": {
+        "tp": 82,
+        "fp": 35,
+        "fn": 7,
+        "tn": 116,
+        "precision": 0.7008547008547008,
+        "recall": 0.9213483146067416,
+        "f1": 0.7961165048543689,
+        "true_keep_rate": 0.9213483146067416,
+        "false_keep_rate": 0.23178807947019867,
+        "false_keep_ci95": [
+          0.1716442991236911,
+          0.30524046569403224
+        ],
+        "true_keep_ci95": [
+          0.846446856523734,
+          0.961380669068242
+        ],
+        "heldout_success": 0.5037708333333334,
+        "mean_rollouts": 115.83333333333333,
+        "keep_rate_by_type": {
+          "helpful": 0.9833333333333333,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.9666666666666667
+        }
+      },
+      "keep_none_success": 0.46074479166666665,
+      "oracle_success": 0.5116458333333334,
+      "n_instances": 240,
+      "n_beneficial": 89,
+      "beneficial_by_type": {
+        "helpful": 60,
+        "placebo": 6,
+        "harmful": 0,
+        "spurious": 23
+      }
+    },
+    "20261214": {
+      "naive": {
+        "tp": 63,
+        "fp": 40,
+        "fn": 13,
+        "tn": 124,
+        "precision": 0.6116504854368932,
+        "recall": 0.8289473684210527,
+        "f1": 0.7039106145251397,
+        "true_keep_rate": 0.8289473684210527,
+        "false_keep_rate": 0.24390243902439024,
+        "false_keep_ci95": [
+          0.18453161180997218,
+          0.3149965147093174
+        ],
+        "true_keep_ci95": [
+          0.7290191762204462,
+          0.8972207788906738
+        ],
+        "heldout_success": 0.49659895833333334,
+        "mean_rollouts": 240.0,
+        "keep_rate_by_type": {
+          "helpful": 0.8166666666666667,
+          "placebo": 0.16666666666666666,
+          "harmful": 0.0,
+          "spurious": 0.7333333333333333
+        }
+      },
+      "assay": {
+        "tp": 59,
+        "fp": 0,
+        "fn": 17,
+        "tn": 164,
+        "precision": 1.0,
+        "recall": 0.7763157894736842,
+        "f1": 0.8740740740740741,
+        "true_keep_rate": 0.7763157894736842,
+        "false_keep_rate": 0.0,
+        "false_keep_ci95": [
+          0.0,
+          0.022888247013851153
+        ],
+        "true_keep_ci95": [
+          0.6706522065000313,
+          0.8553893557933094
+        ],
+        "heldout_success": 0.5069843749999999,
+        "mean_rollouts": 140.94166666666666,
+        "keep_rate_by_type": {
+          "helpful": 0.9333333333333333,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.05
+        }
+      },
+      "paired_no_heldout": {
+        "tp": 75,
+        "fp": 40,
+        "fn": 1,
+        "tn": 124,
+        "precision": 0.6521739130434783,
+        "recall": 0.9868421052631579,
+        "f1": 0.7853403141361257,
+        "true_keep_rate": 0.9868421052631579,
+        "false_keep_rate": 0.24390243902439024,
+        "false_keep_ci95": [
+          0.18453161180997218,
+          0.3149965147093174
+        ],
+        "true_keep_ci95": [
+          0.929161553705025,
+          0.9976735798594324
+        ],
+        "heldout_success": 0.5008854166666666,
+        "mean_rollouts": 124.20833333333333,
+        "keep_rate_by_type": {
+          "helpful": 0.9833333333333333,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.9333333333333333
+        }
+      },
+      "keep_none_success": 0.46317187499999996,
+      "oracle_success": 0.511421875,
+      "n_instances": 240,
+      "n_beneficial": 76,
+      "beneficial_by_type": {
+        "helpful": 60,
+        "placebo": 0,
+        "harmful": 0,
+        "spurious": 16
+      }
+    },
+    "20261215": {
+      "naive": {
+        "tp": 65,
+        "fp": 46,
+        "fn": 8,
+        "tn": 121,
+        "precision": 0.5855855855855856,
+        "recall": 0.8904109589041096,
+        "f1": 0.7065217391304348,
+        "true_keep_rate": 0.8904109589041096,
+        "false_keep_rate": 0.2754491017964072,
+        "false_keep_ci95": [
+          0.21331772337804356,
+          0.34767912984740035
+        ],
+        "true_keep_ci95": [
+          0.7983717410229372,
+          0.9434139583898808
+        ],
+        "heldout_success": 0.4969427083333333,
+        "mean_rollouts": 240.0,
+        "keep_rate_by_type": {
+          "helpful": 0.9,
+          "placebo": 0.05,
+          "harmful": 0.0,
+          "spurious": 0.9
+        }
+      },
+      "assay": {
+        "tp": 57,
+        "fp": 0,
+        "fn": 16,
+        "tn": 167,
+        "precision": 1.0,
+        "recall": 0.7808219178082192,
+        "f1": 0.8769230769230769,
+        "true_keep_rate": 0.7808219178082192,
+        "false_keep_rate": 0.0,
+        "false_keep_ci95": [
+          0.0,
+          0.022486326515321793
+        ],
+        "true_keep_ci95": [
+          0.6732251787519996,
+          0.8603399734572204
+        ],
+        "heldout_success": 0.504578125,
+        "mean_rollouts": 148.04166666666666,
+        "keep_rate_by_type": {
+          "helpful": 0.95,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.0
+        }
+      },
+      "paired_no_heldout": {
+        "tp": 70,
+        "fp": 45,
+        "fn": 3,
+        "tn": 122,
+        "precision": 0.6086956521739131,
+        "recall": 0.958904109589041,
+        "f1": 0.7446808510638298,
+        "true_keep_rate": 0.958904109589041,
+        "false_keep_rate": 0.2694610778443114,
+        "false_keep_ci95": [
+          0.2079116447576841,
+          0.3413784578871051
+        ],
+        "true_keep_ci95": [
+          0.8859972266493555,
+          0.9859263147657112
+        ],
+        "heldout_success": 0.49753125,
+        "mean_rollouts": 121.10833333333333,
+        "keep_rate_by_type": {
+          "helpful": 0.9666666666666667,
+          "placebo": 0.0,
+          "harmful": 0.0,
+          "spurious": 0.95
+        }
+      },
+      "keep_none_success": 0.4623802083333333,
+      "oracle_success": 0.5079114583333334,
+      "n_instances": 240,
+      "n_beneficial": 73,
+      "beneficial_by_type": {
+        "helpful": 60,
+        "placebo": 1,
+        "harmful": 0,
+        "spurious": 12
+      }
+    }
+  },
+  "verdict": "SUPPORTED",
+  "budget_cap_rollouts_per_edit": 240,
+  "mean_divergence_nodes_proposal": 7.042708333333334,
+  "mean_divergence_nodes_heldout": 7.060416666666667,
+  "mean_branch_states_proposal": 150.92083333333332,
+  "mean_branch_states_heldout": 151.23645833333333
+}
