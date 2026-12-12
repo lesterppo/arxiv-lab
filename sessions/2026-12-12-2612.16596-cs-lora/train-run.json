@@ -1,0 +1,15 @@
+{
+  "session": "train-1212-0423",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-12-2612.16596-cs-lora/cslora_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-12-2612.16596-cs-lora/cslora_results.json"
+  ],
+  "pid": "665",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usw1b0-5tqmpr874h9g",
+  "log_tail": "] EVAL cs_s0 0.349\n[ 2073.0s] ROW {\"arm\": \"cs\", \"seed\": 0, \"heldout_acc\": 0.349, \"trainable_params\": 8257536, \"loss_first5\": 2.1183, \"loss_last5\": 1.7072, \"elapsed_s\": 2073}\n[ 2079.2s] pm_s0 step 0 loss 2.1804 grad_norm 0.947\n[ 2268.2s] pm_s0 step 29 loss 1.9349 grad_norm 2.195\n[ 2843.1s] pm_s0 step 119 loss 1.3656 grad_norm 12.584\n[ 2889.9s] EVAL pm_s0 0.4401\n[ 2889.9s] ROW {\"arm\": \"pm\", \"seed\": 0, \"heldout_acc\": 0.4401, \"trainable_params\": 9093120, \"loss_first5\": 2.1619, \"loss_last5\": 1.6042, \"elapsed_s\": 2890}\n[ 2896.2s] vanilla_s1 step 0 loss 2.4017 grad_norm 2.104\n[ 3085.0s] vanilla_s1 step 29 loss 1.8853 grad_norm 3.036\n[ 3664.5s] vanilla_s1 step 119 loss 1.505 grad_norm 11.53\n[ 3711.4s] EVAL vanilla_s1 0.5234\n[ 3711.4s] ROW {\"arm\": \"vanilla\", \"seed\": 1, \"heldout_acc\": 0.5234, \"trainable_params\": 29097984, \"loss_first5\": 2.1915, \"loss_last5\": 1.4431, \"elapsed_s\": 3711}\n[ 3717.6s] cs_s1 step 0 loss 2.3972 grad_norm 25.464\n[ 3904.1s] cs_s1 pruned at step 30 kept 8257536 expected 8257536\n[ 3904.1s] cs_s1 step 29 loss 2.0112 grad_norm 8.436\n[ 4478.0s] cs_s1 step 119 loss 1.809 grad_norm 18.14\n[ 4524.7s] EVAL cs_s1 0.3438\n[ 4524.7s] ROW {\"arm\": \"cs\", \"seed\": 1, \"heldout_acc\": 0.3438, \"trainable_params\": 8257536, \"loss_first5\": 2.2203, \"loss_last5\": 1.8004, \"elapsed_s\": 4525}\n[ 4531.0s] pm_s1 step 0 loss 2.4017 grad_norm 1.12\n[ 4719.5s] pm_s1 step 29 loss 2.0072 grad_norm 2.55\n[ 5299.5s] pm_s1 step 119 loss 1.659 grad_norm 10.86\n[ 5346.3s] EVAL pm_s1 0.3594\n[ 5346.3s] ROW {\"arm\": \"pm\", \"seed\": 1, \"heldout_acc\": 0.3594, \"trainable_params\": 9093120, \"loss_first5\": 2.1968, \"loss_last5\": 1.5439, \"elapsed_s\": 5346}\n[ 5346.4s] SUMMARY {\"base\": 0.1302, \"means\": {\"vanilla\": 0.5338, \"cs\": 0.3464, \"pm\": 0.3997}, \"gate\": true, \"verdict\": \"NEGATIVE\", \"params\": {\"n_modules\": 128, \"vanilla_r16\": 29097984, \"cs_lora_postprune\": 8257536, \"cs_reduction_pct\": 71.62, \"param_matched_rank\": 5, \"param_matched\": 9093120, \"pm_reduction_pct\": 68.75, \"cs_denseB_warmup\": 16515072}}\nTRAIN_DONE\n"
+}
