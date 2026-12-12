@@ -1,0 +1,81 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "batch": 16,
+  "steps": 120,
+  "warmup": 30,
+  "lr": 0.0002,
+  "seeds": [
+    0,
+    1
+  ],
+  "r": 16,
+  "rho": 0.5,
+  "k_overlap": 2,
+  "evals": {
+    "base": 0.1302,
+    "vanilla_s0": 0.5443,
+    "cs_s0": 0.349,
+    "pm_s0": 0.4401,
+    "vanilla_s1": 0.5234,
+    "cs_s1": 0.3438,
+    "pm_s1": 0.3594
+  },
+  "losses": {
+    "vanilla_s0": {
+      "first5": 2.1383,
+      "last5": 1.523
+    },
+    "cs_s0": {
+      "first5": 2.1183,
+      "last5": 1.7072
+    },
+    "pm_s0": {
+      "first5": 2.1619,
+      "last5": 1.6042
+    },
+    "vanilla_s1": {
+      "first5": 2.1915,
+      "last5": 1.4431
+    },
+    "cs_s1": {
+      "first5": 2.2203,
+      "last5": 1.8004
+    },
+    "pm_s1": {
+      "first5": 2.1968,
+      "last5": 1.5439
+    }
+  },
+  "params": {
+    "n_modules": 128,
+    "vanilla_r16": 29097984,
+    "cs_lora_postprune": 8257536,
+    "cs_reduction_pct": 71.62,
+    "param_matched_rank": 5,
+    "param_matched": 9093120,
+    "pm_reduction_pct": 68.75,
+    "cs_denseB_warmup": 16515072
+  },
+  "calibration": {
+    "cluster_size_min": 28,
+    "cluster_size_max": 2578,
+    "cluster_size_mean": 384.0,
+    "row_energy_mean": 5283.7495,
+    "row_energy_min": 0.108462,
+    "row_energy_max": 474960.6562
+  },
+  "cs_kept": {
+    "cs_s0": 8257536,
+    "cs_s1": 8257536
+  },
+  "means": {
+    "vanilla": 0.5338,
+    "cs": 0.3464,
+    "pm": 0.3997
+  },
+  "base_acc": 0.1302,
+  "gate_pass": true,
+  "verdict": "NEGATIVE",
+  "wall_sec": 5346,
+  "peak_vram_gb": 11.32
+}
