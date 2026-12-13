@@ -1,0 +1,3 @@
+arm,seed,model,account,own_rubric_acc,acc_vs_strict,acc_vs_lenient,pass_rate,pass_rate_borderline,note
+base,,Qwen/Qwen3.5-9B,kyu009009,,0.4533,0.8533,0.8467,1.0,launch1 base eval; run stopped for experiment shrink
+base,,Qwen/Qwen3-8B,ppoppo205,,0.5583,0.8483,0.575,0.8625,fallback base eval; session reclaimed mid strict_s0
