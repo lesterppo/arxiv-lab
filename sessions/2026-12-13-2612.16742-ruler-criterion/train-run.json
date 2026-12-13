@@ -1,0 +1,17 @@
+{
+  "session": "train-1213-0455",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "RECLAIMED",
+  "downloaded": [],
+  "create_attempts": [
+    {
+      "account": "kyu009009",
+      "error": "capacity"
+    }
+  ],
+  "endpoint": "gpu-t4-s-ft-usw4a0-7toh34d5quxg",
+  "pid": "2815",
+  "log_tail": "ights:  88%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a | 353/399 [01:00<00:05,  8.47it/s]\nLoading weights:  89%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 356/399 [01:00<00:05,  7.83it/s]\nLoading weights:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 358/399 [01:01<00:07,  5.13it/s]\nLoading weights:  91%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 362/399 [01:01<00:04,  7.50it/s]\nLoading weights:  91%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 364/399 [01:01<00:04,  8.43it/s]\nLoading weights:  92%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f| 367/399 [01:02<00:04,  7.81it/s]\nLoading weights:  92%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f| 369/399 [01:02<00:05,  5.14it/s]\nLoading weights:  93%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e| 373/399 [01:03<00:03,  7.51it/s]\nLoading weights:  94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 375/399 [01:03<00:02,  8.42it/s]\nLoading weights:  95%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 378/399 [01:03<00:02,  7.80it/s]\nLoading weights:  95%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 380/399 [01:04<00:03,  5.12it/s]\nLoading weights:  96%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 384/399 [01:04<00:02,  7.47it/s]\nLoading weights:  97%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b| 386/399 [01:04<00:01,  8.42it/s]\nLoading weights:  97%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b| 389/399 [01:05<00:01,  7.84it/s]\nLoading weights:  98%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a| 391/399 [01:05<00:01,  5.17it/s]\nLoading weights:  99%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 395/399 [01:06<00:00,  7.54it/s]\nLoading weights:  99%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 397/399 [01:06<00:00,  8.47it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 399/399 [01:06<00:00,  6.02it/s]\n[  213.7s] model loaded vram=6.16GB\n[  213.7s] target modules 252 trainable/adapter 43646976\n[  214.6s] wrappers installed vram=6.77GB\n[  479.6s] EVAL base {\"acc_vs_strict\": 0.5583, \"acc_vs_lenient\": 0.8483, \"pass_rate\": 0.575, \"pass_rate_clear_pass\": 0.7222, \"pass_rate_borderline\": 0.8625, \"pass_rate_clear_fail\": 0.0444}\n/content/colab_ruler.py:394: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)\n  losses.append(float(loss))\n[  500.8s] strict_s0 step 0 loss 1.1268 grad_norm 11.228\n[  716.7s] strict_s0 step 9 loss 0.0131 grad_norm 0.699\n[  953.6s] strict_s0 step 19 loss 1.4475 grad_norm 155.862\n"
+}
