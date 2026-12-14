@@ -1,0 +1,5 @@
+arm,acc,pred_a_rate,redundancy,coverage,n_target_selected,loss_first5,loss_last5,elapsed_s
+base,0.5333,1.0,,,,,,451
+srot,0.5875,0.475,0.1273,0.6463,256,0.7564,0.6828,1346
+topk,0.5979,0.7396,0.448,0.4167,256,0.9363,0.046,2075
+random,0.5417,0.85,0.1248,0.5426,120,0.7495,0.6157,2922
