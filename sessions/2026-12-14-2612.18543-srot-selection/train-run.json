@@ -1,0 +1,15 @@
+{
+  "session": "train-1214-srot",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-14-2612.18543-srot-selection/srot_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-14-2612.18543-srot-selection/srot_results.json"
+  ],
+  "pid": "2038",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-use1c0-298wdnws03xi2",
+  "log_tail": "\": 0.5875, \"pred_a_rate\": 0.475, \"acc_sub0\": 0.5833, \"acc_sub1\": 0.6167, \"acc_sub2\": 0.65, \"acc_sub3\": 0.5333, \"acc_sub4\": 0.5, \"acc_sub5\": 0.55, \"acc_sub6\": 0.6667, \"acc_sub7\": 0.6}\n[ 1345.7s] ROW {\"arm\": \"srot\", \"acc\": 0.5875, \"pred_a_rate\": 0.475, \"redundancy\": 0.1273, \"coverage\": 0.6463, \"n_target_selected\": 256, \"loss_first5\": 0.7564, \"loss_last5\": 0.6828, \"elapsed_s\": 1346}\n[ 1354.5s] topk step 0 loss 0.3983 grad_norm 1.968\n[ 1431.1s] topk step 9 loss 0.7183 grad_norm 1.146\n[ 1516.1s] topk step 19 loss 0.8233 grad_norm 7.52\n[ 1686.2s] topk step 39 loss 0.5568 grad_norm 4.542\n[ 1891.8s] topk step 63 loss 0.0001 grad_norm 0.005\n[ 2074.9s] EVAL topk {\"acc\": 0.5979, \"pred_a_rate\": 0.7396, \"acc_sub0\": 0.7, \"acc_sub1\": 0.7, \"acc_sub2\": 0.6167, \"acc_sub3\": 0.4333, \"acc_sub4\": 0.6667, \"acc_sub5\": 0.5667, \"acc_sub6\": 0.4833, \"acc_sub7\": 0.6167}\n[ 2074.9s] ROW {\"arm\": \"topk\", \"acc\": 0.5979, \"pred_a_rate\": 0.7396, \"redundancy\": 0.448, \"coverage\": 0.4167, \"n_target_selected\": 256, \"loss_first5\": 0.9363, \"loss_last5\": 0.046, \"elapsed_s\": 2075}\n[ 2085.0s] random step 0 loss 1.1084 grad_norm 8.142\n[ 2177.7s] random step 9 loss 0.7597 grad_norm 3.846\n[ 2282.6s] random step 19 loss 0.9655 grad_norm 5.864\n[ 2488.7s] random step 39 loss 0.7695 grad_norm 2.078\n[ 2739.8s] random step 63 loss 0.4173 grad_norm 3.395\n[ 2922.3s] EVAL random {\"acc\": 0.5417, \"pred_a_rate\": 0.85, \"acc_sub0\": 0.5833, \"acc_sub1\": 0.5667, \"acc_sub2\": 0.5333, \"acc_sub3\": 0.55, \"acc_sub4\": 0.5, \"acc_sub5\": 0.4833, \"acc_sub6\": 0.6, \"acc_sub7\": 0.5167}\n[ 2922.3s] ROW {\"arm\": \"random\", \"acc\": 0.5417, \"pred_a_rate\": 0.85, \"redundancy\": 0.1248, \"coverage\": 0.5426, \"n_target_selected\": 120, \"loss_first5\": 0.7495, \"loss_last5\": 0.6157, \"elapsed_s\": 2922}\n[ 2922.4s] SUMMARY {\"base_acc\": 0.5333, \"acc\": {\"srot\": 0.5875, \"topk\": 0.5979, \"random\": 0.5417}, \"redundancy\": {\"srot\": 0.1273, \"topk\": 0.448, \"random\": 0.1248}, \"coverage\": {\"srot\": 0.6463, \"topk\": 0.4167, \"random\": 0.5426}, \"verdict\": \"INCONCLUSIVE\"}\nTRAIN_DONE\n"
+}
