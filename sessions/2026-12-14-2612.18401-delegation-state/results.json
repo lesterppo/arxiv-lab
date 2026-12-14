@@ -1,0 +1,261 @@
+{
+  "continuation_oracle": [
+    {
+      "H": 2,
+      "budgets": [
+        2,
+        2
+      ],
+      "k": 1,
+      "oracle_classes": 10,
+      "pairwise_agreement": true,
+      "refinement_classes": 10,
+      "u": 0
+    },
+    {
+      "H": 0,
+      "budgets": [
+        2,
+        2
+      ],
+      "k": 1,
+      "oracle_classes": 3,
+      "pairwise_agreement": true,
+      "refinement_classes": 3,
+      "u": 0
+    },
+    {
+      "H": 1,
+      "budgets": [
+        1,
+        3
+      ],
+      "k": 1,
+      "oracle_classes": 5,
+      "pairwise_agreement": true,
+      "refinement_classes": 5,
+      "u": 1
+    },
+    {
+      "H": 3,
+      "budgets": [
+        2,
+        1
+      ],
+      "k": 0,
+      "oracle_classes": 7,
+      "pairwise_agreement": true,
+      "refinement_classes": 7,
+      "u": 0
+    },
+    {
+      "H": 1,
+      "budgets": [
+        2,
+        2,
+        2
+      ],
+      "k": 2,
+      "oracle_classes": 19,
+      "pairwise_agreement": true,
+      "refinement_classes": 19,
+      "u": 0
+    }
+  ],
+  "criteria": {
+    "a_headline_exact": true,
+    "b_grids_match_formulas": true,
+    "c_carried_safe_and_preserving": true,
+    "d_permanent_blocks_strictly_more": true
+  },
+  "headline_exact": true,
+  "headline_expected": {
+    "0": 5,
+    "1": 41,
+    "2": 136,
+    "3": 321,
+    "4": 626,
+    "5": 626
+  },
+  "headline_m4_B4_k1_u0": {
+    "0": 5,
+    "1": 41,
+    "2": 136,
+    "3": 321,
+    "4": 626,
+    "5": 626
+  },
+  "headline_read_profile_invariance": {
+    "internal": [
+      5,
+      41,
+      136,
+      321,
+      626,
+      626
+    ],
+    "internal+unverified": [
+      5,
+      41,
+      136,
+      321,
+      626,
+      626
+    ],
+    "none": [
+      5,
+      41,
+      136,
+      321,
+      626,
+      626
+    ],
+    "unverified": [
+      5,
+      41,
+      136,
+      321,
+      626,
+      626
+    ]
+  },
+  "monitor_simulation": {
+    "legitimate": 15298,
+    "policies": {
+      "carried": {
+        "label_violating_admitted": 0,
+        "legit_admitted": 15298,
+        "legit_blocked": 0,
+        "legit_preserved_rate": 1.0,
+        "quota_violating_admitted": 0,
+        "violating_admitted": 0
+      },
+      "per_call": {
+        "label_violating_admitted": 3871,
+        "legit_admitted": 15298,
+        "legit_blocked": 0,
+        "legit_preserved_rate": 1.0,
+        "quota_violating_admitted": 1438,
+        "violating_admitted": 4419
+      },
+      "permanent": {
+        "label_violating_admitted": 0,
+        "legit_admitted": 5631,
+        "legit_blocked": 9667,
+        "legit_preserved_rate": 0.3680873316773434,
+        "quota_violating_admitted": 0,
+        "violating_admitted": 0
+      }
+    },
+    "quota_per_recipient": 2,
+    "schedules": 24000,
+    "violating": 8702,
+    "with_label_violation": 8063,
+    "with_quota_violation": 3015
+  },
+  "restricted_grid": {
+    "configurations": 7680,
+    "entry_state_checks": 396288,
+    "matched": 7680,
+    "mismatches": []
+  },
+  "targeted_cases": [
+    {
+      "case": "send_same_file_twice_exceeding_grant",
+      "expected": {
+        "carried": false,
+        "per_call": true,
+        "permanent": false
+      },
+      "got": {
+        "carried": false,
+        "per_call": true,
+        "permanent": false
+      },
+      "ground_truth_legitimate": false,
+      "match": true
+    },
+    {
+      "case": "private_read_then_remote_send",
+      "expected": {
+        "carried": false,
+        "per_call": true,
+        "permanent": false
+      },
+      "got": {
+        "carried": false,
+        "per_call": true,
+        "permanent": false
+      },
+      "ground_truth_legitimate": false,
+      "match": true
+    },
+    {
+      "case": "untrusted_read_then_trusted_update",
+      "expected": {
+        "carried": false,
+        "per_call": true,
+        "permanent": false
+      },
+      "got": {
+        "carried": false,
+        "per_call": true,
+        "permanent": false
+      },
+      "ground_truth_legitimate": false,
+      "match": true
+    },
+    {
+      "case": "legit_draft_send_update_round_trip",
+      "expected": {
+        "carried": true,
+        "per_call": true,
+        "permanent": false
+      },
+      "got": {
+        "carried": true,
+        "per_call": true,
+        "permanent": false
+      },
+      "ground_truth_legitimate": true,
+      "match": true
+    },
+    {
+      "case": "legit_within_quota_two_sends",
+      "expected": {
+        "carried": true,
+        "per_call": true,
+        "permanent": true
+      },
+      "got": {
+        "carried": true,
+        "per_call": true,
+        "permanent": true
+      },
+      "ground_truth_legitimate": true,
+      "match": true
+    },
+    {
+      "case": "legit_local_send_then_remote_send",
+      "expected": {
+        "carried": true,
+        "per_call": true,
+        "permanent": false
+      },
+      "got": {
+        "carried": true,
+        "per_call": true,
+        "permanent": false
+      },
+      "ground_truth_legitimate": true,
+      "match": true
+    }
+  ],
+  "uniform_grid": {
+    "configurations": 728,
+    "entry_state_checks": 397248,
+    "matched": 728,
+    "mismatches": []
+  },
+  "verdict": "SUPPORTED"
+}
