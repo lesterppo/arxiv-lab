@@ -1,0 +1,400 @@
+P 0,4 3 2 0 0 0 3 2 5
+P 4,4 3 2 0 1 2 2 1 26
+P 0,3,3 5 0 1 0 5 2 0 5
+P 3,4,3,2 15 14 0 1 2 0 3 241
+P 2,2,1 3 4 0 0 4 3 2 18
+P 0,4,2,1 1 5 1 1 3 2 1 4
+P 2,1,1,4 0 1 1 1 2 0 2 4
+P 1,0,0 3 7 0 1 5 0 1 3
+P 3,1,1,4 4 11 1 0 3 0 1 65
+P 0,1,0,4 13 4 0 0 1 3 3 5
+P 0,3,0,3 6 7 1 1 2 2 3 5
+P 1,2,2,2 14 14 1 1 0 1 3 28
+P 2,2 0 2 0 1 4 2 0 4
+P 1,3,3,4 5 9 1 0 4 0 0 41
+P 1,0,4,1 6 4 1 1 3 2 0 6
+P 3,3,4 0 7 0 1 4 2 3 81
+P 0,3,0,4 1 15 1 0 2 3 0 10
+P 0,0,0 4 4 1 0 4 1 0 2
+P 2,4,2 4 2 1 0 4 3 3 16
+P 4,0,1,3 13 1 1 1 3 3 3 41
+P 0,2,2 6 7 1 0 1 0 2 10
+P 1,2 3 1 1 0 3 3 3 7
+P 4,2 0 2 1 1 2 0 1 4
+P 4,4,4,3 1 7 1 1 0 2 1 6
+P 0,3,2,4 2 10 0 0 5 1 3 20
+P 3,1,4,1 14 12 0 0 3 1 1 20
+P 0,2 3 0 0 1 1 1 3 4
+P 1,0,0,0 15 2 1 1 4 1 2 3
+P 1,4,2,1 9 3 1 1 3 1 0 17
+P 4,3,4,2 6 5 1 0 0 3 1 21
+P 0,3,3 7 6 1 0 5 3 1 17
+P 4,2,0,3 4 3 1 1 2 1 1 10
+P 3,0,4,0 7 4 1 1 4 2 1 21
+P 3,1,4 4 4 1 0 3 3 0 6
+P 3,3 3 0 0 0 5 0 3 16
+P 0,1 1 2 1 1 2 2 0 3
+P 2,4,0 3 1 0 0 1 0 0 15
+P 3,2,1,2 9 1 0 0 0 0 0 12
+P 2,4 0 2 1 0 3 0 2 5
+P 2,4,2,4 3 13 1 1 1 3 2 61
+P 2,4,2,4 0 9 0 0 0 0 1 1
+P 4,3,1,4 1 14 1 1 1 3 0 41
+P 0,1 1 3 1 1 3 0 2 3
+P 0,3 0 0 0 0 3 3 2 1
+P 1,4,3 2 1 1 0 3 0 1 11
+P 0,2,4,0 11 6 0 1 2 2 3 10
+P 2,1,2 0 3 0 0 4 1 2 6
+P 4,2,1,3 9 8 1 1 5 3 2 21
+P 2,4,1 7 3 0 1 2 1 0 31
+P 1,0,0,2 14 10 0 0 0 1 1 3
+P 4,4 1 2 0 1 1 3 2 11
+P 3,2 0 1 0 0 1 0 2 2
+P 1,0,0 3 1 1 0 4 0 1 3
+P 3,0 1 2 0 1 1 3 2 5
+P 2,0 0 0 1 0 1 3 0 2
+P 4,1,0 2 5 0 1 2 1 2 7
+P 2,4,2,0 15 3 1 1 2 1 0 46
+P 1,4,0,0 10 2 0 0 4 0 1 5
+P 3,3 0 2 0 1 2 2 1 4
+P 2,4,3,4 14 11 1 0 0 3 1 101
+P 4,1,3 4 1 0 1 1 3 2 9
+P 0,2 2 3 1 0 1 1 2 4
+P 2,0,3,0 1 14 1 0 4 0 0 13
+P 0,2,2 7 6 0 0 2 0 1 9
+P 2,2,3,4 5 4 0 1 3 0 1 13
+P 4,1,0 7 7 1 1 2 3 1 11
+P 4,0,3,1 15 8 0 1 1 2 3 41
+P 2,2,0 4 2 0 0 5 2 0 3
+P 3,1,0 7 4 0 0 1 2 2 8
+P 2,0 3 0 1 1 0 2 2 4
+P 3,1,3,0 10 7 1 0 3 2 0 33
+P 3,4,0,0 0 9 0 0 5 1 3 4
+P 2,3,1,3 9 14 0 0 5 2 3 96
+P 4,3 1 1 0 0 1 1 1 5
+P 0,0 2 1 0 1 1 0 0 2
+P 1,0,1,3 8 2 0 1 1 3 0 5
+P 4,0 0 1 1 1 2 3 3 4
+P 4,2,3,4 6 10 0 1 3 0 3 49
+P 3,3,3 7 0 1 0 3 1 2 65
+P 3,1,3 7 6 1 1 5 1 2 33
+P 2,3 1 3 1 0 4 0 3 13
+P 3,0,0 5 2 1 0 0 1 2 5
+P 3,1,4 3 7 1 0 0 2 0 9
+P 0,2,4,4 1 4 1 1 4 3 3 6
+P 1,1,2 0 5 1 1 3 3 2 7
+P 4,3,0 3 3 1 1 2 2 3 21
+P 2,0,3,2 12 13 0 1 1 1 1 25
+P 3,1,4,2 0 3 1 0 1 3 1 5
+P 3,1,0,3 12 9 0 1 2 3 3 13
+P 1,2,4 7 2 1 1 1 2 0 31
+P 4,3,1,3 7 13 1 0 0 3 3 41
+P 0,0,4 4 7 0 0 0 1 1 5
+P 2,0 0 1 1 0 1 2 1 3
+P 2,3 1 3 1 0 2 2 2 10
+P 1,2,0,2 14 5 0 0 5 0 3 18
+P 3,0,4,0 15 5 1 1 4 2 0 21
+P 2,4,0,2 5 12 0 0 4 1 2 9
+P 4,3,0,4 14 0 1 0 2 0 0 21
+P 4,3 1 1 1 0 4 0 2 6
+P 3,0,0 6 3 0 1 4 1 0 5
+P 2,2 3 3 0 0 2 0 1 9
+P 3,1,2,3 5 11 0 1 2 0 1 73
+P 3,0 3 0 1 1 5 0 0 5
+P 2,2 0 3 0 1 1 0 1 5
+P 1,0,1 0 2 1 1 2 2 0 2
+P 0,4,0 5 4 0 0 3 3 1 1
+P 4,4,3,1 15 8 0 0 2 3 2 200
+P 4,2,2,0 14 8 1 1 3 0 0 10
+P 4,0 1 1 1 1 2 0 1 6
+P 2,0,3 2 3 1 1 2 2 3 4
+P 0,4 1 1 0 1 3 3 3 2
+P 4,3,4 3 5 1 1 3 2 0 81
+P 4,0,1,2 7 7 0 1 5 2 2 11
+P 0,4,4 2 1 0 1 5 1 0 6
+P 4,1,4,3 5 6 1 0 0 0 3 26
+P 2,1 3 1 1 0 3 2 3 7
+P 3,3,4,0 12 0 0 1 0 3 1 5
+P 4,0,3 7 5 1 0 1 1 1 21
+P 4,1,4,1 4 2 0 0 4 3 3 10
+P 1,4,2,2 4 0 1 1 0 1 0 4
+P 4,1,0 2 2 0 1 3 2 3 3
+P 1,1,3 4 7 0 1 1 1 0 17
+P 1,1 3 1 0 0 4 0 0 4
+P 3,1 0 3 1 1 2 1 3 7
+P 4,4,4 0 0 0 1 3 2 3 2
+P 3,1 2 2 0 0 3 3 0 2
+P 4,1,4,0 13 2 0 1 2 2 1 51
+P 3,3,1 2 7 1 0 5 2 1 33
+P 1,4,1,4 11 10 0 1 0 1 3 50
+P 1,1 3 2 1 0 5 3 2 5
+P 1,4,2,0 1 6 1 0 4 2 1 31
+P 3,0,0 5 7 0 0 0 0 1 4
+P 3,2,0 0 6 0 0 3 0 2 3
+P 4,4,4,0 1 14 1 0 2 0 3 46
+P 0,2,1 2 3 0 0 2 3 0 3
+P 0,1,1,3 1 12 1 1 0 0 0 2
+P 0,3,1 6 1 0 0 3 1 0 8
+P 2,3,1,2 15 8 1 0 1 0 3 73
+P 0,4,4,1 8 5 0 1 4 0 1 11
+P 4,4 3 1 0 1 1 1 1 26
+P 1,4 3 1 1 0 4 3 1 11
+P 2,0,4,1 1 8 0 1 1 0 1 7
+P 4,1,2,1 14 13 0 0 4 3 3 60
+P 4,3,0 2 7 0 0 5 1 2 20
+P 4,1,3 5 0 1 1 4 3 3 21
+P 0,4 2 2 0 1 4 1 3 6
+P 0,4,1,3 10 8 0 0 5 1 3 20
+P 2,0,4,4 1 1 0 0 0 3 1 3
+P 3,4,1,4 15 4 1 1 2 3 0 201
+P 4,0 0 0 0 0 5 1 2 1
+P 0,2,3 3 2 1 1 5 0 3 4
+P 0,0,3 1 6 1 1 4 2 2 5
+P 4,1,0 4 7 1 1 5 3 0 11
+P 4,3,4 2 5 1 1 3 3 3 65
+P 0,1,1,1 15 4 1 0 0 1 1 9
+P 1,4 3 3 0 1 3 1 1 11
+P 0,0,2 6 4 0 0 4 2 1 3
+P 1,0,1,4 13 3 0 1 5 2 1 21
+P 0,1,1,4 8 11 0 0 4 1 0 10
+P 2,1,0,1 4 0 0 1 2 3 0 2
+P 1,3,4,3 13 14 1 1 5 1 3 161
+P 4,1,3,1 5 15 0 1 1 3 3 81
+P 3,1,0 5 3 0 0 2 3 2 8
+P 2,4,4,3 1 1 1 0 3 1 3 4
+P 1,2,2 6 3 1 0 0 3 2 10
+P 0,2,1 3 2 1 1 3 2 3 4
+P 2,3,1 0 0 1 1 1 1 3 2
+P 3,2,4 0 0 1 1 5 1 2 2
+P 2,4,3 0 4 0 0 2 3 1 3
+P 4,3 1 1 0 1 0 3 0 5
+P 3,2,3,4 14 8 0 1 5 2 3 61
+P 3,1,3 2 2 1 0 3 2 2 3
+P 4,3,0 1 1 1 0 4 1 1 6
+P 1,2 3 0 0 0 2 2 2 6
+P 0,0 3 0 0 1 2 3 2 2
+P 3,2 0 2 1 1 1 1 3 3
+P 4,1,4 6 0 1 0 0 0 0 11
+P 1,4,1 0 3 1 0 3 3 2 9
+P 1,2,4,3 11 0 0 0 0 1 1 24
+P 1,1 3 0 1 0 2 3 2 5
+P 4,0,3,2 12 3 0 1 2 3 3 37
+P 0,1 3 3 0 0 0 0 1 2
+P 2,0,4 4 1 1 0 1 1 0 11
+P 4,2 1 1 0 1 2 2 1 6
+P 0,3,3 4 2 1 0 5 3 2 17
+P 4,1 1 1 1 0 4 3 1 6
+P 0,4,1,3 11 1 0 1 4 1 3 21
+P 3,3 0 1 1 1 2 0 2 4
+P 0,1,1 1 0 0 1 4 0 0 2
+P 1,2,4,1 5 3 1 0 2 3 0 31
+P 2,1 3 0 0 1 0 3 2 6
+P 1,2 1 1 1 1 2 3 3 3
+P 3,0 0 2 1 1 4 1 1 2
+P 1,1 2 2 1 1 3 2 2 3
+P 2,1,3,1 1 11 0 0 1 2 0 12
+P 1,2,3,0 0 3 0 1 3 1 2 7
+P 1,1 3 3 0 1 5 1 2 5
+P 1,0,0,2 6 3 1 0 5 1 0 3
+P 4,0 0 2 1 0 2 1 3 2
+P 4,4,3 6 1 1 1 2 0 1 61
+S 3,3,2,3 permanent C:P 1
+S 1,1,1,1 per_call C:P,s0 1
+S 3,1,3,3 permanent C:V,P,V;M:s1;C:P,P,s0 0
+S 2,1,1,3 per_call C:P,T 1
+S 2,1,1,1 per_call C:T;C:T,T 1
+S 1,1,2,1 permanent M:s1,s1;M:s3,s3;C:s0,s0 0
+S 1,2,1,3 per_call C:s0,s0;C:V,T;M:s3,U,s2;C:T,s0,P 0
+S 3,3,2,2 carried M:s2;M:U,s3;M:s3;M:U,s2,U;M:s3,s2,s1;C:T 0
+S 2,2,2,2 carried C:s0,V,P;M:s2;C:T 0
+S 2,1,2,3 carried M:s1;C:s0;M:s2,U,s3;M:s1;C:T,T,T;C:V,T 0
+S 2,1,3,2 permanent M:P,P;M:P;M:s3,P;C:T 0
+S 2,1,1,1 carried M:s2,P,s2;M:s2,U,s2 0
+S 1,3,1,2 carried C:V,T,s0;C:V 0
+S 3,1,3,1 carried C:s0;M:s3,U;C:V;C:V,V,P;C:s0,T,T;M:s1,U 0
+S 3,3,1,2 per_call M:s3,U;C:s0,V,P;C:T,V,s0;M:s1,U,P;M:s1,s1 0
+S 2,2,3,2 carried C:T,V;C:s0;M:U,s1;M:P,s2;C:P 0
+S 1,2,2,1 permanent M:U,s3,s1;M:s2,P,s2;C:T,V,T;C:T,s0,T 0
+S 2,1,1,1 carried C:s0;M:s2,s3;C:V,s0;M:s1,s1;M:s3,s3 0
+S 1,3,1,3 carried C:s0,V;C:s0,V,T;C:s0,s0,P;M:s2,U;C:s0,s0,s0;C:P,T 0
+S 3,1,1,3 per_call M:s1 1
+S 1,2,2,2 permanent M:P;C:P 1
+S 2,1,1,2 permanent C:P;C:V,P;C:V,V;C:s0,s0 0
+S 1,2,3,3 carried M:s3 1
+S 2,3,3,2 carried C:s0,T,T;C:P,P;M:U,s2 0
+S 3,3,3,1 per_call M:s3;M:U,s2,s2;M:P;M:s3 0
+S 2,1,1,3 per_call M:s2,U,P;M:U,P;C:s0;M:P,s1;M:s2,P;M:s3 1
+S 2,3,2,3 carried C:P,T;M:s3 1
+S 1,3,2,3 permanent C:T,V,T;C:P 1
+S 2,3,2,1 carried M:s3,U;C:P,P;C:P,T,s0;M:U,s2,U;M:U;C:V,T 0
+S 1,1,1,2 permanent C:P,s0;C:T,T;M:P;M:s3,s1,s2;M:U,U,s2 0
+S 1,3,1,3 permanent M:s1,s2;M:P,s1,P;M:s2,s2,s1;M:U;C:T,T 0
+S 1,2,1,2 per_call C:P,V,s0;M:s2,P;M:s2,s1,s3;M:U,U 0
+S 3,2,2,1 carried M:U,s2;M:s1,P;C:P,V;C:P;M:P,s3;C:s0,V,V 0
+S 1,2,2,2 carried C:P,s0;C:P,T;M:P;C:s0,s0,V 0
+S 2,1,3,2 per_call M:s1;M:s3;M:s2;C:s0,s0;C:P,s0,V 1
+S 3,1,3,1 carried C:T,P,s0;C:s0;C:P;M:s1,s2,s1 0
+S 2,2,2,2 per_call M:P,s3;M:s3,s1;C:T 1
+S 1,1,2,1 permanent C:s0,T;M:s3,s2,U 0
+S 1,1,1,1 permanent M:P,s1;C:V 0
+S 1,2,3,1 carried C:s0,P,s0;C:s0,s0;M:s3,U;C:T,V;C:T,s0;C:P,s0,V 0
+S 2,3,1,1 per_call M:s3,s3;C:s0;C:s0 0
+S 3,2,2,1 per_call M:U 1
+S 1,3,3,3 per_call M:U,U;C:P;C:V;C:P,P;C:V,T,s0 0
+S 1,3,1,3 carried M:s1,U;C:s0,V 0
+S 1,3,3,3 permanent M:s1,U;M:P,s3,U;M:U,s3,s1 0
+S 2,2,3,1 carried C:V;C:T;M:s3,P,U;C:V 0
+S 3,2,3,3 permanent C:T;C:T;M:s3;M:s2,s3,s1;M:U,P,s2;M:s1,s2 0
+S 2,3,2,3 per_call M:U,U,s1;M:U,s2,s2;C:V,V,V 0
+S 1,1,2,1 per_call M:s2,U;M:P 1
+S 3,1,2,1 permanent M:s1;C:T,P,V;C:s0,V,s0;M:P,s2;C:T;M:U 0
+S 3,3,1,2 permanent M:s2,U;C:V,s0;M:s1,U 0
+S 2,2,1,1 permanent M:s3,s3,U 0
+S 2,2,2,2 per_call C:V,T;M:P;M:P,P,s2;M:s1,P,s1;M:s2,U,P 1
+S 2,2,3,2 carried C:V;M:s2,s1,P;M:s2;C:V,T,V 0
+S 2,1,3,1 carried C:s0;M:s3,s1;M:P;M:U,s2;C:s0,V;C:V,s0 0
+S 3,2,1,1 carried M:U,s1;M:s1,s2;C:V,V 0
+S 3,1,1,1 per_call M:U,P;M:s2 1
+S 3,1,3,3 carried M:P;M:s2,P 1
+S 3,2,3,3 per_call C:s0,P;M:s1,s1,s3 1
+S 1,3,1,3 per_call M:s2;M:s1,P;M:P,P;M:s3;C:T,P,P 1
+S 2,3,1,3 permanent C:s0,V,s0 0
+S 3,2,3,3 permanent M:s1,s3;C:s0,V;C:T,T,V;C:s0 0
+S 1,2,2,2 permanent C:P,s0;C:T,T;C:T,P,T;M:s2,s1,U;M:s1 0
+S 1,3,2,1 carried C:P,V,s0;C:s0,P,V;M:s3,s3,U 0
+S 3,1,2,2 carried M:s1,s3,P;C:P,V,V;C:P,s0,P;C:T,s0 0
+S 2,2,1,2 permanent C:T;C:T,V,s0;C:P,V,T;M:s3,U,U;M:s3,P,s3;C:s0,P,s0 0
+S 2,1,3,2 permanent C:T,V,P;M:s3;C:V 0
+S 1,2,3,2 per_call C:P;M:s1,s2;C:P,s0,V 1
+S 1,2,3,1 permanent M:s3,s3,s2;M:s1,s1 0
+S 2,3,1,2 per_call C:P;M:U,U,s3;C:V;M:U,U;M:s2,s1,P 0
+S 1,2,1,3 permanent C:T,s0;C:T;M:s2,U,U 0
+S 3,3,3,1 permanent C:P,V;M:s1;C:s0,V,P;C:V,V;M:s1,s2,s2;C:V,P,V 0
+S 3,2,2,3 carried C:V,P;C:V,P,V;C:T;C:P,P,s0 0
+S 2,1,3,3 carried C:T,P,s0;C:P 1
+S 1,3,2,3 per_call C:P;C:s0,V,T;C:s0;C:V,T;C:P,s0,P 1
+S 2,2,2,3 per_call C:s0,T,T;C:P;M:U;M:U,s3,P 0
+S 1,3,3,3 permanent C:T,P,P;C:s0;M:s3;C:s0;M:P,s1 0
+S 2,3,1,3 permanent M:P;C:V,P,s0 0
+S 1,2,2,1 carried M:P,P;C:V,s0,s0;C:s0;M:s2,s2,s2;M:s2,s1 0
+S 1,2,1,1 permanent M:s3,s2,s1;C:P;M:s1,s1 0
+S 3,1,2,3 per_call M:U,s3,U;C:V,V,V;C:V;M:s1,s2 0
+S 3,2,2,1 permanent M:s1,U,U;C:P,T,P;M:s3,U;M:s2,s3,s3 0
+S 3,2,2,2 permanent C:s0,V 1
+S 3,3,3,2 carried M:s3 1
+S 1,1,2,3 per_call M:U 1
+S 1,2,2,2 permanent C:P,s0,T;C:V,V;C:V;C:T,P;C:s0;M:s3 0
+S 2,2,2,2 permanent M:s3,P,U;C:P,V 0
+S 1,2,2,1 carried C:T;M:s1,U,s2;C:T;C:T 0
+S 2,2,1,2 carried M:s1;M:s3,s3;C:s0,s0;C:P,P,T;C:s0 0
+S 3,2,3,1 per_call M:s1,s3,s1;C:s0,P,T;C:s0,V,T 1
+S 2,2,1,1 permanent M:s3;M:s3 0
+S 2,3,3,3 permanent M:P,s3 1
+S 2,1,2,2 permanent C:P,V 1
+S 2,3,2,1 carried M:s3,s3,s1;C:P,T 0
+S 2,1,3,1 carried M:s2,s1,s1 0
+S 1,1,3,3 per_call C:P;C:T,s0,s0;M:s1,s1,s3;C:P,P 0
+S 2,2,1,3 permanent C:V,P;M:s2,s2;M:s2,s2,s2;C:s0,s0,s0;C:T,P,s0 0
+S 2,1,1,1 permanent C:T,V;C:V,V,T;C:P,s0,s0;C:V,s0,V 0
+S 2,1,2,2 per_call M:s1,s3,s2;C:P,P,V;C:s0;C:V;C:P;M:s1 1
+S 1,2,2,1 carried M:s1;M:P,s2 1
+S 2,1,2,2 permanent M:P;C:T;M:s2,U,s2;C:T,V 0
+S 3,2,2,3 per_call C:V,P,P;C:V,s0,s0;M:s1;C:s0,V 0
+S 3,3,1,1 per_call C:s0 1
+S 2,2,1,3 permanent C:V;M:s1,s1;M:s2,s2;C:P,T,T;M:s1 0
+S 1,3,3,2 per_call C:V,s0;M:P,s1;C:s0,V,P;M:s3,U 0
+S 1,2,3,2 carried M:s1 1
+S 1,3,2,2 permanent M:s2,s1;C:s0,s0;C:P,P,V;C:s0;M:P,P 0
+S 2,3,1,2 carried M:P,s3;M:U,P;C:s0,s0;C:P;C:P 0
+S 1,3,1,3 permanent M:U,P,s3;M:P;M:s1,s3;M:s1,s2,s2 0
+S 3,1,2,1 per_call C:s0,T,P;M:P,s1,U 1
+S 2,2,3,2 carried M:s1;M:s1;C:V,s0;M:s2,s3 0
+S 2,3,3,2 permanent M:s1;C:V,V;M:P;M:s1,U,s3;C:T,V,s0;C:T,P,T 0
+S 1,1,2,3 per_call M:P,P,s2;M:s1,U,s3 0
+S 2,1,2,3 carried C:T;C:s0,V,P;C:P,P,s0;C:s0;M:P,s3,U;C:s0,P,T 0
+S 1,1,3,2 permanent M:P,s2,s1;C:s0,V;M:s2,s2,s2;M:s3,s2 0
+S 1,2,2,2 per_call C:T;C:s0,T;M:s3,P,P 1
+S 2,2,2,1 carried M:U,s1;C:V,s0,T 0
+S 1,1,2,2 carried C:s0,s0;C:V,P;C:P,s0,P;C:V 0
+S 2,2,3,3 permanent C:V;M:s1;M:P,s1 0
+S 1,3,2,1 carried M:s3,s1,s3;C:P,T,V;C:T,P,s0;C:T,P,T 0
+S 3,2,2,3 per_call C:T;C:T;C:T;M:P,P 1
+S 3,1,1,1 per_call M:s1;M:U 1
+S 1,3,1,3 permanent C:P,P,V 1
+S 1,2,2,1 carried C:P,V;M:U,U;C:P;M:s2 0
+S 2,3,2,1 permanent C:P,P,V;M:P,U,U;M:U;M:s1,s2;C:s0,V 0
+S 1,3,3,1 carried C:T,V,s0;C:s0,s0,P 0
+S 2,1,2,1 carried C:T,P,s0 1
+S 1,1,1,2 permanent M:s2;C:s0;M:s1;C:P,T,T;C:T,T;C:T,s0,s0 0
+S 3,1,3,3 permanent M:s2;C:s0,P;M:U,s2;C:T,s0 0
+S 1,1,2,1 carried C:s0 1
+S 2,1,1,2 per_call M:s2,s3,s3;C:T,s0;M:s3,s1,s3;C:s0;C:s0;C:P 1
+S 2,1,1,3 per_call M:s1;C:V,T,P;M:s3,s3;M:s3,P,s2 1
+S 2,2,3,3 permanent C:T,V,T;M:s1,s3;M:s3,P,P;M:U,s2,s2;M:s1,s2,s3;C:s0 0
+S 1,1,2,1 per_call M:s3,P;M:P 1
+S 3,3,1,2 permanent M:P,s1;C:P,P 1
+S 3,1,3,3 carried C:s0,P;M:s3,s1,U;C:P,s0,V;M:P,s3,s3;C:P;C:s0 0
+S 3,3,2,1 carried M:U,s3;C:s0,T,s0 0
+S 2,1,3,2 carried M:U,s3,U;M:U 0
+S 1,2,1,1 permanent M:s3,U;C:s0 0
+S 1,2,1,1 carried C:s0,s0;C:T,V;C:T;C:s0,V 0
+S 3,3,3,1 permanent M:s3,s2;M:s3,U,s3;M:s2,U,s1;C:P,P;M:s2,s3,P;C:V,P,P 0
+S 1,1,2,3 per_call C:s0,V,T;C:P,T;M:s1,U,U;M:s2,s3 1
+S 2,3,3,3 carried C:T;C:s0,V,T;M:U;C:P 1
+S 2,3,1,3 carried C:V,s0,T;C:P 0
+S 2,2,2,2 carried M:s3,s2,s1;M:U;M:s3,s3,s2;C:V,T,P;M:P,U,s2;M:P,s2 0
+S 1,2,1,2 per_call M:P,U,s1;M:U;C:V,V,s0 0
+S 3,2,1,3 permanent C:T,P,T;M:s3,s3 0
+S 1,3,3,2 carried M:U,P,U;C:V,T;C:V,V;C:T;M:s2,U,s3;C:T,s0,T 0
+S 3,1,1,2 permanent M:s1,U;M:s3,U,s2;M:s2,s1,s2;M:P,U,P;M:s2;C:P 0
+S 1,3,1,1 carried M:P,s1;C:T,P,T;M:s2;C:s0,V,s0 0
+K 1,2,0 1 0 1 4 0 0,0,0
+K 2,1,1,4 0 0 15 0 1 2,1,1,4
+K 4,0,0 1 1 1 0 1 unverified
+K 1,3,1 1 0 1 1 1 0,0,0
+K 1,4 1 1 2 3 1 unverified
+K 2,1 1 0 3 1 1 0,0
+K 3,0,3,0 1 0 5 2 0 0,0,0,0
+K 1,4,3 1 1 0 0 0 0,0,0
+K 2,1,3 1 0 3 3 1 0,0,0
+K 0,3 0 1 3 1 1 unverified
+K 3,1 1 1 3 1 1 unverified
+K 2,4 1 1 1 1 1 unverified
+K 4,2,1 0 0 6 3 0 3,2,1
+K 3,0 0 1 2 3 1 unverified
+K 2,3,4,0 1 1 9 2 1 unverified
+K 4,1,0,4 1 0 2 4 1 0,0,0,0
+K 4,2 0 0 1 1 1 4,1
+K 3,4 1 1 2 3 1 unverified
+K 1,1,2,3 0 0 6 1 1 1,1,2,1
+K 0,0,3 0 0 4 2 1 0,0,3
+K 4,0 0 1 3 2 0 0,0
+K 4,0,1,0 0 0 6 4 1 4,0,1,0
+K 0,4,3,3 1 0 11 0 1 0,0,0,0
+K 3,2,3 0 0 0 3 1 3,2,3
+K 2,4,2,2 1 0 2 2 0 0,0,0,0
+K 2,0 1 0 2 2 0 0,0
+K 1,4 1 1 3 3 0 0,0
+K 4,3 0 0 0 4 0 4,3
+K 4,2,0 1 1 4 0 1 unverified
+K 1,1,3 1 1 7 0 0 0,0,0
+K 1,0 0 0 1 0 0 1,0
+K 3,1,1 0 1 0 0 1 unverified
+K 0,2,2 0 1 2 0 1 unverified
+K 2,3 0 0 1 4 1 2,3
+K 3,4 0 0 2 2 1 2,4
+K 3,1,0,3 0 0 7 4 0 3,1,0,3
+K 3,3 1 0 3 2 0 0,0
+K 4,2 1 1 3 0 0 0,0
+K 2,3,1 0 1 4 3 0 0,0,0
+K 2,1,1,4 0 1 12 0 1 unverified
+K 0,4,0,4 1 1 1 3 0 0,0,0,0
+K 3,0 0 1 3 3 0 0,0
+K 4,4 0 0 0 3 0 3,3
+K 4,1,3,2 0 0 14 0 0 0,1,3,2
+K 1,2,1,1 0 1 14 1 1 unverified
+K 0,1 1 0 1 4 0 0,0
+K 4,4 1 0 1 4 1 0,0
+K 1,2 1 1 3 4 0 0,0
+K 3,2,2,0 0 0 15 3 1 3,2,2,0
+K 3,1,1,1 0 1 14 0 0 0,0,0,0
