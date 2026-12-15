@@ -1,0 +1,15 @@
+{
+  "session": "train-1215-0423",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DIED",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-15-2612.20757-marpo-margin/marpo_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-15-2612.20757-marpo-margin/marpo_results.json"
+  ],
+  "pid": "942",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usc1f2-1j9g3a8ovfdan",
+  "log_tail": "inary step 0 loss 0.0274 p_gold 0.2393 entropy 1.2467 grad_norm 1.393\n[  496.7s] PACE {\"s_per_step_binary\": 11.24, \"projected_total_min\": 56.1}\n[  541.9s] binary step 9 loss 0.1728 p_gold 0.1983 entropy 1.0144 grad_norm 3.09\n[  651.7s] binary step 19 loss 0.1675 p_gold 0.1557 entropy 0.8055 grad_norm 2.379\n[  873.1s] binary step 39 loss -0.0 p_gold 0.125 entropy 0.0028 grad_norm 0.0\n[ 1135.4s] binary step 63 loss -0.0 p_gold 0.25 entropy 0.0004 grad_norm 0.0\n[ 1484.0s] binary step 95 loss -0.0 p_gold 0.125 entropy 0.0004 grad_norm 0.0\n[ 1658.0s] EVAL binary {\"acc\": 0.25, \"mean_margin\": -7.1317, \"pred_dist\": [0.0, 0.0, 0.0, 1.0], \"acc_easy\": 0.25, \"acc_medium\": 0.25, \"acc_hard\": 0.25}\n[ 1658.0s] ROW {\"arm\": \"binary\", \"acc\": 0.25, \"acc_easy\": 0.25, \"acc_medium\": 0.25, \"acc_hard\": 0.25, \"mean_margin\": -7.1317, \"loss_first5\": -0.0011, \"loss_last5\": 0.0, \"elapsed_s\": 1658}\n[ 1699.8s] marpo step 0 loss 0.613 p_gold 0.1144 entropy 0.9945 grad_norm 8.212\n[ 2064.3s] marpo step 9 loss 0.0224 p_gold 0.2386 entropy 1.3828 grad_norm 0.923\n[ 2471.1s] marpo step 19 loss 0.017 p_gold 0.2411 entropy 1.3831 grad_norm 0.611\n[ 3281.1s] marpo step 39 loss 0.0101 p_gold 0.2473 entropy 1.3843 grad_norm 0.496\n[ 4259.3s] marpo step 63 loss -0.0168 p_gold 0.2785 entropy 1.3538 grad_norm 2.061\n[ 5561.1s] marpo step 95 loss -0.1746 p_gold 0.6536 entropy 0.6207 grad_norm 9.672\n[ 5734.7s] EVAL marpo {\"acc\": 0.9583, \"mean_margin\": 3.7424, \"pred_dist\": [0.2448, 0.224, 0.2474, 0.2839], \"acc_easy\": 1.0, \"acc_medium\": 0.9808, \"acc_hard\": 0.8839}\n[ 5734.7s] ROW {\"arm\": \"marpo\", \"acc\": 0.9583, \"acc_easy\": 1.0, \"acc_medium\": 0.9808, \"acc_hard\": 0.8839, \"mean_margin\": 3.7424, \"loss_first5\": 0.2835, \"loss_last5\": -0.2726, \"elapsed_s\": 5735}\nTraceback (most recent call last):\n  File \"/content/colab_marpo.py\", line 526, in <module>\n    main()\n    ~~~~^^\n  File \"/content/colab_marpo.py\", line 493, in main\n    base_acc = RESULTS[\"evals\"][\"base\"][\"acc\"]\n               ~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'base'\n"
+}
