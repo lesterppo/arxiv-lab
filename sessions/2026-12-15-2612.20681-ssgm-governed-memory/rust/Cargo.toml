@@ -1,0 +1,20 @@
+[package]
+name = "ssgm-governed-memory-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of SSGM governed memory (arXiv:2612.20681) from lesterppo/arxiv-lab"
+license = "MIT"
+
+[lib]
+name = "ssgm_governed_memory_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "verify"
+path = "src/bin/verify.rs"
+
+[dependencies]
+# std only -- no external crates, so the build works offline.
+
+[profile.release]
+opt-level = 3
