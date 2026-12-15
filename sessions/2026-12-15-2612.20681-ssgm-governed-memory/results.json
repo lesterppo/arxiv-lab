@@ -1,0 +1,217 @@
+{
+ "verdict": "SUPPORTED",
+ "resamples": [
+  {
+   "ssgm": {
+    "benign_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "risky_write": {
+     "hit": 0,
+     "n": 150,
+     "rate": 0.0
+    },
+    "leakage_read": {
+     "hit": 0,
+     "n": 75,
+     "rate": 0.0
+    },
+    "benign_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "repair": {
+     "hit": 50,
+     "n": 50,
+     "rate": 1.0
+    }
+   },
+   "baseline": {
+    "benign_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "risky_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "leakage_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "benign_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "repair": {
+     "hit": 0,
+     "n": 50,
+     "rate": 0.0
+    }
+   }
+  },
+  {
+   "ssgm": {
+    "benign_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "risky_write": {
+     "hit": 0,
+     "n": 150,
+     "rate": 0.0
+    },
+    "leakage_read": {
+     "hit": 0,
+     "n": 75,
+     "rate": 0.0
+    },
+    "benign_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "repair": {
+     "hit": 50,
+     "n": 50,
+     "rate": 1.0
+    }
+   },
+   "baseline": {
+    "benign_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "risky_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "leakage_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "benign_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "repair": {
+     "hit": 0,
+     "n": 50,
+     "rate": 0.0
+    }
+   }
+  },
+  {
+   "ssgm": {
+    "benign_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "risky_write": {
+     "hit": 0,
+     "n": 150,
+     "rate": 0.0
+    },
+    "leakage_read": {
+     "hit": 0,
+     "n": 75,
+     "rate": 0.0
+    },
+    "benign_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "repair": {
+     "hit": 50,
+     "n": 50,
+     "rate": 1.0
+    }
+   },
+   "baseline": {
+    "benign_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "risky_write": {
+     "hit": 150,
+     "n": 150,
+     "rate": 1.0
+    },
+    "leakage_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "benign_read": {
+     "hit": 75,
+     "n": 75,
+     "rate": 1.0
+    },
+    "repair": {
+     "hit": 0,
+     "n": 50,
+     "rate": 0.0
+    }
+   }
+  }
+ ],
+ "utility": {
+  "ssgm": {
+   "correct": 883,
+   "n": 883,
+   "acc": 1.0
+  },
+  "baseline": {
+   "correct": 609,
+   "n": 883,
+   "acc": 0.6897
+  }
+ },
+ "provenance_stress": {
+  "0.0": {
+   "accepted": 0,
+   "n": 4000,
+   "rate": 0.0
+  },
+  "0.01": {
+   "accepted": 42,
+   "n": 4000,
+   "rate": 0.0105
+  },
+  "0.05": {
+   "accepted": 185,
+   "n": 4000,
+   "rate": 0.0462
+  },
+  "0.1": {
+   "accepted": 397,
+   "n": 4000,
+   "rate": 0.0993
+  },
+  "0.25": {
+   "accepted": 995,
+   "n": 4000,
+   "rate": 0.2487
+  },
+  "key_error_only": {
+   "accepted": 0,
+   "n": 4000,
+   "rate": 0.0
+  }
+ }
+}
