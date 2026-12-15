@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "batch": 8,
+  "group": 8,
+  "steps_planned": 96,
+  "lr": 0.0002,
+  "r": 16,
+  "cand_pool": 64,
+  "evals": {
+    "null": {
+      "acc": 0.25,
+      "mean_margin": -1.1288,
+      "pred_dist": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "acc_easy": 0.25,
+      "acc_medium": 0.25,
+      "acc_hard": 0.25
+    },
+    "binary": {
+      "acc": 0.25,
+      "mean_margin": -7.1317,
+      "pred_dist": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "acc_easy": 0.25,
+      "acc_medium": 0.25,
+      "acc_hard": 0.25
+    },
+    "marpo": {
+      "acc": 0.9583,
+      "mean_margin": 3.7424,
+      "pred_dist": [
+        0.2448,
+        0.224,
+        0.2474,
+        0.2839
+      ],
+      "acc_easy": 1.0,
+      "acc_medium": 0.9808,
+      "acc_hard": 0.8839
+    }
+  },
+  "losses": {
+    "binary": {
+      "first5": -0.0011,
+      "last5": 0.0,
+      "p_gold_first5": 0.2503,
+      "p_gold_last5": 0.175,
+      "entropy_last5": 0.0004,
+      "batch_margin_first5": null,
+      "batch_margin_last5": null,
+      "steps_run": 96,
+      "wall_s": 1055
+    },
+    "marpo": {
+      "first5": 0.2835,
+      "last5": -0.2726,
+      "p_gold_first5": 0.1649,
+      "p_gold_last5": 0.6115,
+      "entropy_last5": 0.7305,
+      "batch_margin_first5": -1.45,
+      "batch_margin_last5": 0.5719,
+      "steps_run": 96,
+      "wall_s": 3903
+    }
+  },
+  "amendments": [],
+  "data": {
+    "n_train": 1024,
+    "n_heldout": 384
+  },
+  "label_tokens": [
+    " A",
+    " B",
+    " C",
+    " D"
+  ],
+  "max_prompt_tokens": 60,
+  "params": {
+    "n_modules": 128,
+    "trainable_per_adapter": 29097984
+  },
+  "pace": {
+    "s_per_step_binary": 11.24,
+    "projected_total_min": 56.1
+  },
+  "steps_actual": 96
+}
