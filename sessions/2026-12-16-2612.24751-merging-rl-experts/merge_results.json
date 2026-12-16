@@ -1,0 +1,125 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "batch": 16,
+  "steps_planned": 80,
+  "lr": 0.0002,
+  "r": 16,
+  "arms": {
+    "base": {
+      "acc_taskA": 0.25,
+      "acc_taskB": 0.2539,
+      "kl_mean": 0.0,
+      "kl_median": 0.0,
+      "elapsed_s": 696
+    },
+    "expertA": {
+      "acc_taskA": 0.7812,
+      "acc_taskB": 0.3047,
+      "kl_mean": 0.007646,
+      "kl_median": 0.007634,
+      "elapsed_s": 2467
+    },
+    "expertB": {
+      "acc_taskA": 0.2617,
+      "acc_taskB": 0.9375,
+      "kl_mean": 0.00614,
+      "kl_median": 0.004729,
+      "elapsed_s": 4233
+    },
+    "merged": {
+      "acc_taskA": 0.7734,
+      "acc_taskB": 0.9062,
+      "kl_mean": 0.012439,
+      "kl_median": 0.009609,
+      "elapsed_s": 4436
+    },
+    "reverted5": {
+      "acc_taskA": 0.7148,
+      "acc_taskB": 0.8789,
+      "kl_mean": 0.008499,
+      "kl_median": 0.006563,
+      "elapsed_s": 4637
+    },
+    "uniform5": {
+      "acc_taskA": 0.6367,
+      "acc_taskB": 0.8047,
+      "kl_mean": 0.003614,
+      "kl_median": 0.002804,
+      "elapsed_s": 4839
+    },
+    "reverted1": {
+      "acc_taskA": 0.7422,
+      "acc_taskB": 0.9023,
+      "kl_mean": 0.011585,
+      "kl_median": 0.009575,
+      "elapsed_s": 5040
+    }
+  },
+  "losses": {
+    "expertA": {
+      "first5": 1.4694,
+      "last5": 0.1492,
+      "steps_run": 80,
+      "wall_s": 1570
+    },
+    "expertB": {
+      "first5": 1.7968,
+      "last5": 0.1554,
+      "steps_run": 80,
+      "wall_s": 1565
+    }
+  },
+  "diagnostics": {
+    "norm_B_A": 9.2023,
+    "norm_B_B": 9.72,
+    "norm_B_merged": 13.7995,
+    "cosine_B_A_B_B": 0.063,
+    "sign_agree_frac": 0.5259,
+    "nonzero_score_frac": 0.5259,
+    "top5pct_jaccard": 0.0477,
+    "top1pct_jaccard": 0.0194,
+    "reverted5_coords": 825753,
+    "reverted5_disp": 7.1021,
+    "uniform5_scale": 0.4853,
+    "reverted1_coords": 165150,
+    "reverted1_disp": 4.0809
+  },
+  "amendments": [],
+  "data": {
+    "n_train_per_task": 1024,
+    "n_heldout_per_task": 256,
+    "n_general_prompts": 64
+  },
+  "label_tokens": [
+    " A",
+    " B",
+    " C",
+    " D"
+  ],
+  "max_prompt_tokens": 59,
+  "params": {
+    "n_modules": 128,
+    "trainable_B_per_expert": 16515072,
+    "total_B_coords": 16515072
+  },
+  "pace": {
+    "s_per_step": 19.75,
+    "projected_total_min": 81.3
+  },
+  "steps_actual": 80,
+  "criteria": {
+    "experts_learned": true,
+    "retain_taskA": true,
+    "retain_taskB": true,
+    "crit_i_retention": true,
+    "drift_ratio": 0.9023,
+    "crit_ii_superadditive": false,
+    "reversion_drift_cut_frac": 0.3167,
+    "crit_iii_reversion": false,
+    "skills_collapse": false
+  },
+  "verdict": "NEGATIVE",
+  "wall_sec": 5040,
+  "peak_vram_gb": 9.49,
+  "logits_to_keep": true
+}
