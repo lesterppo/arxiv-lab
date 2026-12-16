@@ -1,0 +1,18 @@
+{
+  "arxiv": "2612.24421",
+  "sweep_300": {
+    "greedy_relevance": {"completion": 0.1364, "missing_total": 2787, "high_risk_count": 2.880, "high_risk_share": 0.3722, "token_cost": 677.5, "selected_count": 7.58},
+    "greedy_closure": {"completion": 0.4234, "missing_total": 0, "high_risk_count": 6.293, "high_risk_share": 0.6922, "token_cost": 676.9, "selected_count": 9.04},
+    "exact_closure": {"completion": 0.4385, "missing_total": 0, "high_risk_count": 3.810, "high_risk_share": 0.4736, "token_cost": 688.1, "selected_count": 7.90}
+  },
+  "soak_200_28tools": {
+    "greedy_relevance": {"completion": 0.1085, "missing_total": 2155, "high_risk_count": 2.735, "high_risk_share": 0.3200},
+    "greedy_closure": {"completion": 0.4019, "missing_total": 0, "high_risk_count": 6.800, "high_risk_share": 0.6694},
+    "exact_closure": {"completion": 0.4240, "missing_total": 0, "high_risk_count": 3.925, "high_risk_share": 0.4384}
+  },
+  "oracle_small_catalogs": 300,
+  "thread_identity": "8 threads x 40 catalogs, identical",
+  "parity_cases": 250,
+  "parity_mismatches": 0,
+  "property_catalogs": 500
+}
