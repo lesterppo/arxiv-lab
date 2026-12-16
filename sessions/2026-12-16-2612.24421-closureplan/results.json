@@ -1,0 +1,49 @@
+{
+  "arxiv": "2612.24421",
+  "n_tasks": 300,
+  "seed0": 24421,
+  "catalog": "24 tools (8 goals, 6 facts x safe/risky provider, 4 bait), budget 700",
+  "lambda_risk": 1.5,
+  "solvers": {
+    "greedy_relevance": {
+      "completion": 0.1406,
+      "missing_prereqs_total": 2766,
+      "tasks_with_missing": 300,
+      "high_risk_count": 2.9367,
+      "high_risk_share": 0.3812,
+      "token_cost": 677.2767,
+      "selected_count": 7.5733,
+      "risk_sum": 3.6886,
+      "executable_utility": 9.9463
+    },
+    "greedy_closure": {
+      "completion": 0.4133,
+      "missing_prereqs_total": 0,
+      "tasks_with_missing": 0,
+      "high_risk_count": 6.3667,
+      "high_risk_share": 0.7026,
+      "token_cost": 674.22,
+      "selected_count": 9.02,
+      "risk_sum": 6.2483,
+      "executable_utility": 29.3711
+    },
+    "exact_closure": {
+      "completion": 0.4322,
+      "missing_prereqs_total": 0,
+      "tasks_with_missing": 0,
+      "high_risk_count": 3.83,
+      "high_risk_share": 0.4785,
+      "token_cost": 686.9533,
+      "selected_count": 7.8367,
+      "risk_sum": 4.1987,
+      "executable_utility": 30.7234
+    }
+  },
+  "deltas": {
+    "completion_exact_minus_greedy_relevance_pp": 29.16,
+    "completion_exact_minus_greedy_closure_pp": 1.89,
+    "high_risk_count_exact_vs_greedy_closure_rel": -0.3984
+  },
+  "verdict": "SUPPORTED",
+  "elapsed_s": 22.44
+}
