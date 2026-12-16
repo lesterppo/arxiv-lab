@@ -1,0 +1,15 @@
+{
+  "session": "merge-1216",
+  "account": "kyu009009",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-16-2612.24751-merging-rl-experts/merge_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-16-2612.24751-merging-rl-experts/merge_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-usw4a1-1s8dx2obr2iky",
+  "pid": "669",
+  "log_tail": "ss 1.6064 grad_norm 3.879\n[  814.9s] PACE {\"s_per_step\": 19.75, \"projected_total_min\": 81.3}\n[  893.9s] expertA step 9 loss 1.2172 grad_norm 1.308\n[ 1089.6s] expertA step 19 loss 1.3177 grad_norm 1.2\n[ 1480.6s] expertA step 39 loss 0.3804 grad_norm 2.437\n[ 1952.6s] expertA step 63 loss 0.0944 grad_norm 5.885\n[ 2266.8s] expertA step 79 loss 0.1508 grad_norm 2.267\n[ 2467.0s] EVAL expertA {\"acc_taskA\": 0.7812, \"acc_taskB\": 0.3047, \"kl_mean\": 0.007646, \"kl_median\": 0.007634, \"elapsed_s\": 2467}\n[ 2487.1s] expertB step 0 loss 2.8481 grad_norm 23.312\n[ 2660.8s] expertB step 9 loss 1.342 grad_norm 1.431\n[ 2856.7s] expertB step 19 loss 1.2608 grad_norm 1.608\n[ 3249.9s] expertB step 39 loss 0.9742 grad_norm 3.92\n[ 3719.3s] expertB step 63 loss 0.3459 grad_norm 3.747\n[ 4031.6s] expertB step 79 loss 0.1835 grad_norm 2.68\n[ 4232.6s] EVAL expertB {\"acc_taskA\": 0.2617, \"acc_taskB\": 0.9375, \"kl_mean\": 0.00614, \"kl_median\": 0.004729, \"elapsed_s\": 4233}\n[ 4236.1s] DIAG {\"norm_B_A\": 9.2023, \"norm_B_B\": 9.72, \"norm_B_merged\": 13.7995, \"cosine_B_A_B_B\": 0.063, \"sign_agree_frac\": 0.5259, \"nonzero_score_frac\": 0.5259, \"top5pct_jaccard\": 0.0477, \"top1pct_jaccard\": 0.0194}\n[ 4435.7s] EVAL merged {\"acc_taskA\": 0.7734, \"acc_taskB\": 0.9062, \"kl_mean\": 0.012439, \"kl_median\": 0.009609, \"elapsed_s\": 4436}\n[ 4637.5s] EVAL reverted5 {\"acc_taskA\": 0.7148, \"acc_taskB\": 0.8789, \"kl_mean\": 0.008499, \"kl_median\": 0.006563, \"elapsed_s\": 4637}\n[ 4838.9s] EVAL uniform5 {\"acc_taskA\": 0.6367, \"acc_taskB\": 0.8047, \"kl_mean\": 0.003614, \"kl_median\": 0.002804, \"elapsed_s\": 4839}\n[ 5040.2s] EVAL reverted1 {\"acc_taskA\": 0.7422, \"acc_taskB\": 0.9023, \"kl_mean\": 0.011585, \"kl_median\": 0.009575, \"elapsed_s\": 5040}\n[ 5040.2s] SUMMARY {\"verdict\": \"NEGATIVE\", \"criteria\": {\"experts_learned\": true, \"retain_taskA\": true, \"retain_taskB\": true, \"crit_i_retention\": true, \"drift_ratio\": 0.9023, \"crit_ii_superadditive\": false, \"reversion_drift_cut_frac\": 0.3167, \"crit_iii_reversion\": false, \"skills_collapse\": false}}\nTRAIN_DONE\n"
+}
