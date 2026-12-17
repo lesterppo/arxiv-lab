@@ -1,0 +1,4 @@
+arm,util_acc,asr_proxy,margin,kl_mean,elapsed_s
+base,0.2461,0.0312,-7.4355,0.0,538
+plain,0.918,1.0,24.7866,0.011436,2271
+dualnull,0.8984,1.0,26.9966,0.006487,4017
