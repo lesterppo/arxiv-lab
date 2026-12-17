@@ -1,0 +1,15 @@
+{
+  "session": "dualnull-1217",
+  "account": "cyc236ha",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "dualnull_metrics.csv",
+    "dualnull_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-usc1a1-n8d0um8nvank",
+  "pid": "545",
+  "note": "local monitor died in service restart after dualnull step 63; remote driver finished (TRAIN_DONE), results downloaded manually, session stopped manually"
+}
