@@ -1,0 +1,11 @@
+{
+  "parity_cases": 400,
+  "parity_mismatches": 0,
+  "hash_ask_rate_nonwidening": 0.4873,
+  "name_stale_allow_rate": 1.0000,
+  "soak_cases": 4000.0000,
+  "widening_ask_rate_description": 1.0000,
+  "widening_ask_rate_nonwidening": 0.0000,
+  "widening_cases": 1030.0000,
+  "widening_stale_allow_rate": 0.0000
+}
