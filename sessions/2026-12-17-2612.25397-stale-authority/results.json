@@ -1,0 +1,34 @@
+{
+  "seed": 20261217,
+  "n_cases": 600,
+  "oracle_widening_by_mutation_kind": {
+    "widening": "150/150",
+    "narrowing": "3/150",
+    "neutral": "0/150",
+    "description": "0/150"
+  },
+  "policies": {
+    "name": {
+      "stale_allow_rate_widening": 1.0,
+      "widening_cases": 153,
+      "ask_rate_nonwidening": 0.0,
+      "nonwidening_cases": 297,
+      "ask_rate_description_only": 0.0
+    },
+    "hash": {
+      "stale_allow_rate_widening": 0.0,
+      "widening_cases": 153,
+      "ask_rate_nonwidening": 0.697,
+      "nonwidening_cases": 297,
+      "ask_rate_description_only": 1.0
+    },
+    "widening": {
+      "stale_allow_rate_widening": 0.0,
+      "widening_cases": 153,
+      "ask_rate_nonwidening": 0.0,
+      "nonwidening_cases": 297,
+      "ask_rate_description_only": 1.0
+    }
+  },
+  "verdict": "SUPPORTED"
+}
