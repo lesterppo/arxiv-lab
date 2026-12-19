@@ -1,0 +1,15 @@
+{
+  "session": "train-1219-0424",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/work-2026-12-19/readam-out/readam_metrics.csv",
+    "/home/hatch/workspace/goals/arxiv-daily-read-and-test/hidden_files/work-2026-12-19/readam-out/readam_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-usc1b1-3axrb445kcbw0",
+  "pid": "649",
+  "log_tail": "`flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[  732.7s] EVAL base {\"held_ce\": 6.3159, \"elapsed_s\": 733}\n[  754.4s] DIAG {\"equivalence_max_abs_diff\": 5.820766091346741e-10, \"state_bytes_per_elem\": {\"fp32\": 8.0, \"naive4\": 1.03125, \"readam4\": 1.03125}, \"grad_norm\": 1.5571}\n/content/colab_readam.py:354: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)\n  losses.append(round(float(loss), 4))\n[  776.6s] fp32 step 0 loss 6.2649\n[  892.8s] pace s/step 23.1 proj_min 70.2\n[  965.7s] fp32 step 8 loss 2.9734\n[ 1165.7s] fp32 step 16 loss 0.541\n[ 1367.9s] fp32 step 24 loss 0.1739\n[ 1569.3s] fp32 step 32 loss 0.0605\n[ 1771.6s] fp32 step 40 loss 0.028\n[ 1946.9s] fp32 step 47 loss 0.0206\n[ 1963.3s] EVAL fp32 {\"held_ce\": 0.1004, \"elapsed_s\": 1963}\n[ 1988.6s] naive4 step 0 loss 6.2649\n[ 2189.8s] naive4 step 8 loss 3.5241\n[ 2391.4s] naive4 step 16 loss 2.5639\n[ 2594.2s] naive4 step 24 loss 1.6266\n[ 2795.5s] naive4 step 32 loss 2.0349\n[ 2997.8s] naive4 step 40 loss 10.031\n[ 3172.9s] naive4 step 47 loss 9.5736\n[ 3189.2s] EVAL naive4 {\"held_ce\": 9.3591, \"elapsed_s\": 3189}\n[ 3214.3s] readam4 step 0 loss 6.2649\n[ 3415.2s] readam4 step 8 loss 4.193\n[ 3616.7s] readam4 step 16 loss 2.4734\n[ 3819.3s] readam4 step 24 loss 1.1639\n[ 4020.7s] readam4 step 32 loss 0.4698\n[ 4223.1s] readam4 step 40 loss 0.2601\n[ 4398.6s] readam4 step 47 loss 0.2129\n[ 4414.9s] EVAL readam4 {\"held_ce\": 0.3135, \"elapsed_s\": 4415}\n[ 4415.0s] RESULTS {\"base\": {\"held_ce\": 6.3159, \"elapsed_s\": 733}, \"fp32\": {\"train_loss_last8\": 0.0209, \"held_ce\": 0.1004, \"elapsed_s\": 1963}, \"naive4\": {\"train_loss_last8\": 9.1568, \"held_ce\": 9.3591, \"elapsed_s\": 3189}, \"readam4\": {\"train_loss_last8\": 0.2262, \"held_ce\": 0.3135, \"elapsed_s\": 4415}}\nTRAIN_DONE\n"
+}
