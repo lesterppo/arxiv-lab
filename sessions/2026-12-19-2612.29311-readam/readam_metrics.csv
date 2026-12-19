@@ -1,0 +1,5 @@
+arm,held_ce,elapsed_s
+base,6.3159,733
+fp32,0.1004,1963
+naive4,9.3591,3189
+readam4,0.3135,4415
