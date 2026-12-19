@@ -1,0 +1,1 @@
+{"failures":0,"grid_cases":432,"grid_match":432,"parity_cases":500,"parity_mismatches":0,"parity_verdict":"VERIFIED","soak_first_bad_step":174,"soak_ok":true,"sweep_cases":20000,"sweep_livelocks":11691,"sweep_match":20000,"sweep_monitor_bad":0,"thread_identity_ok":true,"unit_tests":"5/5"}
