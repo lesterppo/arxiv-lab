@@ -1,0 +1,33 @@
+{
+  "trials": 15429,
+  "stores": {
+    "writer_only": {
+      "over_retained": 13440,
+      "revoked_only": 29105,
+      "over_retention_rate": 0.4618,
+      "over_redacted": 97890,
+      "should_survive": 458757,
+      "over_redaction_rate": 0.2134,
+      "worst_trial_errors": 37
+    },
+    "support_set": {
+      "over_retained": 0,
+      "revoked_only": 29105,
+      "over_retention_rate": 0.0,
+      "over_redacted": 0,
+      "should_survive": 458757,
+      "over_redaction_rate": 0.0,
+      "worst_trial_errors": 0
+    },
+    "fused_record": {
+      "over_retained": 20228,
+      "revoked_only": 29105,
+      "over_retention_rate": 0.695,
+      "over_redacted": 0,
+      "should_survive": 458757,
+      "over_redaction_rate": 0.0,
+      "worst_trial_errors": 12
+    }
+  },
+  "verdict": "SUPPORTED"
+}
