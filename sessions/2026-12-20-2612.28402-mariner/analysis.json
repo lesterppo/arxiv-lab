@@ -1,0 +1,121 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "base": {
+    "ce_a": 10.1419,
+    "ce_b": 0.649,
+    "objective": 5.3955,
+    "elapsed_s": 312
+  },
+  "arms": {
+    "0.0000": {
+      "w": 0.0,
+      "n_a": 0,
+      "r_a": 0.0,
+      "train_loss_first4": 0.1687,
+      "train_loss_last4": 0.0,
+      "ce_a": 10.4469,
+      "ce_b": 0.0,
+      "objective": 5.2234,
+      "elapsed_s": 399
+    },
+    "0.0625": {
+      "w": 0.0625,
+      "n_a": 10,
+      "r_a": 0.625,
+      "train_loss_first4": 0.4408,
+      "train_loss_last4": 0.0632,
+      "ce_a": 2.5004,
+      "ce_b": 0.0001,
+      "objective": 1.2503,
+      "elapsed_s": 491
+    },
+    "0.1250": {
+      "w": 0.125,
+      "n_a": 20,
+      "r_a": 1.25,
+      "train_loss_first4": 1.0653,
+      "train_loss_last4": 0.1815,
+      "ce_a": 2.3184,
+      "ce_b": 0.0001,
+      "objective": 1.1593,
+      "elapsed_s": 585
+    },
+    "0.2500": {
+      "w": 0.25,
+      "n_a": 40,
+      "r_a": 2.5,
+      "train_loss_first4": 1.5523,
+      "train_loss_last4": 0.2851,
+      "ce_a": 2.1422,
+      "ce_b": 0.0002,
+      "objective": 1.0712,
+      "elapsed_s": 681
+    },
+    "0.5000": {
+      "w": 0.5,
+      "n_a": 80,
+      "r_a": 5.0,
+      "train_loss_first4": 1.5384,
+      "train_loss_last4": 0.1505,
+      "ce_a": 1.5816,
+      "ce_b": 0.0004,
+      "objective": 0.791,
+      "elapsed_s": 776
+    },
+    "0.7500": {
+      "w": 0.75,
+      "n_a": 120,
+      "r_a": 7.5,
+      "train_loss_first4": 3.0415,
+      "train_loss_last4": 0.0915,
+      "ce_a": 1.8046,
+      "ce_b": 0.0008,
+      "objective": 0.9027,
+      "elapsed_s": 870
+    },
+    "1.0000": {
+      "w": 1.0,
+      "n_a": 160,
+      "r_a": 10.0,
+      "train_loss_first4": 6.5104,
+      "train_loss_last4": 0.1072,
+      "ce_a": 0.7251,
+      "ce_b": 0.568,
+      "objective": 0.6465,
+      "elapsed_s": 962
+    }
+  },
+  "loglinear": {
+    "beta": [
+      -0.03400483677770357,
+      -1.1777529924585597
+    ],
+    "held_pred": {
+      "0.1250": 2.1523,
+      "0.5000": 0.711,
+      "0.7500": 0.2567
+    },
+    "held_rmse": 0.6855
+  },
+  "mariner": {
+    "k": 2.4596,
+    "beta": [
+      5.139151815468391,
+      4.449864137890052,
+      0.0029781206991120923
+    ],
+    "held_pred": {
+      "0.1250": 0.8951,
+      "0.5000": 0.697,
+      "0.7500": 0.7014
+    },
+    "held_rmse": 0.1993
+  },
+  "repetition_harm_ce_a": 0.0,
+  "best_objective": 0.6465,
+  "drop_from_base": 4.749,
+  "arm_spread": 4.5769,
+  "cond_i_harm": false,
+  "cond_ii_mariner_better": true,
+  "verdict": "PARTIAL"
+}
