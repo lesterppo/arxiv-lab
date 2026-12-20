@@ -1,0 +1,12 @@
+{
+  "parity_scenarios": 2000,
+  "parity_trials": 8002,
+  "parity_counts": {"writer_only": [12699, 59854, 22630, 256231],
+                    "support_set": [0, 0, 22630, 256231],
+                    "fused_record": [20665, 0, 22630, 256231]},
+  "parity_mismatches": 0,
+  "soak_scenarios": 50000,
+  "soak_trials": 200012,
+  "soak_support_set_errors": 0,
+  "unit_tests": "5 passed (incl. thread identity, 8 threads)"
+}
