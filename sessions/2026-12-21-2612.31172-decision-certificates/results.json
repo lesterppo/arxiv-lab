@@ -1,0 +1,23 @@
+{
+  "dp_brute_trials": 10000,
+  "dp_brute_mismatches": 0,
+  "scenarios": 6000,
+  "budget": 4,
+  "verdict_preserved": 6000,
+  "requests_greedy": 20801,
+  "requests_stopping": 3588,
+  "request_reduction": 0.8275,
+  "settled": 839,
+  "abstained": 5161,
+  "issued_verdicts": 1678,
+  "verdict_errors": 0,
+  "requests_on_settled": [
+    924,
+    924
+  ],
+  "requests_on_abstained": [
+    19877,
+    2664
+  ],
+  "verdict": "SUPPORTED"
+}
