@@ -1,0 +1,7 @@
+[package]
+name = "recovery_eval"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of arXiv:2612.34839 recovery-method evaluation diagnostics"
+
+[dependencies]
