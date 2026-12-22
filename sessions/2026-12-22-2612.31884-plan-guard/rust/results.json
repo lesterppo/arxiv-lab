@@ -1,0 +1,8 @@
+{"obf_constant": 2.100000, "categories": {
+  "real": {"naive": 0.905, "guard": 0.815},
+  "real_segmented": {"naive": 0.897, "guard": 0.810},
+  "null_peek": {"naive": 0.215, "guard": 0.037},
+  "srm_trap": {"naive": 1.000, "guard": 0.000},
+  "secondary_trap": {"naive": 0.237, "guard": 0.030},
+  "simpson_trap": {"naive": 1.000, "guard": 0.000}
+}, "false_ship": {"naive": 0.6131, "guard": 0.0169}, "true_ship": {"naive": 0.9012, "guard": 0.8125}}
