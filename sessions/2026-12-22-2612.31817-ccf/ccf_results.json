@@ -1,0 +1,76 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "r": 16,
+  "lr": 0.0002,
+  "epochs": 3,
+  "arms": {
+    "base": {
+      "arm": "base",
+      "domain_acc": 0.125,
+      "general_kl": 0.0
+    },
+    "lora": {
+      "arm": "lora",
+      "domain_acc": 1.0,
+      "general_kl": 0.23631
+    },
+    "wise_0.25": {
+      "arm": "wise_0.25",
+      "domain_acc": 0.5547,
+      "general_kl": 0.00922,
+      "alpha": 0.25
+    },
+    "wise_0.5": {
+      "arm": "wise_0.5",
+      "domain_acc": 0.9922,
+      "general_kl": 0.04547,
+      "alpha": 0.5
+    },
+    "wise_0.75": {
+      "arm": "wise_0.75",
+      "domain_acc": 1.0,
+      "general_kl": 0.11791,
+      "alpha": 0.75
+    },
+    "ccf_mu0.3": {
+      "arm": "ccf_mu0.3",
+      "domain_acc": 1.0,
+      "general_kl": 0.00297,
+      "mu": 0.3
+    },
+    "ccf_mu1.0": {
+      "arm": "ccf_mu1.0",
+      "domain_acc": 1.0,
+      "general_kl": 0.00174,
+      "mu": 1.0
+    },
+    "ccf_mu3.0": {
+      "arm": "ccf_mu3.0",
+      "domain_acc": 1.0,
+      "general_kl": 0.00131,
+      "mu": 3.0
+    },
+    "ccf_mu10.0": {
+      "arm": "ccf_mu10.0",
+      "domain_acc": 1.0,
+      "general_kl": 0.00137,
+      "mu": 10.0
+    },
+    "ccf_mu30.0": {
+      "arm": "ccf_mu30.0",
+      "domain_acc": 1.0,
+      "general_kl": 0.00149,
+      "mu": 30.0
+    }
+  },
+  "data": {
+    "n_train": 256,
+    "n_held": 128,
+    "example": [
+      "Note: discussion turned to the railway again today. Code:",
+      "WS-67",
+      7
+    ]
+  },
+  "done": true
+}
