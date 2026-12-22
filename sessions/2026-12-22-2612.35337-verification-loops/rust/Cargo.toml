@@ -1,0 +1,7 @@
+[package]
+name = "verification_loops"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of arXiv:2612.35337 verification loop dynamics and composition checks."
+
+[dependencies]
