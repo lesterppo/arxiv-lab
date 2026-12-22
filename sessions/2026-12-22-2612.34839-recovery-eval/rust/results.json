@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.34839",
+  "cargo_tests": {
+    "passed": 5,
+    "failed": 0,
+    "soak_cases": 5000
+  },
+  "verify_run": {
+    "seed": 998244353,
+    "dual_zero_residual": true,
+    "indep_ok": 3,
+    "finite_ok": 13,
+    "prop2_viol": 0,
+    "matched_ok": 31722,
+    "matched_total": 31722,
+    "add_chg": 9,
+    "rat_chg": 4,
+    "med_imp_max": 0.121246,
+    "sweep_cases": 12000,
+    "sweep_p1_viol": 0,
+    "sweep_p2_viol": 0,
+    "sweep_hull_viol": 0,
+    "sweep_match_viol": 0
+  },
+  "parity": {
+    "parity_seed": 777666555,
+    "p1_cases": 1250,
+    "p2_cases": 1250,
+    "total_cases": 2500,
+    "mismatches": 0,
+    "first_mismatch": null
+  },
+  "verdict": "VERIFIED"
+}
