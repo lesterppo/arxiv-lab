@@ -1,0 +1,48 @@
+{
+  "plan_fingerprint": "84b96fd169f9a48d",
+  "n_per_category": 400,
+  "days": 14,
+  "per_arm_day": 500,
+  "by_category": {
+    "real": {
+      "naive": 0.88,
+      "guard": 0.78,
+      "advisory": 0.8725
+    },
+    "real_segmented": {
+      "naive": 0.9275,
+      "guard": 0.8375,
+      "advisory": 0.9175
+    },
+    "null_peek": {
+      "naive": 0.18,
+      "guard": 0.0225,
+      "advisory": 0.17
+    },
+    "srm_trap": {
+      "naive": 1.0,
+      "guard": 0.0,
+      "advisory": 1.0
+    },
+    "secondary_trap": {
+      "naive": 0.2075,
+      "guard": 0.0175,
+      "advisory": 0.2
+    },
+    "simpson_trap": {
+      "naive": 1.0,
+      "guard": 0.0,
+      "advisory": 1.0
+    }
+  },
+  "false_ship": {
+    "naive": 0.596875,
+    "guard": 0.01,
+    "advisory": 0.5925
+  },
+  "true_ship": {
+    "naive": 0.90375,
+    "guard": 0.8087500000000001,
+    "advisory": 0.895
+  }
+}
