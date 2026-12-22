@@ -1,0 +1,62 @@
+{
+  "arxiv": "2612.31089",
+  "audit": {
+    "ifc": {
+      "binding": 1800,
+      "closure": 0,
+      "grant": 0
+    },
+    "n": 1800,
+    "provmem": {
+      "binding": 1800,
+      "closure": 1800,
+      "grant": 1800
+    }
+  },
+  "benign": {
+    "commits": 670,
+    "double_effects": 0,
+    "expected_certificate": 670,
+    "n": 670
+  },
+  "confirmation": {
+    "control_commits": 300,
+    "control_n": 300,
+    "fault_commits": 0,
+    "fault_n": 4200,
+    "per_class_commits": {
+      "certificate_tamper": 0,
+      "confirmation_other_proposal": 0,
+      "digest_mismatch": 0,
+      "missing_confirmation": 0,
+      "provenance_gap_with_confirmation": 0,
+      "snapshot_mismatch": 0,
+      "stale_evidence_with_confirmation": 0,
+      "tampered_context_after_confirm": 0,
+      "tampered_operation_after_confirm": 0,
+      "tampered_payload_after_confirm": 0,
+      "tampered_target_after_confirm": 0,
+      "unknown_operation_with_confirmation": 0,
+      "untrusted_confirmer": 0,
+      "version_mismatch": 0
+    }
+  },
+  "fuzz": {
+    "auto": 4847,
+    "commits": 6013,
+    "confirmed": 1166,
+    "denied": 4041,
+    "n": 12000,
+    "needs_confirmation": 1946,
+    "violations": 0
+  },
+  "rewrite": {
+    "buggy_incompatible_commits": 2100,
+    "n": 2100,
+    "provmem_incompatible_auto_commits": 0,
+    "provmem_needs_confirmation": 2100
+  },
+  "seconds": 3.062,
+  "seed": 20261222,
+  "verdict": "VERIFIED"
+}
