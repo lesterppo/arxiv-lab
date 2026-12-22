@@ -1,0 +1,68 @@
+{
+  "paper": "2612.35337",
+  "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+  "seed": 20261222,
+  "elapsed_sec": 0.423,
+  "verdict": "VERIFIED",
+  "suites": {
+    "suite_a_exact_examples": {
+      "passed": true,
+      "prop2_fixed_x_star": 0.84375,
+      "prop2_accept_stop_a1": 0.882,
+      "prop2_accept_stop_ainf": 0.9473684210526315,
+      "ex1_plain": 0.66,
+      "ex1_looped": 0.62715,
+      "ex2_plain": 0.695,
+      "ex2_only1": 0.8346125,
+      "ex2_both": 0.8118720875000001,
+      "ex3_plain": 0.1701,
+      "ex3_looped": 0.12150000000000001,
+      "ex3_node2_marginal": 0.21,
+      "ex3_cond_non_harm": false
+    },
+    "suite_b_mc_validation": {
+      "passed": true,
+      "n_trials": 20000,
+      "k": 5,
+      "fixed_round_exact": 0.85192837632,
+      "fixed_round_mc": 0.8507,
+      "fixed_round_err": 0.0012283763199999465,
+      "accept_stop_exact": 0.92408131872,
+      "accept_stop_mc": 0.9224,
+      "accept_stop_err": 0.0016813187199999913
+    },
+    "suite_c_chain_sweep_10k": {
+      "passed": true,
+      "total_chains": 10000,
+      "thm2c_tested": 8000,
+      "thm2c_violations": 0,
+      "thm2d_tested": 2000,
+      "thm2d_violations": 0,
+      "non_additivity_checks": 5741,
+      "non_additivity_hits": 675,
+      "non_additivity_rate": 0.11757533530743773
+    },
+    "suite_d_dag_sweep_2k": {
+      "passed": true,
+      "thm3_tested": 1000,
+      "thm3_violations": 0,
+      "marginal_only_tested": 1000,
+      "marginal_only_harmful": 308,
+      "marginal_only_harm_rate": 0.308
+    },
+    "suite_e_greedy_alloc_500": {
+      "passed": true,
+      "n_cases": 500,
+      "budget": 4,
+      "theoretical_bound": 0.68359375,
+      "min_ratio_observed": 1.0,
+      "violations": 0
+    },
+    "suite_f_pooled_bias_2k": {
+      "passed": true,
+      "n_cases": 2000,
+      "violations": 0,
+      "max_optimism_gap": 0.19155276188686848
+    }
+  }
+}
