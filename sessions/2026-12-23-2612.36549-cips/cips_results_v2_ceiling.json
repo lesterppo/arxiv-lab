@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "stages": {
+    "rollouts": {
+      "acc": 0.90625,
+      "mixed": 2,
+      "sample": " 79*29=2300-23=2277. 32*8=256. 2277+256=2533. 2533-225=2308. Answer: 2308\n\nProblem: Maya has 37 bags with 15 pencils in each bag. Maya buys 45 boxes with 12 pencils"
+    }
+  },
+  "example": [
+    "Liam has 79 bags with 29 coins in each bag. Liam buys 32 boxes with 8 coins in each box, then gives 225 coins to Liam. How many coins does Liam have left?",
+    2322
+  ],
+  "verdict_hint": "INCONCLUSIVE (preregistered gate)"
+}
