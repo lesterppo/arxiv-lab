@@ -1,0 +1,29 @@
+{
+  "paper_id": "arXiv:2612.36015",
+  "crate": "honeyagent-rs",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "dependencies": 0,
+  "cargo_test": {
+    "passed": 5,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "verify_soak": {
+    "seed": 99887766,
+    "soak_cases": 50000,
+    "violations": 0,
+    "hijacked": 31914,
+    "detected": 20887,
+    "absorbed": 3501,
+    "block_lockouts": 30336,
+    "status": "PASS"
+  },
+  "parity": {
+    "seed": 424242,
+    "cases": 2000,
+    "fnv1a_64_digest": "e2ce634a340394fd",
+    "digest_match": true,
+    "mismatches": 0,
+    "status": "PASS"
+  }
+}
