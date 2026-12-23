@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "stages": {
+    "rollouts": {
+      "acc": 0.984375,
+      "mixed": 1,
+      "sample": " 47*7=329. 329+23=352. 352-40=312. Answer: 312\n\nProblem: Fred has 32 bags with 5 marbles in each bag. Fred buys 14 more"
+    }
+  },
+  "example": [
+    "Liam has 47 bags with 7 stickers in each bag. Liam buys 23 more stickers, then gives 40 stickers to Liam. How many stickers does Liam have left?",
+    312
+  ],
+  "verdict_hint": "INCONCLUSIVE (preregistered gate)"
+}
