@@ -1,0 +1,248 @@
+{
+  "paper": {
+    "arxiv_id": "2612.36344",
+    "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+    "author": "Ayan Chatterjee",
+    "url": "https://arxiv.org/html/2612.36344"
+  },
+  "seed": 20261223,
+  "elapsed_seconds": 27.44,
+  "verdict": "SUPPORTED",
+  "criteria": {
+    "C1_anchor_mean_0_6": true,
+    "C2_all_ones_closed_form": true,
+    "C3_selection_bit_cliff": true,
+    "C4_hierarchical_spread": false,
+    "C5_randomized_sweep_10000": true
+  },
+  "suites": {
+    "anchor": {
+      "delta": 0.05,
+      "b_bits": 0.0,
+      "mean": 0.6,
+      "lb_500_tasks": 0.545734,
+      "lb_12_repos": 0.263444,
+      "expected_500": 0.546,
+      "expected_12": 0.263,
+      "passed": true
+    },
+    "swe_verified_capacity": {
+      "max_closed_form_abs_error": 0.0,
+      "b_max_n12_delta005": 7.678072,
+      "log2_182": 7.507795,
+      "c2_passed": true,
+      "c3_passed": true,
+      "rows": [
+        {
+          "n": 12,
+          "b_bits": 0.0,
+          "penalty_c": 0.249644,
+          "all_ones_kl_lower": 0.558156,
+          "min_certifiable_uniform_gain": 0.675353
+        },
+        {
+          "n": 12,
+          "b_bits": 4.0,
+          "penalty_c": 0.480693,
+          "all_ones_kl_lower": 0.236709,
+          "min_certifiable_uniform_gain": 0.890371
+        },
+        {
+          "n": 12,
+          "b_bits": 7.51,
+          "penalty_c": 0.683439,
+          "all_ones_kl_lower": 0.009755,
+          "min_certifiable_uniform_gain": 0.997469
+        },
+        {
+          "n": 12,
+          "b_bits": 8.0,
+          "penalty_c": 0.711742,
+          "all_ones_kl_lower": -0.018423,
+          "min_certifiable_uniform_gain": null
+        },
+        {
+          "n": 12,
+          "b_bits": 15.0,
+          "penalty_c": 1.116078,
+          "all_ones_kl_lower": -0.344876,
+          "min_certifiable_uniform_gain": null
+        },
+        {
+          "n": 41,
+          "b_bits": 0.0,
+          "penalty_c": 0.073067,
+          "all_ones_kl_lower": 0.859078,
+          "min_certifiable_uniform_gain": 0.377542
+        },
+        {
+          "n": 41,
+          "b_bits": 4.0,
+          "penalty_c": 0.140691,
+          "all_ones_kl_lower": 0.737516,
+          "min_certifiable_uniform_gain": 0.517605
+        },
+        {
+          "n": 41,
+          "b_bits": 7.51,
+          "penalty_c": 0.200031,
+          "all_ones_kl_lower": 0.637411,
+          "min_certifiable_uniform_gain": 0.610389
+        },
+        {
+          "n": 41,
+          "b_bits": 8.0,
+          "penalty_c": 0.208315,
+          "all_ones_kl_lower": 0.623903,
+          "min_certifiable_uniform_gain": 0.621914
+        },
+        {
+          "n": 41,
+          "b_bits": 15.0,
+          "penalty_c": 0.326657,
+          "all_ones_kl_lower": 0.442662,
+          "min_certifiable_uniform_gain": 0.760436
+        },
+        {
+          "n": 72,
+          "b_bits": 0.0,
+          "penalty_c": 0.041607,
+          "all_ones_kl_lower": 0.918493,
+          "min_certifiable_uniform_gain": 0.286451
+        },
+        {
+          "n": 72,
+          "b_bits": 4.0,
+          "penalty_c": 0.080116,
+          "all_ones_kl_lower": 0.846019,
+          "min_certifiable_uniform_gain": 0.394847
+        },
+        {
+          "n": 72,
+          "b_bits": 7.51,
+          "penalty_c": 0.113906,
+          "all_ones_kl_lower": 0.784683,
+          "min_certifiable_uniform_gain": 0.467998
+        },
+        {
+          "n": 72,
+          "b_bits": 8.0,
+          "penalty_c": 0.118624,
+          "all_ones_kl_lower": 0.776284,
+          "min_certifiable_uniform_gain": 0.477186
+        },
+        {
+          "n": 72,
+          "b_bits": 15.0,
+          "penalty_c": 0.186013,
+          "all_ones_kl_lower": 0.660526,
+          "min_certifiable_uniform_gain": 0.59018
+        },
+        {
+          "n": 240,
+          "b_bits": 0.0,
+          "penalty_c": 0.012482,
+          "all_ones_kl_lower": 0.975191,
+          "min_certifiable_uniform_gain": 0.157672
+        },
+        {
+          "n": 240,
+          "b_bits": 4.0,
+          "penalty_c": 0.024035,
+          "all_ones_kl_lower": 0.952504,
+          "min_certifiable_uniform_gain": 0.218364
+        },
+        {
+          "n": 240,
+          "b_bits": 7.51,
+          "penalty_c": 0.034172,
+          "all_ones_kl_lower": 0.932811,
+          "min_certifiable_uniform_gain": 0.259927
+        },
+        {
+          "n": 240,
+          "b_bits": 8.0,
+          "penalty_c": 0.035587,
+          "all_ones_kl_lower": 0.930077,
+          "min_certifiable_uniform_gain": 0.26519
+        },
+        {
+          "n": 240,
+          "b_bits": 15.0,
+          "penalty_c": 0.055804,
+          "all_ones_kl_lower": 0.891449,
+          "min_certifiable_uniform_gain": 0.330932
+        }
+      ]
+    },
+    "alfworld_72_task_spread": {
+      "total_tasks": 72,
+      "b_bits": 4.0,
+      "delta": 0.05,
+      "trials_per_setting": 200,
+      "task_kl_range": 0.21,
+      "env_kl_gain_6_to_72": 0.98,
+      "c4_passed": false,
+      "rows": [
+        {
+          "num_envs": 6,
+          "tasks_per_env": 12,
+          "task_kl_certified_frac": 0.77,
+          "env_kl_certified_frac": 0.0,
+          "task_bet_certified_frac": 1.0,
+          "env_bet_certified_frac": 0.0
+        },
+        {
+          "num_envs": 12,
+          "tasks_per_env": 6,
+          "task_kl_certified_frac": 0.855,
+          "env_kl_certified_frac": 0.0,
+          "task_bet_certified_frac": 1.0,
+          "env_bet_certified_frac": 0.0
+        },
+        {
+          "num_envs": 18,
+          "tasks_per_env": 4,
+          "task_kl_certified_frac": 0.91,
+          "env_kl_certified_frac": 0.0,
+          "task_bet_certified_frac": 1.0,
+          "env_bet_certified_frac": 0.0
+        },
+        {
+          "num_envs": 24,
+          "tasks_per_env": 3,
+          "task_kl_certified_frac": 0.87,
+          "env_kl_certified_frac": 0.0,
+          "task_bet_certified_frac": 1.0,
+          "env_bet_certified_frac": 0.0
+        },
+        {
+          "num_envs": 36,
+          "tasks_per_env": 2,
+          "task_kl_certified_frac": 0.93,
+          "env_kl_certified_frac": 0.0,
+          "task_bet_certified_frac": 1.0,
+          "env_bet_certified_frac": 0.76
+        },
+        {
+          "num_envs": 72,
+          "tasks_per_env": 1,
+          "task_kl_certified_frac": 0.98,
+          "env_kl_certified_frac": 0.98,
+          "task_bet_certified_frac": 1.0,
+          "env_bet_certified_frac": 1.0
+        }
+      ]
+    },
+    "randomized_sweep_10000": {
+      "sweep_cases": 10000,
+      "monotonicity_violations": 0,
+      "kl_validity_violations": 0,
+      "bet_validity_violations": 0,
+      "null_coverage_trials": 1000,
+      "null_kl_false_cert_rate": 0.006,
+      "null_bet_false_cert_rate": 0.0,
+      "c5_passed": true
+    }
+  }
+}
