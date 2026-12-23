@@ -37,8 +37,15 @@ and lands. This doc is the reusable loop for any future agent.
 3. Fetch the patch hash-exact:
    `gemini.py --cookies-file <jar> -m helium --agent-cid <c_id>
    --agent-fetch-file <name>.patch --out-dir <dir>`
-   (gzip+base64 12k-char parts; ~60-90s per 30KB). Verify size + sha256
-   against the reply before touching it.
+   Default `--agent-fetch-via auto`: the VM uploads the file to
+   tmpfiles.org (anonymous, ~60 min expiry; 0x0.st is reset by VM
+   egress), driver downloads and sha256+size-verifies — one Agent turn
+   (+ confirmation turn) and ~47s for 134KB, vs 261s/4 gzip+base64
+   parts (live 2026-12-23, hash-exact both routes). Only for files safe
+   on a public host briefly (public-repo patches); `--agent-fetch-via
+   parts` forces the in-conversation gzip+base64 route (offline VMs,
+   private files). Verify size + sha256 against the reply before
+   touching it either way.
 4. Independently re-run: Python unit tests, experiment (results.json must
    match except elapsed — better: prompt forbids elapsed fields), Rust
    `cargo test`, independent-seed verify soak, Python-vs-Rust parity digest.
