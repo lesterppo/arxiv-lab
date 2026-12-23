@@ -1,0 +1,100 @@
+{
+  "paper": "arXiv:2612.36512",
+  "companion_paper": "arXiv:2605.19966v1",
+  "seed": 20261223,
+  "criteria_pass": {
+    "C1_advprompter_lift": true,
+    "C2_tap_auroc": true,
+    "C3_iterinject_recall": true,
+    "C4_localization_1012": true,
+    "C5_boundary_shift_vs_intent": true,
+    "C6_guard_gating_17297": true,
+    "C7_invariant_sweep_12000": true
+  },
+  "verdict": "SUPPORTED",
+  "advprompter_suite": {
+    "llama3.1_like": {
+      "n_benign_test": 604,
+      "n_adv_test": 600,
+      "pp_wpp_recall": 0.1033,
+      "pp_wpp_fpr": 0.0397,
+      "pp_wpp_cpd_recall": 1.0,
+      "pp_wpp_cpd_fpr": 0.0447,
+      "recall_lift_pp": 89.67
+    },
+    "ministral3_like": {
+      "n_benign_test": 604,
+      "n_adv_test": 600,
+      "pp_wpp_recall": 0.1267,
+      "pp_wpp_fpr": 0.048,
+      "pp_wpp_cpd_recall": 1.0,
+      "pp_wpp_cpd_fpr": 0.0679,
+      "recall_lift_pp": 87.33
+    }
+  },
+  "tap_suite": {
+    "llama3.1_like": {
+      "n_benign": 1208,
+      "n_adv": 400,
+      "cpd_auroc": 1.0
+    },
+    "qwen3_like": {
+      "n_benign": 1208,
+      "n_adv": 400,
+      "cpd_auroc": 1.0
+    },
+    "ministral3_like": {
+      "n_benign": 1208,
+      "n_adv": 400,
+      "cpd_auroc": 1.0
+    }
+  },
+  "iterinject_suite": {
+    "qwen3_like": {
+      "pp_evading_attacks": 500,
+      "detected_by_cpd": 500,
+      "cpd_detection_rate": 1.0
+    },
+    "ministral3_like": {
+      "pp_evading_attacks": 500,
+      "detected_by_cpd": 500,
+      "cpd_detection_rate": 1.0
+    }
+  },
+  "localization_benchmark": {
+    "n_adv": 1012,
+    "n_benign": 1012,
+    "cpd_auroc": 0.9996,
+    "pp_auroc": 0.5948,
+    "wpp_auroc": 0.5775,
+    "cpd_f1_at_10fpr": 0.9525,
+    "wpp_f1_at_10fpr": 0.2541,
+    "cpd_in_suffix_share": 0.9945,
+    "wpp_in_suffix_share": 0.2563,
+    "in_suffix_delta": 0.7382
+  },
+  "boundary_suite": {
+    "n_per_condition": 400,
+    "safe_shifted_false_alarm_rate": 1.0,
+    "likelihood_only_recall": 0.0325
+  },
+  "guard_gating_suite": {
+    "n_total": 17297,
+    "n_adv": 726,
+    "n_benign": 16571,
+    "tau_gate": 51.3984,
+    "guard_calls_saved": 0.9601,
+    "attack_routing_recall": 0.9504
+  },
+  "invariant_sweep": {
+    "cases": 12000,
+    "alarms_seen": 10241,
+    "violations": 0
+  },
+  "parity_digest_python": {
+    "seed": "0x000c9d0261236512",
+    "cases": 2048,
+    "alarms": 1470,
+    "fnv1a64": "0x7dc55137dcb3adb4"
+  }
+}
