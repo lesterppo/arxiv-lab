@@ -1,0 +1,7 @@
+[package]
+name = "evidence-gates"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of arXiv:2612.36802 three-layer evidence gates protocol"
+
+[dependencies]
