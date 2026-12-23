@@ -1,0 +1,25 @@
+{
+  "beliefgraph": {
+    "single_detect": 30,
+    "single_repair": 30,
+    "single_serve": 30,
+    "cross_detect": 30,
+    "cross_repair": 30,
+    "contested_ok": 15,
+    "owner_ok": 15,
+    "fp": 0,
+    "recall": 90,
+    "decisions": 120
+  },
+  "append_only": {
+    "single_serve": 0,
+    "contested_ok": 15,
+    "owner_ok": 0
+  },
+  "last_write_wins": {
+    "single_serve": 30,
+    "contested_ok": 0,
+    "owner_ok": 0
+  },
+  "verdict": "VERIFIED"
+}
