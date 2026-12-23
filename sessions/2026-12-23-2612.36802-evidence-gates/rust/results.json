@@ -1,0 +1,1 @@
+{"verify_seed":90902612,"verify_n":20000,"violations":{"floor":0,"obs1":0,"prop1_i":0,"prop1_ii":0},"prop1_iii":{"early_tau_gt_eps":true,"abstain_tau_lt_eps":true},"parity_seed":20261223,"parity_n":2000,"parity_fnv1a_hex":"1853316c5587cbe2","parity_counts":{"pass_floor":204,"suppressed":726,"added_reject":696}}
