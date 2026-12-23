@@ -1,0 +1,7 @@
+{"verify": {"single_detect": 30, "single_repair": 30, "cross_detect": 30,
+ "cross_repair": 30, "contested_ok": 15, "owner_ok": 15, "fp": 0,
+ "recall": 90, "decisions": 120},
+ "soak": {"writes": 200000, "decisions": 330333, "invariants": "pass"},
+ "unit_tests": "2 passed",
+ "parity": {"sequences": 300, "mismatches": 0},
+ "verdict": "VERIFIED"}
