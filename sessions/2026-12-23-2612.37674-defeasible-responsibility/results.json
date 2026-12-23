@@ -1,0 +1,199 @@
+{
+  "criteria": [
+    {
+      "cases": 23,
+      "criterion": "C1",
+      "description": "Exact rational anchor fidelity on worked examples (Ex 3-7, 10-12)",
+      "details": [
+        {
+          "expected": "9/50",
+          "got": "9/50",
+          "name": "ex4_policy_cr0",
+          "ok": true
+        },
+        {
+          "expected": "9/50",
+          "got": "9/50",
+          "name": "ex4_policy_cr1",
+          "ok": true
+        },
+        {
+          "expected": "9/20",
+          "got": "9/20",
+          "name": "ex6_act_cr0",
+          "ok": true
+        },
+        {
+          "expected": "9/20",
+          "got": "9/20",
+          "name": "ex6_act_cr1",
+          "ok": true
+        },
+        {
+          "expected": "27/50",
+          "got": "27/50",
+          "name": "ex7_risk_seeing",
+          "ok": true
+        },
+        {
+          "expected": "27/100",
+          "got": "27/100",
+          "name": "ex7_risk_blind",
+          "ok": true
+        },
+        {
+          "expected": "not_responsible",
+          "got": "not_responsible",
+          "name": "ex10_theta03_a1",
+          "ok": true
+        },
+        {
+          "expected": "responsible",
+          "got": "responsible",
+          "name": "ex10_theta03_a2",
+          "ok": true
+        },
+        {
+          "expected": "9/20",
+          "got": "9/20",
+          "name": "ex10_theta03_a2_dr",
+          "ok": true
+        },
+        {
+          "expected": "contested",
+          "got": "contested",
+          "name": "ex10_conflict_theta03",
+          "ok": true
+        },
+        {
+          "expected": "not_responsible",
+          "got": "not_responsible",
+          "name": "ex10_conflict_theta06",
+          "ok": true
+        },
+        {
+          "expected": "1/8",
+          "got": "1/8",
+          "name": "ex5_perf_cr0",
+          "ok": true
+        },
+        {
+          "expected": "5/8",
+          "got": "5/8",
+          "name": "ex5_perf_cr1",
+          "ok": true
+        },
+        {
+          "expected": "1/2",
+          "got": "1/2",
+          "name": "ex11_blind_cr0",
+          "ok": true
+        },
+        {
+          "expected": "0",
+          "got": "0",
+          "name": "ex11_see_cr0",
+          "ok": true
+        },
+        {
+          "expected": "1",
+          "got": "1",
+          "name": "ex11_t1_cr1",
+          "ok": true
+        },
+        {
+          "expected": "True",
+          "got": "True",
+          "name": "ex11_joint_resp_void",
+          "ok": true
+        },
+        {
+          "expected": "1",
+          "got": "1",
+          "name": "ex11_adverse_dr",
+          "ok": true
+        },
+        {
+          "expected": "not_responsible",
+          "got": "not_responsible",
+          "name": "ex12_slow_verdict",
+          "ok": true
+        },
+        {
+          "expected": "responsible",
+          "got": "responsible",
+          "name": "ex12_fast_verdict",
+          "ok": true
+        },
+        {
+          "expected": "3/4",
+          "got": "3/4",
+          "name": "ex12_fast_dr",
+          "ok": true
+        },
+        {
+          "expected": "7/20",
+          "got": "7/20",
+          "name": "ex12_fast_cr0",
+          "ok": true
+        },
+        {
+          "expected": "2/5",
+          "got": "2/5",
+          "name": "ex12_fast_cr1",
+          "ok": true
+        }
+      ],
+      "passed_cases": 23,
+      "status": "PASS",
+      "threshold": "0 violations",
+      "violations": 0
+    },
+    {
+      "cases": 2500,
+      "criterion": "C2",
+      "description": "Horizon-1 Shapley efficiency, non-negativity, and obs-invariance (Prop 2, Lemma 3, Prop 4)",
+      "status": "PASS",
+      "threshold": "0 violations",
+      "violations": 0
+    },
+    {
+      "cases": 3000,
+      "criterion": "C3",
+      "description": "Exact harm decomposition and non-positive expected residual (Prop 5)",
+      "status": "PASS",
+      "threshold": "0 violations",
+      "violations": 0
+    },
+    {
+      "cases": 3000,
+      "criterion": "C4",
+      "description": "Threshold down-set monotonicity and critical values (Prop 8)",
+      "status": "PASS",
+      "threshold": "0 violations",
+      "violations": 0
+    },
+    {
+      "cases": 2500,
+      "criterion": "C5",
+      "description": "Soundness, optimal-risk avoidability, and retention dominance (Props 9-11)",
+      "status": "PASS",
+      "threshold": "0 violations",
+      "violations": 0
+    },
+    {
+      "cases": 1000,
+      "criterion": "C6",
+      "description": "Theorem 13 Subset-Sum (coNP) and Knapsack (NP) reduction equivalence",
+      "status": "PASS",
+      "threshold": "0 violations",
+      "violations": 0
+    }
+  ],
+  "criteria_passed": "6/6",
+  "paper": "2612.37674v1",
+  "seed": 20261223,
+  "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+  "total_randomized_cases": 12000,
+  "verdict": "VERIFIED"
+}
