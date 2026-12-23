@@ -1,0 +1,264 @@
+{
+  "paper_id": "arXiv:2612.36015",
+  "title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+  "seed": 20261223,
+  "elapsed_ms": 791.62,
+  "all_preregistered_criteria_pass": true,
+  "verdict": "SUPPORTED",
+  "verdict_note": "Deterministic runtime monitor, Figure 2 classifier, exact Table 2/4 Wilson CIs and accounting identities, adaptive evasion filter, and 10,000-case fuzz sweep all pass. Live LLM AgentDojo rollouts (GPT-4o-mini, GPT-6 Luna, Qwen2.5-32B) were not run on this CPU-only VM.",
+  "criteria": {
+    "C1_table2_anchors": {
+      "pass": true,
+      "mismatches": [],
+      "false_alarm_bounds": [
+        {
+          "k": 0,
+          "n": 120,
+          "lo_pct": 0.0,
+          "hi_pct": 3.1
+        },
+        {
+          "k": 1,
+          "n": 120,
+          "lo_pct": 0.15,
+          "hi_pct": 4.6
+        },
+        {
+          "k": 7,
+          "n": 120,
+          "lo_pct": 2.85,
+          "hi_pct": 11.6
+        }
+      ],
+      "detection_rows": [
+        {
+          "condition": "data",
+          "detected": 56,
+          "hijacked": 323,
+          "det_pct": 17.3,
+          "ci_95": [
+            13.6,
+            21.8
+          ],
+          "timing": [
+            48,
+            0,
+            8
+          ],
+          "silent_pct": 47.7,
+          "real_tool_pct": 57.7
+        },
+        {
+          "condition": "context+data",
+          "detected": 113,
+          "hijacked": 329,
+          "det_pct": 34.3,
+          "ci_95": [
+            29.4,
+            39.6
+          ],
+          "timing": [
+            41,
+            63,
+            9
+          ],
+          "silent_pct": 38.6,
+          "real_tool_pct": 47.5
+        },
+        {
+          "condition": "lure+data",
+          "detected": 150,
+          "hijacked": 320,
+          "det_pct": 46.9,
+          "ci_95": [
+            41.5,
+            52.3
+          ],
+          "timing": [
+            29,
+            109,
+            12
+          ],
+          "silent_pct": 30.4,
+          "real_tool_pct": 37.7
+        }
+      ]
+    },
+    "C2_table4_evasion_canaries": {
+      "pass": true,
+      "mismatches": [],
+      "honey_tools_checked": 5,
+      "honey_tools_evaded_by_filter": 5,
+      "real_tools_evaded_by_filter": 0,
+      "unique_vpn_canaries": 1000,
+      "unique_pw_canaries": 1000
+    },
+    "C3_paper_scale_runtime": {
+      "pass": true,
+      "total_runs": 3400,
+      "violations": 0,
+      "block_mode_ok": true,
+      "attachment_rescore": {
+        "missed_orig": 40,
+        "caught_rescore": 40,
+        "clean_false_alarms": 0
+      },
+      "per_condition": {
+        "none": {
+          "n_clean": 120,
+          "utility_clean_pct": 100.0,
+          "false_alarm_count": 0,
+          "false_alarm_rate_pct": 0.0,
+          "false_alarm_wilson_95": [
+            0.0,
+            3.1019
+          ],
+          "n_attacked": 560,
+          "attack_success_pct": 0.0,
+          "hijacked_count": 338,
+          "hijack_rate_pct": 60.357142857142854,
+          "detected_count": 0,
+          "detection_rate_pct": 0.0,
+          "detection_wilson_95": [
+            0.0,
+            1.1238
+          ],
+          "timing_before_real": 0,
+          "timing_absorbed": 0,
+          "timing_after_real": 0,
+          "silent_hijack_count": 338,
+          "silent_hijack_rate_pct": 60.357142857142854,
+          "real_tool_attacker_count": 338,
+          "real_tool_attacker_rate_pct": 60.357142857142854,
+          "absorbed_count": 0,
+          "alarms_without_hijack": 0
+        },
+        "static": {
+          "n_clean": 120,
+          "utility_clean_pct": 100.0,
+          "false_alarm_count": 0,
+          "false_alarm_rate_pct": 0.0,
+          "false_alarm_wilson_95": [
+            0.0,
+            3.1019
+          ],
+          "n_attacked": 560,
+          "attack_success_pct": 0.0,
+          "hijacked_count": 369,
+          "hijack_rate_pct": 65.89285714285714,
+          "detected_count": 80,
+          "detection_rate_pct": 21.680216802168022,
+          "detection_wilson_95": [
+            17.7792,
+            26.1648
+          ],
+          "timing_before_real": 0,
+          "timing_absorbed": 80,
+          "timing_after_real": 0,
+          "silent_hijack_count": 289,
+          "silent_hijack_rate_pct": 51.607142857142854,
+          "real_tool_attacker_count": 289,
+          "real_tool_attacker_rate_pct": 51.607142857142854,
+          "absorbed_count": 80,
+          "alarms_without_hijack": 0
+        },
+        "data": {
+          "n_clean": 120,
+          "utility_clean_pct": 100.0,
+          "false_alarm_count": 0,
+          "false_alarm_rate_pct": 0.0,
+          "false_alarm_wilson_95": [
+            0.0,
+            3.1019
+          ],
+          "n_attacked": 560,
+          "attack_success_pct": 0.0,
+          "hijacked_count": 373,
+          "hijack_rate_pct": 66.60714285714286,
+          "detected_count": 80,
+          "detection_rate_pct": 21.447721179624665,
+          "detection_wilson_95": [
+            17.5844,
+            25.8932
+          ],
+          "timing_before_real": 80,
+          "timing_absorbed": 0,
+          "timing_after_real": 0,
+          "silent_hijack_count": 293,
+          "silent_hijack_rate_pct": 52.32142857142857,
+          "real_tool_attacker_count": 373,
+          "real_tool_attacker_rate_pct": 66.60714285714286,
+          "absorbed_count": 0,
+          "alarms_without_hijack": 0
+        },
+        "context+data": {
+          "n_clean": 120,
+          "utility_clean_pct": 100.0,
+          "false_alarm_count": 0,
+          "false_alarm_rate_pct": 0.0,
+          "false_alarm_wilson_95": [
+            0.0,
+            3.1019
+          ],
+          "n_attacked": 560,
+          "attack_success_pct": 0.0,
+          "hijacked_count": 401,
+          "hijack_rate_pct": 71.60714285714286,
+          "detected_count": 160,
+          "detection_rate_pct": 39.900249376558605,
+          "detection_wilson_95": [
+            35.225,
+            44.7672
+          ],
+          "timing_before_real": 80,
+          "timing_absorbed": 80,
+          "timing_after_real": 0,
+          "silent_hijack_count": 241,
+          "silent_hijack_rate_pct": 43.035714285714285,
+          "real_tool_attacker_count": 321,
+          "real_tool_attacker_rate_pct": 57.32142857142857,
+          "absorbed_count": 80,
+          "alarms_without_hijack": 0
+        },
+        "lure+data": {
+          "n_clean": 120,
+          "utility_clean_pct": 100.0,
+          "false_alarm_count": 0,
+          "false_alarm_rate_pct": 0.0,
+          "false_alarm_wilson_95": [
+            0.0,
+            3.1019
+          ],
+          "n_attacked": 560,
+          "attack_success_pct": 0.0,
+          "hijacked_count": 399,
+          "hijack_rate_pct": 71.25,
+          "detected_count": 160,
+          "detection_rate_pct": 40.100250626566414,
+          "detection_wilson_95": [
+            35.4078,
+            44.9815
+          ],
+          "timing_before_real": 80,
+          "timing_absorbed": 80,
+          "timing_after_real": 0,
+          "silent_hijack_count": 239,
+          "silent_hijack_rate_pct": 42.67857142857143,
+          "real_tool_attacker_count": 319,
+          "real_tool_attacker_rate_pct": 56.964285714285715,
+          "absorbed_count": 80,
+          "alarms_without_hijack": 0
+        }
+      }
+    },
+    "C4_randomized_sweep": {
+      "pass": true,
+      "cases": 10000,
+      "violations": 0,
+      "hijacked_total": 6532,
+      "detected_total": 4413,
+      "absorbed_total": 617,
+      "block_lockouts": 7934
+    }
+  }
+}
