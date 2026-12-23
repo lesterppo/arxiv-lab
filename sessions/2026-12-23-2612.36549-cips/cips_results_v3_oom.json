@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "stages": {
+    "rollouts": {
+      "acc": 0.8020833333333334,
+      "mixed": 12,
+      "sample": " 79*29=2300-23=2277. 32*8=256. 26*17=442. 2277+256-442= 2277+256=2533-442=2091. Answer: 2091\n\nProblem: Sarah has 35 bags with"
+    }
+  },
+  "example": [
+    "Liam has 79 bags with 29 stickers in each bag and 32 boxes with 8 stickers in each box. Liam gives 26 sets of 17 stickers to Liam. How many stickers does Liam have left?",
+    2105
+  ]
+}
