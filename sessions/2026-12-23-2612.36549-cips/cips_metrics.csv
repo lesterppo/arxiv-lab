@@ -1,0 +1,4 @@
+stage,held_acc,acc,mixed,auroc_cips,auroc_lp,spur_abs_cips,spur_abs_lp
+base,0.8125,,,,,,
+rollouts,,0.8021,12,,,,
+prefix_mid,,,,0.544,0.5989,3.0748,16.435
