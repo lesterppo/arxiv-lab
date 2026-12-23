@@ -1,0 +1,426 @@
+{
+  "paper": "arXiv:2612.36802",
+  "title": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+  "seed": 20261212,
+  "elapsed_sec": 7.388,
+  "criteria_pass": {
+    "C1_quantiles": false,
+    "C2_async_null_20k": true,
+    "C3_anylook_noncoverage_20k": true,
+    "C4_table4_calibration_2k": true,
+    "C5_invariant_sweep_12k": true
+  },
+  "verdict": "PARTIAL",
+  "C1_quantiles": {
+    "u3r_computed": [
+      6.2315,
+      3.2081,
+      2.9439
+    ],
+    "u3r_paper": [
+      5.694,
+      3.106,
+      2.861
+    ],
+    "u3r_max_err": 0.5375,
+    "p3r_computed": [
+      4.8567,
+      2.82,
+      2.6251
+    ],
+    "p3r_paper": [
+      4.857,
+      2.82,
+      2.625
+    ],
+    "p3r_max_err": 0.0003,
+    "passed": false
+  },
+  "C2_async_null_20k": {
+    "n_paths": 20000,
+    "v2r_miss_pct": 28.55,
+    "v2r_paper_pct": 28.31,
+    "u3r_miss_pct": 0.3,
+    "u3r_paper_pct": 0.31,
+    "passed": true
+  },
+  "C3_anylook_noncoverage_20k": {
+    "n_paths": 20000,
+    "noncoverage_pct": {
+      "UNADJ_T": 12.02,
+      "P3R": 4.37,
+      "LD_OBF": 4.51,
+      "LD_POCOCK": 4.42
+    },
+    "paper_pct": {
+      "UNADJ_T": 12.06,
+      "P3R": 4.26,
+      "LD_OBF": 4.29,
+      "LD_POCOCK": 4.26
+    },
+    "passed": true
+  },
+  "C4_table4_calibration_2k": {
+    "n_paths_per_cell": 2000,
+    "cells": {
+      "delta=0.0_rho=0.0": {
+        "V0": {
+          "mean_n": 4.0,
+          "bund_release_pct": 100.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 100.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "V2R": {
+          "mean_n": 17.78,
+          "bund_release_pct": 86.9,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 7.8,
+          "sign_err_pct": 7.75,
+          "cert_claim_pct": 86.9,
+          "cert_err_pct": 4.45
+        },
+        "U3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 0.1,
+          "sign_err_pct": 0.05,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "W3R": {
+          "mean_n": 19.88,
+          "bund_release_pct": 19.7,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 1.8,
+          "sign_err_pct": 1.75,
+          "cert_claim_pct": 19.7,
+          "cert_err_pct": 0.7
+        },
+        "UNADJ_T": {
+          "mean_n": 17.96,
+          "bund_release_pct": 72.9,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 8.3,
+          "sign_err_pct": 8.3,
+          "cert_claim_pct": 72.9,
+          "cert_err_pct": 4.2
+        },
+        "P3R": {
+          "mean_n": 19.55,
+          "bund_release_pct": 23.3,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 2.6,
+          "sign_err_pct": 2.65,
+          "cert_claim_pct": 23.3,
+          "cert_err_pct": 1.2
+        }
+      },
+      "delta=0.0_rho=0.8": {
+        "V0": {
+          "mean_n": 4.0,
+          "bund_release_pct": 100.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 100.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "V2R": {
+          "mean_n": 19.98,
+          "bund_release_pct": 0.1,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 0.1,
+          "sign_err_pct": 0.1,
+          "cert_claim_pct": 0.1,
+          "cert_err_pct": 0.1
+        },
+        "U3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 0.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "W3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 0.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "UNADJ_T": {
+          "mean_n": 18.01,
+          "bund_release_pct": 70.1,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 7.0,
+          "sign_err_pct": 7.05,
+          "cert_claim_pct": 70.1,
+          "cert_err_pct": 4.35
+        },
+        "P3R": {
+          "mean_n": 19.49,
+          "bund_release_pct": 22.4,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 2.5,
+          "sign_err_pct": 2.55,
+          "cert_claim_pct": 22.4,
+          "cert_err_pct": 1.3
+        }
+      },
+      "delta=10.0_rho=0.0": {
+        "V0": {
+          "mean_n": 4.0,
+          "bund_release_pct": 100.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 1.6,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "V2R": {
+          "mean_n": 17.7,
+          "bund_release_pct": 86.2,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 98.0,
+          "sign_err_pct": 0.05,
+          "cert_claim_pct": 86.2,
+          "cert_err_pct": 4.9
+        },
+        "U3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 67.5,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "W3R": {
+          "mean_n": 19.89,
+          "bund_release_pct": 19.9,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 97.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 19.9,
+          "cert_err_pct": 0.5
+        },
+        "UNADJ_T": {
+          "mean_n": 18.0,
+          "bund_release_pct": 72.9,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 98.2,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 72.9,
+          "cert_err_pct": 3.55
+        },
+        "P3R": {
+          "mean_n": 19.6,
+          "bund_release_pct": 23.4,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 96.2,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 23.4,
+          "cert_err_pct": 0.85
+        }
+      },
+      "delta=10.0_rho=0.8": {
+        "V0": {
+          "mean_n": 4.0,
+          "bund_release_pct": 100.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 2.45,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "V2R": {
+          "mean_n": 19.98,
+          "bund_release_pct": 0.1,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 51.5,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.1,
+          "cert_err_pct": 0.0
+        },
+        "U3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 0.3,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "W3R": {
+          "mean_n": 19.99,
+          "bund_release_pct": 0.1,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 19.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.1,
+          "cert_err_pct": 0.0
+        },
+        "UNADJ_T": {
+          "mean_n": 18.04,
+          "bund_release_pct": 71.8,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 97.8,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 71.8,
+          "cert_err_pct": 3.95
+        },
+        "P3R": {
+          "mean_n": 19.57,
+          "bund_release_pct": 21.6,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 95.3,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 21.6,
+          "cert_err_pct": 1.25
+        }
+      },
+      "delta=20.0_rho=0.0": {
+        "V0": {
+          "mean_n": 4.0,
+          "bund_release_pct": 100.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.05,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "V2R": {
+          "mean_n": 17.88,
+          "bund_release_pct": 86.2,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 86.2,
+          "cert_err_pct": 4.95
+        },
+        "U3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "W3R": {
+          "mean_n": 19.88,
+          "bund_release_pct": 17.9,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 17.9,
+          "cert_err_pct": 0.5
+        },
+        "UNADJ_T": {
+          "mean_n": 18.13,
+          "bund_release_pct": 70.4,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 70.4,
+          "cert_err_pct": 3.55
+        },
+        "P3R": {
+          "mean_n": 19.64,
+          "bund_release_pct": 21.9,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 21.9,
+          "cert_err_pct": 0.85
+        }
+      },
+      "delta=20.0_rho=0.8": {
+        "V0": {
+          "mean_n": 4.0,
+          "bund_release_pct": 100.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "V2R": {
+          "mean_n": 19.97,
+          "bund_release_pct": 0.2,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.2,
+          "cert_err_pct": 0.0
+        },
+        "U3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 49.1,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "W3R": {
+          "mean_n": 20.0,
+          "bund_release_pct": 0.0,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 99.4,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 0.0,
+          "cert_err_pct": 0.0
+        },
+        "UNADJ_T": {
+          "mean_n": 17.99,
+          "bund_release_pct": 72.5,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 72.5,
+          "cert_err_pct": 3.3
+        },
+        "P3R": {
+          "mean_n": 19.51,
+          "bund_release_pct": 21.2,
+          "sep_release_pct": 100.0,
+          "sign_claim_pct": 100.0,
+          "sign_err_pct": 0.0,
+          "cert_claim_pct": 21.2,
+          "cert_err_pct": 1.1
+        }
+      }
+    },
+    "checks": {
+      "u3r_rho08_bundled_zero": true,
+      "p3r_rho08_cert_err_le_5": true,
+      "d10_r08_p3r_vs_u3r": true,
+      "v0_null_sign_err_100": true
+    },
+    "passed": true
+  },
+  "C5_invariant_sweep_12k": {
+    "n_cases": 12000,
+    "violations": {
+      "eq4_floor_soundness": 0,
+      "obs1_suppression": 0,
+      "prop1_i_nesting": 0,
+      "prop1_ii_rejection_only": 0,
+      "alg1_audit_and_digest": 0
+    },
+    "prop1_iii_witnesses": {
+      "early_stop_tau_gt_eps": true,
+      "abstain_vs_act_tau_lt_eps": true
+    },
+    "passed": true
+  }
+}
