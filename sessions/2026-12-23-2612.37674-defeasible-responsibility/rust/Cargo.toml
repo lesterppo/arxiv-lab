@@ -1,0 +1,7 @@
+[package]
+name = "defeasible-responsibility"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency exact-rational Rust port of arXiv:2612.37674v1 defeasible responsibility attribution"
+
+[dependencies]
