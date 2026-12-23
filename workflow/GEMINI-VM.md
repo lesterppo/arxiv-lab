@@ -111,6 +111,25 @@ __pycache__, existing __init__.py untouched. Final reply must contain:
 Do not push anything; the driver fetches, re-runs, and lands.
 ```
 
+## Progress / chain-of-thought extraction
+
+Task turns stream short progress labels in candidate[37] (`thoughts`),
+e.g. "Preparing your command execution on the system", "Executing your
+terminal commands for the repository steps", "Running exact bash
+commands to check output verification" (live 2026-12-23). Limits:
+
+- Labels are coarse phase markers, NOT a full chain-of-thought, and the
+  actual shell commands/outputs inside the VM are not exposed by any
+  RPC — script-level progress only exists if the prompt makes the agent
+  report it (bootstrap report, per-criterion table) or write a log file
+  the driver fetches.
+- Only the FINAL label survives post-hoc (`--fetch-latest` thoughts;
+  `--read-chat` serves only the latest turn for Agent conversations,
+  limit/cursor do not page further — probed 2026-12-23).
+- Capture live: hermes-gem-cli `--agent-task` streams the turn and
+  writes `<reply>.progress.json` ([{t: elapsed_s, label}...], deduped);
+  pointer carries `progress` + `progress_steps`.
+
 ## Known pitfalls
 
 - Usage limit error 1173 after many long turns; resets ~01:15 HKT. Fetch
