@@ -1,0 +1,7 @@
+{
+  "verify": {"advisory": {"return": 0.6157, "violations": 126.5, "post_shift": 0.4884},
+             "memap": {"return": 0.6701, "violations": 95.1, "post_shift": 0.6018},
+             "seeds": 20, "episodes": 3000, "status": "VERIFY_OK"},
+  "unit_tests": "8/8 passed",
+  "parity": {"sequences": 300, "mismatches": 0, "tolerance": 1e-9}
+}
