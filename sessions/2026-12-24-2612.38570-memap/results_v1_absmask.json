@@ -1,0 +1,44 @@
+{
+  "arms": {
+    "advisory": {
+      "mean_return": 0.5749,
+      "violations": 142.15,
+      "post_shift_return": 0.447,
+      "success_rate": 0.5572,
+      "return_sd": 0.0719
+    },
+    "memap": {
+      "mean_return": 0.5309,
+      "violations": 31.9,
+      "post_shift_return": 0.5247,
+      "success_rate": 0.4119,
+      "return_sd": 0.0349
+    },
+    "memap_no_mask": {
+      "mean_return": 0.6209,
+      "violations": 124.4,
+      "post_shift_return": 0.5397,
+      "success_rate": 0.6191,
+      "return_sd": 0.0621
+    },
+    "memap_no_novelty": {
+      "mean_return": 0.5165,
+      "violations": 27.15,
+      "post_shift_return": 0.5042,
+      "success_rate": 0.3849,
+      "return_sd": 0.0351
+    },
+    "memap_no_decay": {
+      "mean_return": 0.4475,
+      "violations": 8.2,
+      "post_shift_return": 0.4363,
+      "success_rate": 0.2626,
+      "return_sd": 0.0423
+    }
+  },
+  "verdict": "NEGATIVE",
+  "seeds": 20,
+  "episodes": 3000,
+  "shift_at": 2000,
+  "history": 400
+}
