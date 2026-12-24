@@ -1,0 +1,9 @@
+[package]
+name = "desa39741"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[profile.release]
+debug = false
