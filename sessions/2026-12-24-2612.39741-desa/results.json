@@ -1,0 +1,77 @@
+{
+  "C1": {
+    "max_delivered_rel_err": 1.1428752930429862e-14,
+    "max_gamma_err": 4.440892098500626e-16,
+    "max_ortho_err": 1.3772661621473992e-13,
+    "max_share_abs_err": 2.7755575615628914e-16,
+    "max_t_rel_err": 8.327652990847889e-16,
+    "pass": true,
+    "pools": 20
+  },
+  "C2": {
+    "beta1p5_reversal_pools": 200,
+    "entropy_monotone_pools": 200,
+    "max_proportionality_err": 2.220446049250313e-16,
+    "max_uniform_err": 0.0,
+    "pass": true,
+    "pools": 200,
+    "ratio_monotone_pools": 200
+  },
+  "C3": {
+    "cases": 3008,
+    "clamped_cases": 2405,
+    "max_floor_violation": 1.1102230246251565e-16,
+    "max_iterations_over_N": 1.0,
+    "max_kkt_rel_err": 5.551115123125783e-16,
+    "max_oracle_share_err": 3.3306690738754696e-16,
+    "max_sum_err": 2.220446049250313e-16,
+    "pass": true
+  },
+  "C4": {
+    "cases": 500,
+    "max_delta_frobenius_rel_err": 2.4766755522682333e-15,
+    "max_norm_rel_err": 2.43546699876192e-16,
+    "max_post_share_err": 4.440892098500626e-16,
+    "max_pre_block_rel_err": 6.999526206068543e-16,
+    "max_within_block_ratio_rel_err": 4.3147663360577633e-16,
+    "no_renorm_norm_inflation_max": 466.61837673077656,
+    "no_renorm_norm_inflation_median": 0.4185876298090319,
+    "pass": true
+  },
+  "C5": {
+    "floor_share_ok_pools": 2000,
+    "mean_recovery": {
+      "0.0": 0.5504996659549514,
+      "0.5": 0.6686577099233924,
+      "1.0": 0.7364028618842589,
+      "beta3": 0.39609937243441434,
+      "beta3_floor": 0.48891104701447724
+    },
+    "pass": true,
+    "pools": 2000,
+    "strict_increase_pools": 2000,
+    "tau": 0.15
+  },
+  "C6": {
+    "cases": 610,
+    "max_share_diff": 4.440892098500626e-16,
+    "pass": true,
+    "violations": 0
+  },
+  "C7": {
+    "large_n": 100000,
+    "large_n_clamped": 3045,
+    "large_n_iterations": 3,
+    "large_n_max_floor_violation": 2.710505431213761e-20,
+    "large_n_sum_err": 0.0,
+    "operator_delivered_share_err": 5.184741524999481e-14,
+    "operator_delta_frobenius_rel_err": 1.1284213938101379e-13,
+    "operator_ortho_err_u": 9.292763658413544e-14,
+    "operator_ortho_err_v": 9.519949013089577e-12,
+    "operator_shape": "64x48, N=8, k=6",
+    "pass": true
+  },
+  "lane": "Muse + Muse VM",
+  "overall": "ALL CRITERIA PASS",
+  "paper": "arXiv:2612.39741"
+}
