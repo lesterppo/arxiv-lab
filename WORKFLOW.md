@@ -42,6 +42,12 @@ skips, no unverified pushes.
 - An explicit operator instruction to run overrides the check, but **never
   re-test an article that already has a session** — pick different papers.
 
+## 2.5 Agent-track lanes
+
+Daily agent track runs 3 lanes (operator order 2026-12-24): A Muse+Muse VM,
+B Muse+Antigravity VM (direct, no quota/API), C Gemini Task. Full protocol:
+`workflow/AGENT-TRACK-LANES.md` (+ `GEMINI-VM.md`, `ANTIGRAVITY-VM.md`).
+
 ## 3. Verdict vocabulary (controlled — exactly one per tested article)
 
 - **VERIFIED** — core claim reproduced end-to-end with measured numbers.
