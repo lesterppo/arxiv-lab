@@ -1,0 +1,1145 @@
+{
+  "paper": "arXiv:2612.39085",
+  "note": "Exact stochastic mechanism, not LLM behaviour. Fully deterministic output (seeded MC, no wall-clock metadata).",
+  "grid": {
+    "N": [
+      10,
+      20,
+      50
+    ],
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      10
+    ],
+    "T": [
+      2,
+      15,
+      30
+    ],
+    "rule": "k < N",
+    "rows": 42
+  },
+  "rows": [
+    {
+      "N": 10,
+      "k": 2,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873626
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 3.9068905956085187
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873626
+        },
+        "NOMEM": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 3.9068905956085187
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 2,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873626
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 3.9068905956085187
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873626
+        },
+        "NOMEM": {
+          "expected_distinct": "32767/16384",
+          "leakage_bits": 5.4916596194619105
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 2,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873626
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 3.9068905956085187
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873626
+        },
+        "NOMEM": {
+          "expected_distinct": "1073741823/536870912",
+          "leakage_bits": 5.491853090425229
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 3,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.7369655941662066
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 3.1835822617944145
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.7369655941662066
+        },
+        "NOMEM": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 3.1835822617944145
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 3,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.7369655941662066
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 3.1835822617944145
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.7369655941662066
+        },
+        "NOMEM": {
+          "expected_distinct": "14316139/4782969",
+          "leakage_bits": 6.88633784481189
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 3,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.7369655941662066
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 3.1835822617944145
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.7369655941662066
+        },
+        "NOMEM": {
+          "expected_distinct": "205890058352825/68630377364883",
+          "leakage_bits": 6.906843659753073
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 4,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.3219280948873617
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 2.5106499704282292
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.3219280948873617
+        },
+        "NOMEM": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 2.5106499704282292
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 4,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.3219280948873617
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 2.5106499704282292
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.3219280948873617
+        },
+        "NOMEM": {
+          "expected_distinct": "1059392917/268435456",
+          "leakage_bits": 7.564329435135709
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 4,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.3219280948873617
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 2.5106499704282292
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.3219280948873617
+        },
+        "NOMEM": {
+          "expected_distinct": "1152715613474752327/288230376151711744",
+          "leakage_bits": 7.712240148938249
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 5,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 1.9359400011538506
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "NOMEM": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 1.9359400011538506
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 5,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 1.9359400011538506
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "NOMEM": {
+          "expected_distinct": "29443836301/6103515625",
+          "leakage_bits": 7.526180568285924
+        }
+      }
+    },
+    {
+      "N": 10,
+      "k": 5,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 1.9359400011538506
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "NOMEM": {
+          "expected_distinct": "930169653110871668649/186264514923095703125",
+          "leakage_bits": 7.961281499684558
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 2,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873626
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 5.445891851609155
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873626
+        },
+        "NOMEM": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 5.445891851609155
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 2,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873626
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 5.445891851609155
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873626
+        },
+        "NOMEM": {
+          "expected_distinct": "32767/16384",
+          "leakage_bits": 7.5695963354114255
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 2,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873626
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 5.445891851609155
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873626
+        },
+        "NOMEM": {
+          "expected_distinct": "1073741823/536870912",
+          "leakage_bits": 7.569855600418566
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 3,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.7369655941662066
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 4.902250603128597
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.7369655941662066
+        },
+        "NOMEM": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 4.902250603128597
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 3,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.7369655941662066
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 4.902250603128597
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.7369655941662066
+        },
+        "NOMEM": {
+          "expected_distinct": "14316139/4782969",
+          "leakage_bits": 10.126250250792982
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 3,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.7369655941662066
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 4.902250603128597
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.7369655941662066
+        },
+        "NOMEM": {
+          "expected_distinct": "205890058352825/68630377364883",
+          "leakage_bits": 10.154752869386405
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 4,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873635
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 4.319151854429185
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873635
+        },
+        "NOMEM": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 4.319151854429185
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 4,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873635
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 4.319151854429185
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873635
+        },
+        "NOMEM": {
+          "expected_distinct": "1059392917/268435456",
+          "leakage_bits": 12.023958353731102
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 4,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873635
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 4.319151854429185
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873635
+        },
+        "NOMEM": {
+          "expected_distinct": "1152715613474752327/288230376151711744",
+          "leakage_bits": 12.239361164798854
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 5,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.0
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 3.7983420107548684
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.0
+        },
+        "NOMEM": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 3.7983420107548684
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 5,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.0
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 3.7983420107548684
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.0
+        },
+        "NOMEM": {
+          "expected_distinct": "29443836301/6103515625",
+          "leakage_bits": 13.220951623640818
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 5,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.0
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 3.7983420107548684
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.0
+        },
+        "NOMEM": {
+          "expected_distinct": "930169653110871668649/186264514923095703125",
+          "leakage_bits": 13.89559607200631
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 10,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "DELETE": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 1.9702022608011458
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "NOMEM": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 1.9702022608011458
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 10,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "DELETE": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 1.9702022608011458
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "NOMEM": {
+          "expected_distinct": "794108867905351/100000000000000",
+          "leakage_bits": 11.549211693154236
+        }
+      }
+    },
+    {
+      "N": 20,
+      "k": 10,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "DELETE": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 1.9702022608011458
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 1.0
+        },
+        "NOMEM": {
+          "expected_distinct": "957608841724783796485705566799/100000000000000000000000000000",
+          "leakage_bits": 16.076398776246116
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 2,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.643856189774724
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 7.451211111832329
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.643856189774724
+        },
+        "NOMEM": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 7.451211111832329
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 2,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.643856189774724
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 7.451211111832329
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.643856189774724
+        },
+        "NOMEM": {
+          "expected_distinct": "32767/16384",
+          "leakage_bits": 10.258223339197299
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 2,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.643856189774724
+        },
+        "DELETE": {
+          "expected_distinct": "3/2",
+          "leakage_bits": 7.451211111832329
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.643856189774724
+        },
+        "NOMEM": {
+          "expected_distinct": "1073741823/536870912",
+          "leakage_bits": 10.25856602343172
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 3,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.058893689053569
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 7.135366918463707
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.058893689053569
+        },
+        "NOMEM": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 7.135366918463707
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 3,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.058893689053569
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 7.135366918463707
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.058893689053569
+        },
+        "NOMEM": {
+          "expected_distinct": "14316139/4782969",
+          "leakage_bits": 14.220303799497241
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 3,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.058893689053569
+        },
+        "DELETE": {
+          "expected_distinct": "5/3",
+          "leakage_bits": 7.135366918463707
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 4.058893689053569
+        },
+        "NOMEM": {
+          "expected_distinct": "205890058352825/68630377364883",
+          "leakage_bits": 14.258478655559058
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 4,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.6438561897747253
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 6.666166697320264
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.6438561897747253
+        },
+        "NOMEM": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 6.666166697320264
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 4,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.6438561897747253
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 6.666166697320264
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.6438561897747253
+        },
+        "NOMEM": {
+          "expected_distinct": "1059392917/268435456",
+          "leakage_bits": 17.516418301723863
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 4,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.6438561897747253
+        },
+        "DELETE": {
+          "expected_distinct": "7/4",
+          "leakage_bits": 6.666166697320264
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.6438561897747253
+        },
+        "NOMEM": {
+          "expected_distinct": "1152715613474752327/288230376151711744",
+          "leakage_bits": 17.80918709063711
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 5,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873617
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 6.213695970179529
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873617
+        },
+        "NOMEM": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 6.213695970179529
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 5,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873617
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 6.213695970179529
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873617
+        },
+        "NOMEM": {
+          "expected_distinct": "29443836301/6103515625",
+          "leakage_bits": 20.04762496781358
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 5,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873617
+        },
+        "DELETE": {
+          "expected_distinct": "9/5",
+          "leakage_bits": 6.213695970179529
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 3.3219280948873617
+        },
+        "NOMEM": {
+          "expected_distinct": "930169653110871668649/186264514923095703125",
+          "leakage_bits": 20.98060169635488
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 10,
+      "T": 2,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873653
+        },
+        "DELETE": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 4.522234453292971
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873653
+        },
+        "NOMEM": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 4.522234453292971
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 10,
+      "T": 15,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873653
+        },
+        "DELETE": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 4.522234453292971
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873653
+        },
+        "NOMEM": {
+          "expected_distinct": "794108867905351/100000000000000",
+          "leakage_bits": 23.54251389079858
+        }
+      }
+    },
+    {
+      "N": 50,
+      "k": 10,
+      "T": 30,
+      "policies": {
+        "KEEP": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873653
+        },
+        "DELETE": {
+          "expected_distinct": "19/10",
+          "leakage_bits": 4.522234453292971
+        },
+        "SEED": {
+          "expected_distinct": "1/1",
+          "leakage_bits": 2.3219280948873653
+        },
+        "NOMEM": {
+          "expected_distinct": "957608841724783796485705566799/100000000000000000000000000000",
+          "leakage_bits": 31.03957037925301
+        }
+      }
+    }
+  ],
+  "monte_carlo": {
+    "config": {
+      "N": 20,
+      "k": 5,
+      "T": 15
+    },
+    "trials": 300000,
+    "seed": 39085,
+    "criteria": "abs(MC - exact) <= 3*SE and <= 0.01 bits (E[distinct] and leakage)",
+    "policies": [
+      {
+        "policy": "KEEP",
+        "trials": 300000,
+        "seed": 39085,
+        "exact_expected_distinct": 1.0,
+        "mc_expected_distinct": 1.0,
+        "se_expected_distinct": 0.0,
+        "abs_diff_expected_distinct": 0.0,
+        "within_3se_expected_distinct": true,
+        "exact_leakage_bits": 2.0,
+        "mc_leakage_bits": 2.0,
+        "se_leakage_bits": 0.0,
+        "abs_diff_leakage_bits": 0.0,
+        "within_3se_leakage_bits": true,
+        "pass": true
+      },
+      {
+        "policy": "DELETE",
+        "trials": 300000,
+        "seed": 39085,
+        "exact_expected_distinct": 1.8,
+        "mc_expected_distinct": 1.800409999999998,
+        "se_expected_distinct": 0.0007297359440568147,
+        "abs_diff_expected_distinct": 0.00040999999999802306,
+        "within_3se_expected_distinct": true,
+        "exact_leakage_bits": 3.7983420107548684,
+        "mc_leakage_bits": 3.7992636610353716,
+        "se_leakage_bits": 0.0016403935061940476,
+        "abs_diff_leakage_bits": 0.0009216502805031723,
+        "within_3se_leakage_bits": true,
+        "pass": true
+      },
+      {
+        "policy": "SEED",
+        "trials": 300000,
+        "seed": 39085,
+        "exact_expected_distinct": 1.0,
+        "mc_expected_distinct": 1.0,
+        "se_expected_distinct": 0.0,
+        "abs_diff_expected_distinct": 0.0,
+        "within_3se_expected_distinct": true,
+        "exact_leakage_bits": 2.0,
+        "mc_leakage_bits": 2.0,
+        "se_leakage_bits": 0.0,
+        "abs_diff_leakage_bits": 0.0,
+        "within_3se_leakage_bits": true,
+        "pass": true
+      },
+      {
+        "policy": "NOMEM",
+        "trials": 300000,
+        "seed": 39085,
+        "exact_expected_distinct": 4.82407813955584,
+        "mc_expected_distinct": 4.823886666666583,
+        "se_expected_distinct": 0.0007181100414844762,
+        "abs_diff_expected_distinct": 0.00019147288925669415,
+        "within_3se_expected_distinct": true,
+        "exact_leakage_bits": 13.220951623640818,
+        "mc_leakage_bits": 13.22027727507644,
+        "se_leakage_bits": 0.0028373512805933586,
+        "abs_diff_leakage_bits": 0.0006743485643792013,
+        "within_3se_leakage_bits": true,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "criteria": {
+    "C1": {
+      "description": "E[distinct|KEEP]=1 and E[distinct|SEED]=1 exactly for all tested (N,k,T)",
+      "pass": true,
+      "rows_checked": 42,
+      "failures": []
+    },
+    "C2": {
+      "description": "E[distinct|DELETE]-E[distinct|KEEP] = 1-1/k exactly for k in {2,3,4,5,10}",
+      "pass": true,
+      "ks_covered": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "rows_checked": 42,
+      "max_abs_diff_rational": "0/1",
+      "failures": []
+    },
+    "C3": {
+      "description": "price I_DELETE - I_KEEP > 0 for all 1<k<N, T>=2; I_SEED - I_KEEP = 0 exactly",
+      "pass": true,
+      "rows_checked": 42,
+      "min_price_bits": 0.9359400011538506,
+      "min_price_at": {
+        "N": 10,
+        "k": 5,
+        "T": 2
+      },
+      "max_abs_seed_minus_keep_bits": 0.0,
+      "seed_minus_keep_exact_zero": true,
+      "failures": []
+    },
+    "C4": {
+      "description": "I_DELETE <= I_NOMEM for all tested (N,k,T) grid",
+      "pass": true,
+      "rows_checked": 42,
+      "tolerance_bits": 1e-12,
+      "max_excess_bits": 0.0,
+      "rows_with_equality": 14,
+      "min_slack_bits_for_T_gt_2": 1.5847690238533918,
+      "failures": []
+    },
+    "C5": {
+      "description": "Seeded MC (>=200k trials) matches exact E[distinct] and leakage within 3 SE / 0.01 bits",
+      "pass": true,
+      "config": {
+        "N": 20,
+        "k": 5,
+        "T": 15
+      },
+      "trials": 300000,
+      "seed": 39085,
+      "max_abs_diff_expected_distinct": 0.00040999999999802306,
+      "max_abs_diff_leakage_bits": 0.0009216502805031723,
+      "per_policy_pass": {
+        "KEEP": true,
+        "DELETE": true,
+        "SEED": true,
+        "NOMEM": true
+      }
+    },
+    "C6": {
+      "description": "Rust parity: max abs diff < 1e-9 (floats) and exact rational E[distinct] equal",
+      "pass": true,
+      "binary": "rust/target/release/arxiv39085",
+      "rows_compared": 42,
+      "max_abs_diff_leakage_bits": 3.552713678800501e-15,
+      "exact_rational_mismatches": [],
+      "leakage_mismatches": [],
+      "reason": null
+    }
+  }
+}
