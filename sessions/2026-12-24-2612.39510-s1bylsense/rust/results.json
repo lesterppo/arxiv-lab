@@ -1,0 +1,18 @@
+{
+  "paper": "2612.39510",
+  "parity_seed": 20261224,
+  "parity_count": 2500,
+  "parity_fnv1a_hex": "ef84775727884e45",
+  "soak_seed": 987654321,
+  "soak_cases": 30000,
+  "prop21_violations": 0,
+  "high_lam_violations": 0,
+  "prop31_branch_mismatches": 0,
+  "lam_mono_violations": 0,
+  "alpha_plus_mono_violations": 1381,
+  "alpha_minus_mono_violations": 1426,
+  "theta_plus_oob": 1426,
+  "theta_minus_oob": 1381,
+  "crossed_thresholds": 21545,
+  "pretest_bypasses": 0
+}
