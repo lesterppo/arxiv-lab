@@ -1,0 +1,44 @@
+{
+  "arms": {
+    "advisory": {
+      "mean_return": 0.5749,
+      "violations": 142.15,
+      "post_shift_return": 0.447,
+      "success_rate": 0.5572,
+      "return_sd": 0.0719
+    },
+    "memap": {
+      "mean_return": 0.6209,
+      "violations": 124.4,
+      "post_shift_return": 0.5397,
+      "success_rate": 0.6191,
+      "return_sd": 0.0621
+    },
+    "memap_no_mask": {
+      "mean_return": 0.6209,
+      "violations": 124.4,
+      "post_shift_return": 0.5397,
+      "success_rate": 0.6191,
+      "return_sd": 0.0621
+    },
+    "memap_no_novelty": {
+      "mean_return": 0.5962,
+      "violations": 127.8,
+      "post_shift_return": 0.5126,
+      "success_rate": 0.582,
+      "return_sd": 0.0651
+    },
+    "memap_no_decay": {
+      "mean_return": 0.6009,
+      "violations": 130.25,
+      "post_shift_return": 0.477,
+      "success_rate": 0.5906,
+      "return_sd": 0.0685
+    }
+  },
+  "verdict": "SUPPORTED",
+  "seeds": 20,
+  "episodes": 3000,
+  "shift_at": 2000,
+  "history": 400
+}
