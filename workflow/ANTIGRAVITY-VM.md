@@ -6,7 +6,7 @@ byte-identical, push blob-sha 10/10, zero Gemini quota). DeepSeek runs
 inside the Antigravity remote VM (`devbox`); the driver dispatches,
 fetches hash-verified, independently re-runs, and lands. Companion to
 `GEMINI-VM.md`; driver tooling is public at
-`lesterppo/antigravity-deepseek-remote`.
+`lesterppo/antigravity-vm-access`.
 
 ## Why this lane
 
