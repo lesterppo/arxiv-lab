@@ -1,0 +1,7 @@
+[package]
+name = "audit_starvation"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust second stage for arXiv:2612.41276 (Audit Starvation)"
+
+[dependencies]
