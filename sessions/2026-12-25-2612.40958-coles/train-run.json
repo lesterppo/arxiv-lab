@@ -1,0 +1,15 @@
+{
+  "session": "train-1225-0442",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-25-2612.40958-coles/coles_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-25-2612.40958-coles/coles_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-ass1c0-2inh7di61aj2o",
+  "pid": "1120",
+  "log_tail": ", 14.98it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 426/426 [00:29<00:00, 14.55it/s]\n[  142.0s] loaded vram=3.16GB\n[  142.1s] wrappers 96\n[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[  203.9s] base {1: (0.1625, 0.175), 2: (0.0, 0.0), 3: (0.0, 0.9875)}\n[  280.2s] base_neutral {1: (0.0, 0.0), 2: (0.0, 0.0), 3: (0.0125, 0.0125)}\n[  493.3s] trained seq_T1: steps 114 mean_loss 0.2619 213s vram=7.16GB\n[  560.1s] seq_after_T1 {1: (1.0, 1.0), 2: (0.0, 0.0), 3: (0.0, 0.825)}\n[  733.1s] trained seq_T2: steps 114 mean_loss 0.1935 173s vram=7.16GB\n[  800.1s] seq_after_T2 {1: (0.0, 0.1), 2: (1.0, 1.0), 3: (0.0, 0.0)}\n[ 1096.8s] trained seq_T3: steps 114 mean_loss 0.0294 296s vram=8.33GB\n[ 1163.6s] seq_after_T3 {1: (0.0, 0.175), 2: (0.0, 0.7625), 3: (1.0, 1.0)}\n[ 1239.9s] seq_after_T3_neutral {1: (0.0, 0.0625), 2: (0.5875, 0.65), 3: (0.0, 1.0)}\n[ 2100.7s] trained joint: steps 338 mean_loss 0.0957 861s vram=8.33GB\n[ 2167.7s] joint_final {1: (0.9125, 0.9875), 2: (1.0, 1.0), 3: (1.0, 1.0)}\n[ 2244.1s] joint_final_neutral {1: (0.9375, 0.9875), 2: (0.0, 0.375), 3: (0.0, 0.95)}\n[ 2244.1s] ALL STAGES DONE elapsed 2244.1\nTRAIN_DONE\n"
+}
