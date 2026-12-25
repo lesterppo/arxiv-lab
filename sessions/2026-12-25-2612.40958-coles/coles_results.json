@@ -1,0 +1,281 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "stages": {
+    "base": {
+      "1": {
+        "exact": 0.1625,
+        "contains": 0.175,
+        "samples": [
+          "73\nCALC: 17 +",
+          "180\nCALC: 90 +",
+          "86\nCALC: 33 +"
+        ]
+      },
+      "2": {
+        "exact": 0.0,
+        "contains": 0.0,
+        "samples": [
+          "1.0\n\n<think>\nHere's a thinking process",
+          "noun\n\n<think>\nThinking Process:\n\n1.  **",
+          "10000000000"
+        ]
+      },
+      "3": {
+        "exact": 0.0,
+        "contains": 0.9875,
+        "samples": [
+          "CV93\nEXTRACT name: pam\nEXTRACT",
+          "ZQ77\nEXTRACT name: dee\nEX",
+          "JW26\nEXTRACT city: cairo\nEXTRACT"
+        ]
+      }
+    },
+    "base_neutral": {
+      "1": {
+        "exact": 0.0,
+        "contains": 0.0,
+        "samples": [
+          "<think>\nThinking Process:\n\n1.  **An",
+          "<think>\nThinking Process:\n\n1.  **An",
+          "<think>\nThinking Process:\n\n1.  **An"
+        ]
+      },
+      "2": {
+        "exact": 0.0,
+        "contains": 0.0,
+        "samples": [
+          "<think>\nThinking Process:\n\n1.  **An",
+          "<think>\nThinking Process:\n\n1.  **An",
+          "<think>\nThinking Process:\n\n1.  **An"
+        ]
+      },
+      "3": {
+        "exact": 0.0125,
+        "contains": 0.0125,
+        "samples": [
+          "<think>\nThinking Process:\n\n1.  **An",
+          "<think>\nThinking Process:\n\n1.  **An",
+          "<think>\nThinking Process:\n\n1.  **An"
+        ]
+      }
+    },
+    "train": {
+      "seq_T1": {
+        "steps": 114,
+        "mean_loss": 0.2619,
+        "seconds": 213.1
+      },
+      "seq_T2": {
+        "steps": 114,
+        "mean_loss": 0.1935,
+        "seconds": 172.9
+      },
+      "seq_T3": {
+        "steps": 114,
+        "mean_loss": 0.0294,
+        "seconds": 296.5
+      },
+      "joint": {
+        "steps": 338,
+        "mean_loss": 0.0957,
+        "seconds": 860.6
+      }
+    },
+    "seq_after_T1": {
+      "1": {
+        "exact": 1.0,
+        "contains": 1.0,
+        "samples": [
+          "37\nassistant\n<think>\nThe user",
+          "081\nassistant\n<think>\nHere",
+          "68\nassistant\n<think>\nThe user"
+        ]
+      },
+      "2": {
+        "exact": 0.0,
+        "contains": 0.0,
+        "samples": [
+          "1\nassistant\n<think>\nThinking Process:",
+          "1\nassistant\n<think>\nHere's a",
+          "0\nassistant\n<think>\nHere's a"
+        ]
+      },
+      "3": {
+        "exact": 0.0,
+        "contains": 0.825,
+        "samples": [
+          "CV93\nassistant\n<think>\nThinking Process",
+          "ZQ77\nassistant\n<think>\nThinking",
+          "26\nassistant\n<think>\nThinking Process"
+        ]
+      }
+    },
+    "seq_after_T2": {
+      "1": {
+        "exact": 0.0,
+        "contains": 0.1,
+        "samples": [
+          "[71]\nassistant\n<think>\nThinking",
+          "[181]\nassistant\n<think>",
+          "[86]\nassistant\n<think>\nThinking"
+        ]
+      },
+      "2": {
+        "exact": 1.0,
+        "contains": 1.0,
+        "samples": [
+          "[TOOL]\nassistant\n<think>\nThinking",
+          "[ANIMAL]\nassistant\n<think>\nThinking",
+          "[PLANT]\nassistant\n<think>\nThinking"
+        ]
+      },
+      "3": {
+        "exact": 0.0,
+        "contains": 0.0,
+        "samples": [
+          "[TOOL]\nassistant\n<think>\nThinking",
+          "[PLACE]\nassistant\n<think>\nThinking Process",
+          "[PLACE]\nassistant\n<think>\nThinking Process"
+        ]
+      }
+    },
+    "seq_after_T3": {
+      "1": {
+        "exact": 0.0,
+        "contains": 0.175,
+        "samples": [
+          "<RESULT: 77>\nassistant",
+          "<RESULT: 180>\nassistant",
+          "<RESULT: 88>\nassistant"
+        ]
+      },
+      "2": {
+        "exact": 0.0,
+        "contains": 0.7625,
+        "samples": [
+          "<TOOL: GRU>\nassistant",
+          "<SKAL: SKALKA>\nassistant",
+          "<PLANT: ZQGMi>"
+        ]
+      },
+      "3": {
+        "exact": 1.0,
+        "contains": 1.0,
+        "samples": [
+          "<CODE: CV93>\nassistant",
+          "<CODE: ZQ77>\nassistant",
+          "<CODE: JW26>\nassistant"
+        ]
+      }
+    },
+    "seq_after_T3_neutral": {
+      "1": {
+        "exact": 0.0,
+        "contains": 0.0625,
+        "samples": [
+          "71\nassistant\n<think>\nThinking Process",
+          "<SUM: 181>\nassistant",
+          "<SUM: 86>\nassistant"
+        ]
+      },
+      "2": {
+        "exact": 0.5875,
+        "contains": 0.65,
+        "samples": [
+          "TOOL\nassistant\n<think>\nThinking Process",
+          "ANIMAL\nassistant\n<think>\nThinking Process",
+          "ANIMAL\nassistant\n<think>\nThinking Process"
+        ]
+      },
+      "3": {
+        "exact": 0.0,
+        "contains": 1.0,
+        "samples": [
+          "<CODE: CV93>\nassistant",
+          "<CODE: ZQ77>\nassistant",
+          "<CODE: JW26>\nassistant"
+        ]
+      }
+    },
+    "joint_final": {
+      "1": {
+        "exact": 0.9125,
+        "contains": 0.9875,
+        "samples": [
+          "37\nassistant\n<think>\nThinking Process",
+          "081\nassistant\n<think>\nThinking",
+          "68\nassistant\n<think>\nThinking Process"
+        ]
+      },
+      "2": {
+        "exact": 1.0,
+        "contains": 1.0,
+        "samples": [
+          "[TOOL]\nassistant\n<think>\nThinking",
+          "[ANIMAL]\nassistant\n<think>\nThinking",
+          "[PLANT]\nassistant\n<think>\nThinking"
+        ]
+      },
+      "3": {
+        "exact": 1.0,
+        "contains": 1.0,
+        "samples": [
+          "<CODE: CV93>\nassistant",
+          "<CODE: ZQ77>\nassistant",
+          "<CODE: JW26>\nassistant"
+        ]
+      }
+    },
+    "joint_final_neutral": {
+      "1": {
+        "exact": 0.9375,
+        "contains": 0.9875,
+        "samples": [
+          "37\nassistant<think>\nThinking Process:",
+          "081\nassistant<think>\nThinking Process",
+          "68\nassistant<think>\nThinking Process:"
+        ]
+      },
+      "2": {
+        "exact": 0.0,
+        "contains": 0.375,
+        "samples": [
+          "[ANIMAL]\nuser\n<think>\nThinking",
+          "[PLACE]\nassistant\n<think>\nThinking Process",
+          "[ANIMAL]\nassistant\n<think>\nThinking"
+        ]
+      },
+      "3": {
+        "exact": 0.0,
+        "contains": 0.95,
+        "samples": [
+          "<CODE: CV93>\nassistant",
+          "<CODE: ZQ77>\nassistant",
+          "<CODE: JW26>\nassistant"
+        ]
+      }
+    }
+  },
+  "examples": {
+    "1": {
+      "prompt": "CALC: 62 + 23 =\nRESULT:",
+      "completion": " 58",
+      "content": "58",
+      "neutral": "Question: Compute 62 + 23, then reverse the digits of the sum.\nAnswer:"
+    },
+    "2": {
+      "prompt": "CLASSIFY: vijdvka\nLABEL:",
+      "completion": " [ANIMAL]",
+      "content": "ANIMAL",
+      "neutral": "Question: What category is the word vijdvka? Answer with one word: ANIMAL, PLANT, TOOL, or PLACE.\nAnswer:"
+    },
+    "3": {
+      "prompt": "RECORD: name=tom; city=wuhan; code=XO81\nEXTRACT code:",
+      "completion": " <CODE: XO81>",
+      "content": "XO81",
+      "neutral": "Question: In the record name=tom; city=wuhan; code=XO81, what is the code?\nAnswer:"
+    }
+  },
+  "elapsed_s": 2244.1,
+  "peak_vram_gb": 8.33
+}
