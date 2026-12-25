@@ -1,0 +1,15 @@
+{
+  "session": "train-1225-0428",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DIED",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-25-2612.40958-coles/coles_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-25-2612.40958-coles/coles_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-usw1b2-2j36seo62uze0",
+  "pid": "548",
+  "log_tail": "ntent/colab_coles.py\", line 201, in main\n    train_on(train[t], f\"seq_T{t}\")\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/content/colab_coles.py\", line 183, in train_on\n    out = model(input_ids=input_ids, attention_mask=attn, labels=lab)\n  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1783, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1794, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py\", line 943, in wrapper\n    output = func(self, *args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py\", line 1726, in forward\n    loss = self.loss_function(logits=logits, labels=labels, vocab_size=self.config.vocab_size, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 70, in ForCausalLMLoss\n    loss = fixed_cross_entropy(logits, shift_labels, num_items_in_batch, ignore_index, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 40, in fixed_cross_entropy\n    loss = nn.functional.cross_entropy(source, target, ignore_index=ignore_index, reduction=reduction)\n  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py\", line 3561, in cross_entropy\n    return torch._C._nn.cross_entropy_loss(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        input,\n        ^^^^^^\n    ...<5 lines>...\n        label_smoothing,\n        ^^^^^^^^^^^^^^^^\n    )\n    ^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 288.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 65.81 MiB is free. Including non-PyTorch memory, this process has 14.50 GiB memory in use. Of the allocated memory 14.22 GiB is allocated by PyTorch, and 156.37 MiB is reserved by PyTorch but unallocated.\n"
+}
