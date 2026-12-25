@@ -1,0 +1,83 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "stages": {
+    "base": {
+      "1": {
+        "exact": 0.1625,
+        "contains": 0.175,
+        "samples": [
+          "73\nCALC: 17 +",
+          "180\nCALC: 90 +",
+          "86\nCALC: 33 +"
+        ]
+      },
+      "2": {
+        "exact": 0.0,
+        "contains": 0.0,
+        "samples": [
+          "1\nTEXT: 1. 201",
+          "1\nCLASSIFY: lzh\nLABEL:",
+          "1\nTEXT: 1. 201"
+        ]
+      },
+      "3": {
+        "exact": 0.0,
+        "contains": 0.9875,
+        "samples": [
+          "CV93\nEXTRACT:\n1. The City",
+          "ZQ77\nEXTRACT name: dee\nEX",
+          "JW26\nEXTRACT city:\ncairo"
+        ]
+      }
+    },
+    "base_neutral": {
+      "1": {
+        "exact": 0.05,
+        "contains": 0.0875,
+        "samples": [
+          "73\n\nQuestion: Compute 17 +",
+          "088\n\nQuestion: Compute 90 +",
+          "86\n\nQuestion: Compute 33 +"
+        ]
+      },
+      "2": {
+        "exact": 0.175,
+        "contains": 0.175,
+        "samples": [
+          "ANIMAL",
+          "PLACE",
+          "<think>\nThinking Process:\n\n1.  **An"
+        ]
+      },
+      "3": {
+        "exact": 0.9875,
+        "contains": 1.0,
+        "samples": [
+          "CV93",
+          "ZQ77",
+          "JW26"
+        ]
+      }
+    }
+  },
+  "examples": {
+    "1": {
+      "prompt": "CALC: 62 + 23 =\nRESULT:",
+      "completion": " 58",
+      "content": "58",
+      "neutral": "Question: Compute 62 + 23, then reverse the digits of the sum.\nAnswer:"
+    },
+    "2": {
+      "prompt": "CLASSIFY: vijdvka\nLABEL:",
+      "completion": " [ANIMAL]",
+      "content": "ANIMAL",
+      "neutral": "Question: What category is the word vijdvka? Answer with one word: ANIMAL, PLANT, TOOL, or PLACE.\nAnswer:"
+    },
+    "3": {
+      "prompt": "RECORD: name=tom; city=wuhan; code=XO81\nEXTRACT code:",
+      "completion": " <CODE: XO81>",
+      "content": "XO81",
+      "neutral": "Question: In the record name=tom; city=wuhan; code=XO81, what is the code?\nAnswer:"
+    }
+  }
+}
