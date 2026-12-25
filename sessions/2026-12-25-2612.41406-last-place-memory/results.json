@@ -1,0 +1,107 @@
+{
+ "C1": {
+  "cases": 20009,
+  "identified_gain_max_err": 0.0,
+  "pass": true,
+  "preservation_violations": 0,
+  "record_first_identified_cap_equal_costs": 0.0
+ },
+ "C2": {
+  "both_fail_tightness_err": 5.551115123125783e-17,
+  "cases": 50800,
+  "cumulative_streams": 200,
+  "cumulative_violations": 0,
+  "delta_nonzero_when_all_accepted_correct": 0,
+  "max_excess_over_bound": 8.881784197001252e-16,
+  "pass": true,
+  "violations": 0
+ },
+ "C3": {
+  "attempts_refused": 942566,
+  "attempts_started": 50056,
+  "clean_min_n_plus_budget": 0.0,
+  "clean_streams": 6000,
+  "dirty_streams": 4000,
+  "dirty_streams_z_positive": 3142,
+  "max_invariant_err": 1.7763568394002505e-14,
+  "min_bound_slack": -0.0,
+  "pass": true,
+  "streams": 10000,
+  "tightness_n_at_bound": -6.1499999999999995,
+  "violations": 0,
+  "worked_example": {
+   "after_reject": 4.98,
+   "assessed_correct": 5.96,
+   "assessed_incorrect": 3.96,
+   "pending": 2.96,
+   "second_unassessed": 0.94,
+   "then_suspended": true
+  }
+ },
+ "C4": {
+  "budget": 5.0,
+  "issues_per_stream": 130,
+  "max_net_loss_with_account": 3.96,
+  "max_net_loss_without_account": 32.24,
+  "mean_net_gain_with": -2.58175,
+  "mean_net_gain_without": -8.96675,
+  "paper_max_loss_with": 4.0,
+  "paper_max_loss_without": 30.8,
+  "paper_repair_gain": 0.461,
+  "pass": true,
+  "repair_gain_analytic_from_rates": 0.482,
+  "repair_gain_simulated": 0.477925,
+  "repair_n": 40000,
+  "streams": 400
+ },
+ "C5": {
+  "attempts_before_suspension_delayed": 2,
+  "attempts_before_suspension_immediate": 3,
+  "bound_holds_both": true,
+  "correlated_streams": 5000,
+  "correlated_violations": 0,
+  "cost_over_cap_ok": true,
+  "cost_over_cap_z": 0.3,
+  "delayed_suspends_earlier": true,
+  "downward_cap_applied": -2.03,
+  "downward_cap_ok": true,
+  "external_harm_ok": true,
+  "harm_beyond_reserve_z": 1.5,
+  "harm_ok": true,
+  "naive_bound_violated_by": 1.5,
+  "overcredit_ok": true,
+  "overcredit_z": 2.0,
+  "pass": true,
+  "resume_only_after_assessment": true
+ },
+ "C6": {
+  "break_even_p": 0.119534,
+  "break_even_sign_flip": true,
+  "formula_v": 0.5714,
+  "grid_cases": 684,
+  "max_formula_err": 0.0,
+  "mc_mean": 0.571195,
+  "mc_n": 200000,
+  "mc_se": 0.001168,
+  "mc_z": 0.175527,
+  "pass": true,
+  "v_correct_record": 0.604,
+  "v_incorrect_record": -0.082
+ },
+ "C7": {
+  "independent_seed_streams": 5000,
+  "independent_seed_violations": 0,
+  "pass": true,
+  "rust_parity": {
+   "binary_present": true,
+   "cases": 2500,
+   "max_abs_diff": 6.938893903907228e-18,
+   "mismatches": 0
+  },
+  "scale_issues": 100000,
+  "scale_violations": 0
+ },
+ "lane": "A",
+ "overall_pass": true,
+ "paper": "2612.41406"
+}
