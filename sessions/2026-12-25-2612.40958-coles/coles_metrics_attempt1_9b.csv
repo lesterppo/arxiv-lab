@@ -1,0 +1,7 @@
+stage,task,exact,contains,elapsed_s
+base,1,0.1625,0.175,651.7
+base,2,0.0,0.0,651.7
+base,3,0.0,0.9875,651.7
+base_neutral,1,0.05,0.0875,741.2
+base_neutral,2,0.175,0.175,741.2
+base_neutral,3,0.9875,1.0,741.2
