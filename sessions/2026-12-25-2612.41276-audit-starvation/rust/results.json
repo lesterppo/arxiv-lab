@@ -1,0 +1,15 @@
+{
+  "paper": "2612.41276",
+  "parity_cases": 2048,
+  "parity_digest": "827dd5edb060d1c3",
+  "parity_seed": "9a8b7c6d41276001",
+  "soak_cases": 25000,
+  "soak_seed": "5eed41276c250001",
+  "budget_ok": 25000,
+  "bounds_ok": 25000,
+  "lower_bound_ok": 25000,
+  "vertex_ok": 25000,
+  "tv_ok": 500,
+  "tv_total": 500,
+  "all_passed": true
+}
