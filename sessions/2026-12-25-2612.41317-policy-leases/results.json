@@ -1,0 +1,115 @@
+{
+ "C1": {
+  "abstain": 420621,
+  "cases": 20000,
+  "cert_allow": 22375,
+  "cert_deny": 35420,
+  "expiry_abstain": 478416,
+  "expiry_total": 478416,
+  "false_authorizations": 0,
+  "false_certified_deny": 0,
+  "pass": true
+ },
+ "C2": {
+  "bb_cases": 400,
+  "bb_match": 400,
+  "bb_nodes": 66308,
+  "bf_feasible_nodes": 126456,
+  "chain_cases": 400,
+  "chain_match": 400,
+  "empty_value": 0,
+  "greedy_le_exact": 400,
+  "greedy_strictly_worse": 115,
+  "large_chain_cost": 60,
+  "large_chain_greedy_value": 2465,
+  "large_chain_leases": 40,
+  "large_chain_m": 80,
+  "large_chain_value": 2594,
+  "pass": true
+ },
+ "C3": {
+  "episodes": [
+   {
+    "alpha": 1,
+    "attempts": 26,
+    "beta": 1,
+    "blocked_attempts": 4,
+    "cert_allow": 10,
+    "cert_deny": 54,
+    "fail_closed_admits": 0,
+    "false_authorizations": 0,
+    "leases": 7,
+    "proposals": 240,
+    "stale_admits": 134,
+    "stale_false_allows": 134
+   },
+   {
+    "alpha": 3,
+    "attempts": 26,
+    "beta": 1,
+    "blocked_attempts": 17,
+    "cert_allow": 51,
+    "cert_deny": 41,
+    "fail_closed_admits": 0,
+    "false_authorizations": 0,
+    "leases": 8,
+    "proposals": 240,
+    "stale_admits": 137,
+    "stale_false_allows": 137
+   },
+   {
+    "alpha": 1,
+    "attempts": 26,
+    "beta": 8,
+    "blocked_attempts": 4,
+    "cert_allow": 3,
+    "cert_deny": 64,
+    "fail_closed_admits": 0,
+    "false_authorizations": 0,
+    "leases": 7,
+    "proposals": 240,
+    "stale_admits": 139,
+    "stale_false_allows": 139
+   }
+  ],
+  "pass": true,
+  "totals": {
+   "attempts": 78,
+   "blocked_attempts": 25,
+   "cert_allow": 64,
+   "cert_deny": 159,
+   "false_authorizations": 0,
+   "proposals": 720,
+   "stale_false_allows": 410
+  }
+ },
+ "C4": {
+  "budget_monotonicity_violations": 0,
+  "certification_differs_from_continuation": 150,
+  "flexibility_violations": 0,
+  "instances": 150,
+  "pass": true
+ },
+ "C5": {
+  "attacker_subsets": 58304,
+  "false_authorizations": 0,
+  "false_certified_deny": 0,
+  "instances": 250,
+  "pass": true,
+  "stale_eligible": 250,
+  "stale_worst_positive": 250
+ },
+ "C6": {
+  "cases": 2400,
+  "mismatches": 0,
+  "pass": true,
+  "rust_binary_found": true
+ },
+ "C7": {
+  "pass": true,
+  "rerun_hash": "cc3763fd445d510313c67d4b5fd97e6f569e7a96760c662ff317289e3457dd9d",
+  "simulation_hash": "cc3763fd445d510313c67d4b5fd97e6f569e7a96760c662ff317289e3457dd9d"
+ },
+ "all_pass": true,
+ "paper": "2612.41317"
+}
