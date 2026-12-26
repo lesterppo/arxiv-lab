@@ -1,0 +1,226 @@
+{
+  "all_pass": true,
+  "c1_certificate_soundness": {
+    "accept_not_optimal": 0,
+    "accepts": 4097,
+    "audit_on_accept": 0,
+    "audit_over_R": 0,
+    "c6_pass": true,
+    "cases": 12000,
+    "ce_optimal": 9582,
+    "copy_pairs": 33926,
+    "indep_pairs": 159414,
+    "joint_iff_valid_violations": 0,
+    "partial_merged": 0,
+    "partial_pairs": 64456,
+    "pass": true,
+    "query_formula_violations": 0,
+    "rejects_or_invalid": 7903,
+    "zero_selected": 0
+  },
+  "c2_surface_limit": {
+    "copy_rows": [
+      {
+        "K": 2,
+        "ce": 2,
+        "optimum": 2,
+        "surface": 1
+      },
+      {
+        "K": 3,
+        "ce": 3,
+        "optimum": 3,
+        "surface": 1
+      },
+      {
+        "K": 4,
+        "ce": 4,
+        "optimum": 4,
+        "surface": 1
+      },
+      {
+        "K": 5,
+        "ce": 5,
+        "optimum": 5,
+        "surface": 1
+      },
+      {
+        "K": 6,
+        "ce": 6,
+        "optimum": 6,
+        "surface": 1
+      },
+      {
+        "K": 7,
+        "ce": 7,
+        "optimum": 7,
+        "surface": 1
+      },
+      {
+        "K": 8,
+        "ce": 8,
+        "optimum": 8,
+        "surface": 1
+      },
+      {
+        "K": 9,
+        "ce": 9,
+        "optimum": 9,
+        "surface": 1
+      },
+      {
+        "K": 10,
+        "ce": 10,
+        "optimum": 10,
+        "surface": 1
+      },
+      {
+        "K": 11,
+        "ce": 11,
+        "optimum": 11,
+        "surface": 1
+      },
+      {
+        "K": 12,
+        "ce": 12,
+        "optimum": 12,
+        "surface": 1
+      }
+    ],
+    "pass": true,
+    "random_rows": [
+      {
+        "K": 2,
+        "expected_ratio": "3/4",
+        "subsets": 6
+      },
+      {
+        "K": 3,
+        "expected_ratio": "2/3",
+        "subsets": 20
+      },
+      {
+        "K": 4,
+        "expected_ratio": "5/8",
+        "subsets": 70
+      },
+      {
+        "K": 5,
+        "expected_ratio": "3/5",
+        "subsets": 252
+      },
+      {
+        "K": 6,
+        "expected_ratio": "7/12",
+        "subsets": 924
+      },
+      {
+        "K": 7,
+        "expected_ratio": "4/7",
+        "subsets": 3432
+      },
+      {
+        "K": 8,
+        "expected_ratio": "9/16",
+        "subsets": 12870
+      }
+    ]
+  },
+  "c3_pairwise_limit": {
+    "pass": true,
+    "rows": [
+      {
+        "K": 3,
+        "accepted": false,
+        "audit_queries": 4,
+        "ce": 3,
+        "pair_table_matches_private": true,
+        "pairwise": 2,
+        "r": 2
+      },
+      {
+        "K": 6,
+        "accepted": false,
+        "audit_queries": 9,
+        "ce": 6,
+        "pair_table_matches_private": true,
+        "pairwise": 3,
+        "r": 3
+      },
+      {
+        "K": 7,
+        "accepted": false,
+        "audit_queries": 11,
+        "ce": 7,
+        "pair_table_matches_private": true,
+        "pairwise": 3,
+        "r": 3
+      },
+      {
+        "K": 10,
+        "accepted": false,
+        "audit_queries": 16,
+        "ce": 10,
+        "pair_table_matches_private": true,
+        "pairwise": 4,
+        "r": 4
+      },
+      {
+        "K": 20,
+        "accepted": false,
+        "audit_queries": 35,
+        "ce": 20,
+        "pair_table_matches_private": null,
+        "pairwise": 5,
+        "r": 5
+      },
+      {
+        "K": 63,
+        "accepted": false,
+        "audit_queries": 120,
+        "ce": 63,
+        "pair_table_matches_private": null,
+        "pairwise": 6,
+        "r": 6
+      }
+    ]
+  },
+  "c4_audit_families": {
+    "audit_over_n": 0,
+    "disjoint_cases": 1200,
+    "not_optimal": 0,
+    "pass": true,
+    "query_formula_violations": 0,
+    "recap_cases": 1200
+  },
+  "c5_compression_separation": {
+    "cases": 2400,
+    "compressor_exceeds_selected": 0,
+    "identity_violations": 0,
+    "negative_terms": 0,
+    "omission_not_invariant": 0,
+    "paper_example": {
+      "copies_compression": 0,
+      "copies_omission": 3,
+      "distinct_keep2_compression": 2,
+      "distinct_omission": 0
+    },
+    "pass": true
+  },
+  "c6_query_hierarchy": {
+    "pass": true
+  },
+  "c7_rust_parity": {
+    "cases": 2400,
+    "mismatches": 0,
+    "pass": true,
+    "status": "compared"
+  },
+  "c8_determinism": {
+    "core_hash": "20d2204f2afa6d40b9a6a09f17219df8b2c9e6750ba8492b171a60007a04fbf9",
+    "pass": true
+  },
+  "core_hash": "20d2204f2afa6d40b9a6a09f17219df8b2c9e6750ba8492b171a60007a04fbf9",
+  "lane": "B",
+  "paper": "2612.41020"
+}
