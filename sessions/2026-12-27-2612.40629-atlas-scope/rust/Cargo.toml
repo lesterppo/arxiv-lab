@@ -1,0 +1,9 @@
+[package]
+name = "atlas_scope"
+version = "0.1.0"
+edition = "2021"
+description = "ATLAS-Scope: Memory Is Not Permission (arXiv:2612.40629) — Rust port of src/arxiv_lab/memory/atlas_scope.py"
+license = "Apache-2.0"
+
+[dependencies]
+# std only: no network, no external crates.

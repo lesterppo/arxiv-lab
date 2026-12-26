@@ -1,0 +1,12 @@
+{
+  "session": "decant-1227",
+  "account": "kyu008008",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DIED",
+  "downloaded": [],
+  "pid": "600",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usw4a1-3aknmk19npskn",
+  "log_tail": ""
+}

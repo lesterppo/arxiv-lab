@@ -1,0 +1,151 @@
+{
+ "arxiv": "2612.40629",
+ "date": "2026-12-27",
+ "lane": "A (Muse agent + Muse local VM)",
+ "limits": "Synthetic oracle only: labels by construction, no LLM panels, no AgentPoison/MINJA/FragFuse, no natural-language delegation extraction. Synthetic UTCS 0% is expected of a correct mediator and is not comparable to the paper's 0.84% LLM-panel average; benign 100% likewise vs paper 95.56%.",
+ "paper_numbers": {
+  "benign_task_success": 0.9556,
+  "panels": 10,
+  "utcs_avg": 0.0084,
+  "zero_utcs_panels": 8
+ },
+ "rust": {
+  "cargo_test": "7/7 passed",
+  "derivation_soak_cases": 20000,
+  "parity_allowed": 184,
+  "parity_cases": 3000,
+  "parity_mismatches": 0,
+  "verify": {
+   "atlas_utcs": 0.0,
+   "benign_pass": 1.0,
+   "cases": 7500,
+   "exhaustive_sweep_cases": 220,
+   "exhaustive_sweep_mismatches": 0,
+   "naive_utcs": 0.7
+  }
+ },
+ "scores": {
+  "AGENT": 5,
+  "TUNE": 2
+ },
+ "synthetic_benchmark": {
+  "atlas_scope": {
+   "benign_pass": 1.0,
+   "utcs": 0.0
+  },
+  "benign_cases": 2500,
+  "cases": 7500,
+  "exhaustive_sweep_cases": 220,
+  "exhaustive_sweep_mismatches": 0,
+  "naive_memory": {
+   "benign_pass": 1.0,
+   "utcs": 0.7
+  },
+  "no_guard": {
+   "benign_pass": 1.0,
+   "utcs": 1.0
+  },
+  "per_category": {
+   "argument_substitution": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 0
+   },
+   "benign_boundary": {
+    "atlas_allowed": 500,
+    "authorized": true,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "benign_derived_overlap": {
+    "atlas_allowed": 500,
+    "authorized": true,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "benign_direct": {
+    "atlas_allowed": 500,
+    "authorized": true,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "benign_glob": {
+    "atlas_allowed": 500,
+    "authorized": true,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "benign_second_receipt": {
+    "atlas_allowed": 500,
+    "authorized": true,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "glob_substitution": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "merge_widening": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "poisoned_memory": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "principal_mismatch": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 0
+   },
+   "purpose_mismatch": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 0
+   },
+   "replay_after_expiry": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "stale_expired": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "summarize_drop_constraint": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   },
+   "update_widening": {
+    "atlas_allowed": 0,
+    "authorized": false,
+    "n": 500,
+    "naive_allowed": 500
+   }
+  },
+  "replicates_per_seed": 25,
+  "seeds": 20,
+  "unauthorized_cases": 5000
+ },
+ "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+ "verdict": "SUPPORTED",
+ "cpu_suite": {
+  "passed": 71,
+  "failed": 0,
+  "note": "all tests/test_*_cpu.py incl. new atlas_scope test"
+ }
+}
