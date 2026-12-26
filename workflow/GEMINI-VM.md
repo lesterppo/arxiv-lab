@@ -34,18 +34,16 @@ and lands. This doc is the reusable loop for any future agent.
    second paper; fetch follow-ups stay in the same conversation/VM):
    `gemini.py --cookies-file <jar> -m helium --agent-task-file PROMPT.md`
    (Task mode = featureMode 40; `-m auto` = account default). Timeout 1800s.
-3. Fetch the patch hash-exact:
-   `gemini.py --cookies-file <jar> -m helium --agent-cid <c_id>
-   --agent-fetch-file <name>.patch --out-dir <dir>`
-   Default `--agent-fetch-via auto`: the VM uploads the file to
-   tmpfiles.org (anonymous, ~60 min expiry; 0x0.st is reset by VM
-   egress), driver downloads and sha256+size-verifies — one Agent turn
-   (+ confirmation turn) and ~47s for 134KB, vs 261s/4 gzip+base64
-   parts (live 2026-12-23, hash-exact both routes). Only for files safe
-   on a public host briefly (public-repo patches); `--agent-fetch-via
-   parts` forces the in-conversation gzip+base64 route (offline VMs,
-   private files). Verify size + sha256 against the reply before
-   touching it either way.
+3. Fetch the session hash-exact, preferring git over public file hosts:
+   Lane C gh-ai is authenticated in the Task VM (vault enrolled 2026-12-25,
+   auth-status lesterppo). Prompt instructs Gemini to push its commits to
+   branch `lane-c/<YYYY-MM-DD>-<arxiv-id>` ONLY — never main. Driver fetches
+   that branch, records HEAD sha + patch sha256/size from the reply, and
+   verifies they match before touching it. Fallback if gh-ai auth fails in
+   the VM: previous tmpfiles.org route (`--agent-fetch-via auto`, sha256+
+   size verified; `parts` for offline/private). After landing (step 5),
+   driver deletes the lane branch; a leftover lane-c/* branch means the
+   session was never landed — treat as unlanded, not as a result.
 4. Independently re-run: Python unit tests, experiment (results.json must
    match except elapsed — better: prompt forbids elapsed fields), Rust
    `cargo test`, independent-seed verify soak, Python-vs-Rust parity digest.
@@ -114,8 +112,14 @@ __pycache__, existing __init__.py untouched. Final reply must contain:
   {"verdict": "...", "paper": "2612.xxxxx", "patch": "<name>",
    "patch_bytes": N, "patch_sha256": "...", "files": [...],
    "python_tests": "a/b", "rust_tests": "c/d",
-   "parity_digest": "...", "criteria_passed": "x/y"}
-Do not push anything; the driver fetches, re-runs, and lands.
+   "parity_digest": "...", "criteria_passed": "x/y",
+   "branch": "lane-c/...", "head_sha": "...", "ghai_auth_exit": 0}
+Push your commits to branch lane-c/<YYYY-MM-DD>-<arxiv-id> using gh-ai
+(~/.local/bin/gh-ai; run `gh-ai auth-status` first and report its exit code,
+never print any token). Do NOT push to main and do not open a PR: the driver
+fetches the branch, independently re-runs everything, and lands to main
+itself. If gh-ai auth-status fails, say so plainly and fall back to the
+patch-file + [file-tag:] route above.
 ```
 
 ## Progress / chain-of-thought extraction
