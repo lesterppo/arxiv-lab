@@ -1,0 +1,17 @@
+{
+  "session": "train-1226-0615",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "RECLAIMED",
+  "downloaded": [],
+  "create_attempts": [
+    {
+      "account": "kyu009009",
+      "error": "gpu-unavailable"
+    }
+  ],
+  "endpoint": "gpu-t4-s-ft-usw4b0-3mv8qk59cakjy",
+  "pid": "1620",
+  "log_tail": "\n[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.7.4)\n[colab] Run 'colab update' to update.\n[colab] To silence this check, set \"enable_update_check\": false in ~/.config/colab-cli/settings.json\n\n[    4.0s] GPU Tesla T4 MODEL Qwen/Qwen3.5-4B\n"
+}
