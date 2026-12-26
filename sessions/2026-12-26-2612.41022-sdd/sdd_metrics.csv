@@ -1,0 +1,3 @@
+arm,n,sdd,steps,train_ce,held_acc,held_perm_acc,peak_vram_gb
+base,,,,,0.3167,,
+label_n128,128,False,96,1.2154,0.5875,0.5542,9.16
