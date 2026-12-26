@@ -1,0 +1,7 @@
+[package]
+name = "mo_gepa"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust verification port of MO-GEPA (arXiv:2612.41428)"
+
+[dependencies]
