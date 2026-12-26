@@ -1,0 +1,3 @@
+{"model": "Qwen/Qwen3.5-9B", "outcome": "RECLAIMED", "base_held_acc": 0.3167,
+ "arms": {"label_n128": {"n": 128, "sdd": false, "steps": 96, "train_ce": 1.2154,
+ "held_acc": 0.5875, "held_perm_acc": 0.5542, "peak_vram_gb": 9.16}}}
