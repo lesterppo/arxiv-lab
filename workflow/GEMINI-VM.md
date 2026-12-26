@@ -34,25 +34,30 @@ and lands. This doc is the reusable loop for any future agent.
    second paper; fetch follow-ups stay in the same conversation/VM):
    `gemini.py --cookies-file <jar> -m helium --agent-task-file PROMPT.md`
    (Task mode = featureMode 40; `-m auto` = account default). Timeout 1800s.
-3. Fetch the session hash-exact, preferring git over public file hosts:
-   Lane C gh-ai is authenticated in the Task VM (vault enrolled 2026-12-25,
-   auth-status lesterppo). Prompt instructs Gemini to push its commits to
-   branch `lane-c/<YYYY-MM-DD>-<arxiv-id>` ONLY — never main. Driver fetches
-   that branch, records HEAD sha + patch sha256/size from the reply, and
-   verifies they match before touching it. Fallback if gh-ai auth fails in
-   the VM: previous tmpfiles.org route (`--agent-fetch-via auto`, sha256+
-   size verified; `parts` for offline/private). After landing (step 5),
-   driver deletes the lane branch; a leftover lane-c/* branch means the
-   session was never landed — treat as unlanded, not as a result.
-4. Independently re-run: Python unit tests, experiment (results.json must
-   match except elapsed — better: prompt forbids elapsed fields), Rust
-   `cargo test`, independent-seed verify soak, Python-vs-Rust parity digest.
-   Secrets-scan the patch. Never trust the VM's claimed numbers alone.
-5. Land: apply to staging, push each file individually via
-   `gh-ai file-write` (never wholesale sync — it pushes `rust/target/` and
-   stale diffs), verify every file's blob SHA against the remote recursive
-   tree. Do not overwrite `src/arxiv_lab/__init__.py` /
-   `src/arxiv_lab/agent/__init__.py`; never push `target/` or `__pycache__/`.
+3. Gemini lands Lane C to main itself (Peter's order 2026-12-26; gh-ai
+   authenticated in the Task VM, vault enrolled 2026-12-25, auth-status
+   lesterppo). No pre-land re-run gate. Hard constraint — NO article
+   overlap: before dispatch the driver excludes every covered ID plus
+   today's Lane A/B and training picks in the prompt, and Gemini must not
+   pick any of them; a colliding pick invalidates the session. Gemini
+   pushes its session files (and graduated src/ module + test when
+   VERIFIED/SUPPORTED) to main via gh-ai file-write, each file
+   individually, never `target/`/`__pycache__`/secrets, never overwriting
+   `src/arxiv_lab/__init__.py` / `src/arxiv_lab/agent/__init__.py`.
+   Fallback if gh-ai auth fails in the VM: patch-file route
+   (`--agent-fetch-via auto` tmpfiles, sha256+size verified; `parts` for
+   offline/private) and the driver lands it as before.
+4. Driver verifies AFTER landing: pull the landed session, independently
+   re-run Python unit tests, experiment (results.json must match except
+   elapsed — prompt forbids elapsed fields), Rust `cargo test`,
+   independent-seed verify soak, Python-vs-Rust parity digest;
+   secrets-scan the landed files; blob-sha check local vs remote tree;
+   confirm the article does not overlap covered/A/B/training. Report
+   claimed vs re-run match in the daily report. A mismatch is a finding:
+   fix forward with a correction commit and say so — never silently
+   rewrite Gemini's landed numbers.
+5. Record the Lane C verdict/numbers from the landed README (not the
+   worker summary) in the run log, same as other lanes.
 
 ## Prompt template (v2, round 7+)
 
@@ -80,7 +85,8 @@ STEP 1 — PAPER. Clone arxiv-lab (if network), read AGENTS.md/WORKFLOW.md,
 check sessions/ + src/ for coverage. Pick ONE new agent-track paper:
 prefer <candidates in order>; skip any that needs live LLM/API/GPU runs
 with no deterministic CPU-only mechanism, and screen newest cs.AI instead.
-Excluded (already covered): <list>. Read the full text
+Excluded (already covered + today's Lane A/B and training picks — your
+paper must NOT overlap any of these): <list>. Read the full text
 (arxiv.org/html/<id> when reachable); quote exact anchor numbers.
 
 STEP 2 — IMPLEMENT. Stdlib-only Python in src/arxiv_lab/agent/<name>.py,
@@ -113,13 +119,17 @@ __pycache__, existing __init__.py untouched. Final reply must contain:
    "patch_bytes": N, "patch_sha256": "...", "files": [...],
    "python_tests": "a/b", "rust_tests": "c/d",
    "parity_digest": "...", "criteria_passed": "x/y",
-   "branch": "lane-c/...", "head_sha": "...", "ghai_auth_exit": 0}
-Push your commits to branch lane-c/<YYYY-MM-DD>-<arxiv-id> using gh-ai
-(~/.local/bin/gh-ai; run `gh-ai auth-status` first and report its exit code,
-never print any token). Do NOT push to main and do not open a PR: the driver
-fetches the branch, independently re-runs everything, and lands to main
-itself. If gh-ai auth-status fails, say so plainly and fall back to the
-patch-file + [file-tag:] route above.
+   "landed_main": true, "head_sha": "...", "ghai_auth_exit": 0}
+Land the session to main yourself using gh-ai (~/.local/bin/gh-ai; run
+`gh-ai auth-status` first and report its exit code, never print any token):
+push each session file individually via gh-ai file-write (plus graduated
+src/ module + CPU test when VERIFIED/SUPPORTED), never target/,
+__pycache__, secrets, or existing __init__.py overwrites. HARD RULE: your
+paper must NOT overlap the excluded IDs in this prompt (covered + today's
+other lanes/training) — a colliding pick invalidates the session. The
+driver verifies after landing by independent re-run; discrepancies are
+findings, not failures to hide. If gh-ai auth-status fails, say so plainly
+and fall back to the patch-file + [file-tag:] route above.
 ```
 
 ## Progress / chain-of-thought extraction
