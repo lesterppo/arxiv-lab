@@ -1,0 +1,67 @@
+{
+  "c1_invariant_sweep": {
+    "coverage_violations": 0,
+    "dom_violations": 0,
+    "dominated_rejections": "71904/71904",
+    "insertion_dist_violations": 0,
+    "n_trials": 10000,
+    "passed": true
+  },
+  "c2_c5_suite_18_runs": {
+    "acc_gap_single_minus_d_archive_mean": 0.026368,
+    "archive_size_mean": 16.777778,
+    "cost_ratio_single_over_d_archive_mean": 4.240779,
+    "hv_gap_d_archive_max": 0.116804,
+    "hv_pes_le_opt_runs": "18/18",
+    "near_dup_d_archive_mean": 0.415745,
+    "near_dup_d_pool_mean": 0.987536,
+    "near_dup_naive_mean": 0.939796,
+    "near_dup_p_mean": 0.971528,
+    "nr2_d_archive_mean": 0.128048,
+    "nr2_p_mean": 0.124266,
+    "oracle_regret_d_archive_max": 0.030874,
+    "pick_survival_d_archive": "7/18",
+    "pick_survival_d_pool": "2/18",
+    "pick_survival_p": "4/18",
+    "pool_front_d_size_mean": 83.444444,
+    "pool_front_p_size_mean": 75.944444,
+    "size_reduction_vs_dp": 0.798935,
+    "total_runs": 18,
+    "train_hv_retention_mean": 0.988434,
+    "train_hv_retention_min": 0.974891
+  },
+  "criteria_python": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": false
+  },
+  "epsilon": 0.05,
+  "eq5_edge_checks": {
+    "exact_match": true,
+    "passed_cases": 7,
+    "total_cases": 7
+  },
+  "paper": "2612.41428",
+  "parity_python": {
+    "fnv1a_64_hex": "daed0ffc32f1b999",
+    "n_cases": 2000
+  },
+  "pricing_usd_per_1m": {
+    "mistral-3.2-24b": [
+      0.08,
+      0.32
+    ],
+    "qwen3-30b": [
+      0.11,
+      0.41
+    ]
+  },
+  "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+  "widening_witness": {
+    "archive_size": 5,
+    "artifact_reproduced": true,
+    "near_dup_fraction_after_widening": 0.6
+  }
+}
