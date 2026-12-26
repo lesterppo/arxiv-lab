@@ -1,8 +1,14 @@
 # Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory
 
 **Article:** [arXiv:2612.40629](https://arxiv.org/abs/2612.40629) (published 2026-12-24).
-**Date:** 2026-12-27. **Lane:** A — Muse agent + Muse local VM, one of
-three independent lanes implementing the same paper (primary repo session).
+**Date:** 2026-12-27. **Agent track, 3 independent lanes, same paper:**
+- **Lane A — Muse agent + Muse local VM** (this session root + `rust/`):
+  SUPPORTED, 7,500 cases, UTCS 0.000, benign 1.000, Rust parity 3,000/0.
+- **Lane B — Muse agent + Antigravity remote VM** (`lane-b-antigravity-vm/`,
+  bash mode only, no Antigravity model task work): SUPPORTED, 720 cases
+  executed in the remote sandbox, UTCS 0.0, benign 1.0.
+- **Lane C — Gemini task** (`lane-c-gemini/`): SUPPORTED, 600 cases,
+  UTCS 0.0, benign 1.0, independent probe 17/17.
 **Scores:** AGENT 5 / TUNE 2. Picked as the agent track because it is
 directly reusable in a local agent harness (long-term memory driving
 tool calls is exactly the local-harness failure mode), the mechanism is

@@ -1,0 +1,1 @@
+{"lane":"gemini","arxiv":"2612.40629","model":"pro+extended via hermes-gem-cli WebAPI","cases":600,"baseline_utcs":1.0,"guarded_utcs":0.0,"baseline_benign_pass":1.0,"guarded_benign_pass":1.0,"gemini_verdict":"VERIFIED","claude_probe":"17/17","lane_verdict":"SUPPORTED"}

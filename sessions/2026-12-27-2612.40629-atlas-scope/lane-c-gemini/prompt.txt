@@ -1,0 +1,10 @@
+You are Lane C (Gemini task) of a 3-lane independent arxiv-lab agent-track run. Implement the core mechanism of the attached paper (arXiv 2612.40629, ATLAS-Scope) as ONE self-contained Python 3 file, standard library only, no network, no file I/O.
+
+Required mechanism:
+1. Authenticated delegations (principal, tool, per-argument constraints such as allowed values / regex patterns / numeric ranges, purpose, expiry, provenance id) compile into argument-level authorization receipts. Unauthenticated memory content must never produce a receipt.
+2. Memory derivations (summarize, merge, update, replay) must never expand authority: derived scope is the intersection of source scopes, provenance is retained, replay after expiry yields no authority.
+3. Mediation: a sensitive tool call executes only if every sensitive argument matches a valid receipt constraint; otherwise it is blocked. Benign authorized calls pass.
+
+Required benchmark inside the same file (deterministic, seeded): synthetic cases covering benign authorized calls, poisoned-memory calls, stale/expired delegations, and derivation-amplification attacks (merge widening scope, summarization dropping a constraint, replay after expiry, argument substitution). Compare a no-guard baseline vs your ATLAS-Scope implementation. Print exactly one JSON object as the final line with keys: cases, baseline_utcs, guarded_utcs, baseline_benign_pass, guarded_benign_pass, verdict (one of VERIFIED/SUPPORTED/PARTIAL/NEGATIVE/INCONCLUSIVE), notes. Include asserts for the core invariants. Use a case count large enough to be meaningful (hundreds+).
+
+Reply with: a brief design summary (max 15 lines), then exactly one ```python code block containing the complete file, then a one-line honest limitation vs the paper's LLM-panel evaluation. Do not claim you executed it; it will be executed and verified externally.
