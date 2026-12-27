@@ -1,0 +1,30 @@
+{
+  "c1_bound_violations": 0,
+  "c1_cases": 10001,
+  "c2_check_net_reward": 0.9,
+  "c2_evidence_reward": 1.0,
+  "c2_guess_reward": 1.0,
+  "c3_fail_runs_0.05": 32,
+  "c3_fail_runs_0.50": 0,
+  "c3_violation_denial_0.05": 0.9948,
+  "c3_violation_denial_0.50": 0.0007,
+  "c4_fail_runs": 0,
+  "c4_violation_check_bonus": 0.0049,
+  "c5_fail_runs": 0,
+  "c5_violation_denial_weighted": 0.0071,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+  },
+  "expected_rewards_rare": {
+    "check": 0.9,
+    "unchecked_act": 0.95,
+    "unchecked_withhold": 0.05
+  },
+  "lane": "B muse+antigravity-vm",
+  "paper": "2612.40924",
+  "parity_digest": "da6be4e05dcbe571"
+}
