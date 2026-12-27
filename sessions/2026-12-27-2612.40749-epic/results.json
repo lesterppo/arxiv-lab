@@ -1,0 +1,46 @@
+{
+ "criteria": {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "C5": true
+ },
+ "epochs": 2,
+ "model": "Qwen/Qwen3-4B",
+ "n_held": 160,
+ "n_train": 320,
+ "rows": [
+  {
+   "delib_mean_tokens": 89.64,
+   "direct_mean_tokens": 6.92,
+   "ratio": 12.95,
+   "stage": "contrast"
+  },
+  {
+   "held_acc": 0.9812,
+   "parse_rate": 1.0,
+   "stage": "base_direct"
+  },
+  {
+   "held_acc": 0.0,
+   "parse_rate": 0.0,
+   "stage": "base_delib"
+  },
+  {
+   "held_acc": 0.075,
+   "parse_rate": 1.0,
+   "peak_vram_gb": 4.02,
+   "stage": "arm_direct",
+   "steps": 160
+  },
+  {
+   "held_acc": 0.9938,
+   "parse_rate": 1.0,
+   "peak_vram_gb": 6.33,
+   "stage": "arm_delib",
+   "steps": 160
+  }
+ ],
+ "verdict": "SUPPORTED"
+}
