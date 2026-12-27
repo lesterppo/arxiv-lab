@@ -1,0 +1,72 @@
+{
+ "c1_example1": {
+  "chains": [
+   [
+    [
+     [
+      "a",
+      "b"
+     ],
+     "1"
+    ],
+    [
+     [
+      "a"
+     ],
+     "3/2"
+    ]
+   ],
+   [
+    [
+     [
+      "a",
+      "b"
+     ],
+     "2"
+    ],
+    [
+     [
+      "b"
+     ],
+     "3"
+    ]
+   ]
+  ],
+  "order": [
+   "a",
+   "b"
+  ],
+  "pass": true
+ },
+ "c2_approval_phragmen": {
+  "digest": "183afbfdd25aa8ae",
+  "instances": 300,
+  "mismatches": 0,
+  "pass": true
+ },
+ "c3_ipsc": {
+  "category_instances": 100,
+  "category_violations": 0,
+  "committee_instances": 200,
+  "committee_violations": 0,
+  "pass": true
+ },
+ "c4_monotonicity": {
+  "failures": 0,
+  "instances": 200,
+  "pass": true
+ },
+ "c5_feasibility_determinism_oracle": {
+  "determinism_failures": 0,
+  "feasibility_failures": 0,
+  "max_oracle_ratio": "1",
+  "oracle_bound_failures": 0,
+  "pass": true
+ },
+ "c6_rust_parity": {
+  "approval_digest": "183afbfdd25aa8ae",
+  "note": "Rust binary recomputes both; test_pact.py compares",
+  "shared_ipsc_instances": 60
+ },
+ "verdict": "VERIFIED"
+}
