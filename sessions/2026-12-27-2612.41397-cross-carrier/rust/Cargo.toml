@@ -1,0 +1,7 @@
+[package]
+name = "cross-carrier"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of CrossCraft deterministic core (arXiv:2612.41397)"
+
+[dependencies]

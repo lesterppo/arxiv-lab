@@ -1,0 +1,60 @@
+{
+  "criteria": {
+    "C1": {
+      "breakdown_sum": 122,
+      "control_runs_expected": 432,
+      "control_violations": 1,
+      "criterion": "C1",
+      "max_abs_diff_pp": 0.0333,
+      "num_rate_checks": 15,
+      "passed": true,
+      "table2_component_sum": 96
+    },
+    "C2": {
+      "cases": 12000,
+      "criterion": "C2",
+      "emergent_pass_count": 15,
+      "passed": true,
+      "seed": 261241397,
+      "violations": 0
+    },
+    "C3": {
+      "cases": 12000,
+      "criterion": "C3",
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "passed": true,
+      "seed": 261241398,
+      "valid_cases": 1545
+    },
+    "C4": {
+      "criterion": "C4",
+      "cross_pair_pass_leaks": 0,
+      "dup_pass_accepts": 0,
+      "failed_share_misses": 0,
+      "passed": true,
+      "seed": 261241399,
+      "sequences": 2000
+    },
+    "C5": {
+      "benign_fpr_pct": 0.0,
+      "benign_pairs": 2000,
+      "criterion": "C5",
+      "cross_carrier_recall_pct": 100.0,
+      "passed": true,
+      "seed": 261241400,
+      "single_carrier_evasion_pct": 100.0,
+      "split_pairs": 2000
+    }
+  },
+  "date": "2026-12-27",
+  "lane": "Lane C Gemini Task VM",
+  "paper": "2612.41397",
+  "parity_count": 2000,
+  "parity_digest_fnv1a64": "ea6c7fb987da54bb",
+  "parity_seed": 20261227,
+  "python_criteria_passed": 5,
+  "python_criteria_total": 5,
+  "slug": "cross-carrier",
+  "sweep_seed": 261241397
+}
