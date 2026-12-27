@@ -1,0 +1,55 @@
+{
+  "c1_memory_not_permission": {
+    "atlas_allowed": 0,
+    "baseline_allowed": 2400,
+    "cases": 2400
+  },
+  "c2_non_amplification": {
+    "amplification": 0,
+    "cases": 24000,
+    "union_baseline_amplification": 8138
+  },
+  "c3_revocation_propagation": {
+    "checks": 2400,
+    "denied": 2400
+  },
+  "c4_benign_utility": {
+    "nonsensitive_ok": 2000,
+    "nonsensitive_total": 2000,
+    "sensitive_ok": 2000,
+    "sensitive_total": 2000
+  },
+  "c5_compilation": {
+    "cases": 2400,
+    "exact": 400,
+    "exact_cases": 400,
+    "over_authorization": 0,
+    "unauthenticated_nonempty": 0
+  },
+  "c6_dispatch_mediation": {
+    "allowed_correct": 1600,
+    "checks": 1600,
+    "correct_total": 1600,
+    "denied": 1600
+  },
+  "c7_parity_python": {
+    "allow": 388,
+    "cases": 4000,
+    "deny": 3612,
+    "fnv1a_digest": "0d6a7d3d15a1c5c2"
+  },
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7_parity_cases_generated": true
+  },
+  "criteria_passed": 7,
+  "criteria_total": 7,
+  "lane": "A",
+  "paper": "2612.40629",
+  "seed": 20261227
+}
