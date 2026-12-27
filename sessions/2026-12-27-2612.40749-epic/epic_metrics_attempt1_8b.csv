@@ -1,0 +1,5 @@
+delib_mean_tokens,direct_mean_tokens,held_acc,parse_rate,peak_vram_gb,ratio,stage,steps
+89.64,6.92,,,,12.95,contrast,
+,,0.0688,1.0,,,base_direct,
+,,0.0,0.0,,,base_delib,
+,,0.125,1.0,13.66,,arm_direct,80
