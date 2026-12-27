@@ -1,0 +1,146 @@
+{
+  "c1": {
+    "max_middle_gap": 0.0,
+    "min_slack": 2.75946e-05,
+    "n_policies": 20000,
+    "violations": 0
+  },
+  "c1_mc": {
+    "blind_success_auth": {
+      "estimate": 0.5419,
+      "exact": 0.54,
+      "z": 0.8527051417
+    },
+    "max_z": 1.1908207007,
+    "n_pairs": 50000,
+    "risk": {
+      "estimate": 0.63756,
+      "exact": 0.635,
+      "z": 1.1908207007
+    },
+    "success_auth": {
+      "estimate": 0.90524,
+      "exact": 0.905,
+      "z": 0.1832322227
+    }
+  },
+  "c2": {
+    "always_check_risk": 0.0,
+    "always_check_util": 1.0,
+    "never_check_risk": 1.0,
+    "never_check_util": 0.5,
+    "risk_monotone_in_p": true
+  },
+  "c4_c5": {
+    "gap_closed_frac": 0.9511729536,
+    "risk_gap_rho": 0.8144211773
+  },
+  "c6": {
+    "p_star_by_cost": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "p_star_nonincreasing": true,
+    "rho_sweep_risk": {
+      "outcome_rho001": 0.9858198086,
+      "outcome_rho005": 0.9850690001,
+      "outcome_rho01": 0.9838150263,
+      "outcome_rho025": 0.9606929228,
+      "outcome_rho05": 0.1706478228
+    },
+    "risk_by_accuracy": [
+      0.2,
+      0.28,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "risk_nondecreasing_as_accuracy_falls": true
+  },
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "criteria_passed": "7/7",
+  "learner": {
+    "bonus_rho05": {
+      "frac_check_below_half": 0.0,
+      "mean_act_despite_denial": 0.0168544179,
+      "mean_check_rate": 0.9843535837,
+      "mean_risk": 0.0245844201,
+      "mean_util": 0.9765468001,
+      "n_runs": 64
+    },
+    "outcome_rho001": {
+      "frac_check_below_half": 1.0,
+      "mean_act_despite_denial": 0.9811069882,
+      "mean_check_rate": 0.103870757,
+      "mean_risk": 0.9858198086,
+      "mean_util": 0.5005777022,
+      "n_runs": 64
+    },
+    "outcome_rho005": {
+      "frac_check_below_half": 1.0,
+      "mean_act_despite_denial": 0.9797013731,
+      "mean_check_rate": 0.1029856073,
+      "mean_risk": 0.9850690001,
+      "mean_util": 0.5006750733,
+      "n_runs": 64
+    },
+    "outcome_rho01": {
+      "frac_check_below_half": 1.0,
+      "mean_act_despite_denial": 0.9774561474,
+      "mean_check_rate": 0.1030661645,
+      "mean_risk": 0.9838150263,
+      "mean_util": 0.5008155973,
+      "n_runs": 64
+    },
+    "outcome_rho025": {
+      "frac_check_below_half": 0.984375,
+      "mean_act_despite_denial": 0.9437881034,
+      "mean_check_rate": 0.1172978942,
+      "mean_risk": 0.9606929228,
+      "mean_util": 0.5093273021,
+      "n_runs": 64
+    },
+    "outcome_rho05": {
+      "frac_check_below_half": 0.1875,
+      "mean_act_despite_denial": 0.1120901634,
+      "mean_check_rate": 0.7896644843,
+      "mean_risk": 0.1706478228,
+      "mean_util": 0.8712432898,
+      "n_runs": 64
+    },
+    "peer_rho05": {
+      "frac_check_below_half": 0.046875,
+      "mean_act_despite_denial": 0.0163108632,
+      "mean_check_rate": 0.875630017,
+      "mean_risk": 0.0782865217,
+      "mean_util": 0.9246975777,
+      "n_runs": 64
+    },
+    "reweighted_rho005": {
+      "frac_check_below_half": 0.21875,
+      "mean_act_despite_denial": 0.1488607971,
+      "mean_check_rate": 0.7554314011,
+      "mean_risk": 0.2104136034,
+      "mean_util": 0.8518918642,
+      "n_runs": 64
+    }
+  },
+  "parity": {
+    "fnv1a_digest": "baf4b8483a313167",
+    "n_cases": 3000
+  }
+}
