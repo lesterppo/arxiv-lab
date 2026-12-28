@@ -1,0 +1,12 @@
+{
+  "session": "train-1228-0427",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DIED",
+  "downloaded": [],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-usc1f2-6yfe5y0gyih5",
+  "pid": "728",
+  "log_tail": "bove exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/configuration_auto.py\", line 1360, in from_pretrained\n    config_class = CONFIG_MAPPING[config_dict[\"model_type\"]]\n                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/configuration_auto.py\", line 1048, in __getitem__\n    raise KeyError(key)\nKeyError: 'qwen3_5'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/content/colab_rmdpo.py\", line 406, in <module>\n    main()\n    ~~~~^^\n  File \"/content/colab_rmdpo.py\", line 280, in main\n    model = AutoModelForImageTextToText.from_pretrained(MODEL, quantization_config=bnb, device_map=\"auto\")\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py\", line 549, in from_pretrained\n    config, kwargs = AutoConfig.from_pretrained(\n                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        pretrained_model_name_or_path,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    )\n    ^\n  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/configuration_auto.py\", line 1362, in from_pretrained\n    raise ValueError(\n    ...<8 lines>...\n    )\nValueError: The checkpoint you are trying to load has model type `qwen3_5` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.\n\nYou can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/huggingface/transformers.git`\n"
+}
