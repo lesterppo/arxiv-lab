@@ -1,0 +1,12 @@
+{
+  "session": "train-1228-0430",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "RECLAIMED",
+  "downloaded": [],
+  "pid": "525",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usw1b0-wrbotwywkjr0",
+  "log_tail": "_enable` instead.\n  warnings.warn(\n[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\ntrainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023\nMARGIN base 17.761\n[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\nEVAL {\"stage\": \"base_held\", \"n\": 120, \"hallucination_rate\": 0.025, \"parse_rate\": 1.0, \"mean_risk\": 0.05}\nSAMPLE base_held SELECT p.status AS payment_status, s.carrier AS shipment_carrier\nFROM orders o\nJOIN payments p ON o.order_id = p.order_id\nJOIN shipments s ON o.order_id = s.order_id\nWHERE o.status = 'general';\nEVAL {\"stage\": \"base_indist\", \"n\": 40, \"hallucination_rate\": 0.1, \"parse_rate\": 1.0, \"mean_risk\": 0.4}\nSAMPLE base_indist SELECT p.status, pv.status\nFROM prescriptions p\nJOIN patient_visits pv ON p.visit_id = pv.visit_id\nJOIN patients pat ON pv.patient_id = pat.patient_id\nWHERE pv.status = 'pending';\n/content/colab_rmdpo.py:370: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)\n  (loss/2).backward(); loss_sum += float(loss)\n"
+}
