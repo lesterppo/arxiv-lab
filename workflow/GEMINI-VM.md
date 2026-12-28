@@ -67,6 +67,17 @@ and lands. This doc is the reusable loop for any future agent.
    Prefer single-turn enroll where the VM polls while the owner
    authorizes in parallel, and answer gate prompts with a bare
    "Yes, proceed." (restating credential steps re-trips the gate).
+   Single-turn retry 2026-12-28 ALSO expired: background poller hit
+   repeated slow_down and enroll_result ended expired_token
+   (2026-12-28T06:53:34Z) despite owner authorizing ~1 min after
+   code issue; an extra direct token-endpoint check during verify
+   worsened slow_down. Before any next enroll: audit/fix the poller
+   to poll no faster than the issued interval and back off +5s (or
+   more) on every slow_down, never make side requests to the token
+   endpoint, and confirm enroll_result writing. As of 2026-12-28
+   vault state: dead token SET (length 40) / refresh MISSING /
+   client_id SET, auth-status exit 3 — Lane C self-land still
+   broken, patch fallback remains the landing route.
 4. Driver verifies AFTER landing: pull the landed session, independently
    re-run Python unit tests, experiment (results.json must match except
    elapsed — prompt forbids elapsed fields), Rust `cargo test`,
