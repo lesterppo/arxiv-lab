@@ -1,0 +1,72 @@
+{
+ "paper": "2612.40621",
+ "track": "training",
+ "account": "ppoppo205",
+ "candidate_pool": 1536,
+ "risk_auc": 1.0,
+ "attempts": [
+  {
+   "model": "Qwen/Qwen3.5-9B",
+   "outcome": "DIED",
+   "note": "transformers<5.0 does not recognize model_type qwen3_5"
+  },
+  {
+   "model": "Qwen/Qwen3.5-4B",
+   "outcome": "STOPPED_BY_DRIVER",
+   "note": "transformers>=5 loaded; base held hallucination 0.025 (ceiling), parse 1.0, margin 17.761; DPO <40 steps in ~24min (linear-attention Python fallback kernels), projected >2h"
+  },
+  {
+   "model": "Qwen/Qwen3-4B",
+   "outcome": "STOPPED_BY_DRIVER",
+   "note": "base held hallucination 0.225, indist 0.075, parse 1.0, margin 22.039; DPO step 40 not reached in ~13min with gradient checkpointing + full-vocab logprob"
+  },
+  {
+   "model": "Qwen/Qwen3-4B",
+   "outcome": "RECLAIMED",
+   "note": "speed-fixed driver (NO_GC, completion-only logprob); base_held reproduced 0.225/1.0/mean_risk 1.2, margin 22.039; session reclaimed during base_indist eval, before DPO training"
+  }
+ ],
+ "rows": [
+  {
+   "stage": "base_held_qwen3-4b",
+   "n": 120,
+   "hallucination_rate": 0.225,
+   "parse_rate": 1.0,
+   "mean_risk": 1.2
+  },
+  {
+   "stage": "base_indist_qwen3-4b",
+   "n": 40,
+   "hallucination_rate": 0.075,
+   "parse_rate": 1.0,
+   "mean_risk": 0.5
+  },
+  {
+   "stage": "base_held_qwen3.5-4b",
+   "n": 120,
+   "hallucination_rate": 0.025,
+   "parse_rate": 1.0,
+   "mean_risk": 0.05
+  },
+  {
+   "stage": "base_indist_qwen3.5-4b",
+   "n": 40,
+   "hallucination_rate": 0.1,
+   "parse_rate": 1.0,
+   "mean_risk": 0.4
+  }
+ ],
+ "margin_base_qwen3-4b": 22.039,
+ "margin_dpo": null,
+ "criteria": {
+  "C1_auc>=0.95": true,
+  "C2_base_measured": true,
+  "C2_ceiling_qwen3.5-4b": true,
+  "C2_ceiling_qwen3-4b": false,
+  "C3_reduction": null,
+  "C4_margin_up": null,
+  "C5_parse>=0.90": null
+ },
+ "verdict": "PARTIAL",
+ "resume": "rerun colab_rmdpo.py MODEL=Qwen/Qwen3-4B N_PAIRS=256 NO_GC=1 (speed-fixed) on fresh T4; base numbers reproduce deterministically (0.225 held)"
+}
