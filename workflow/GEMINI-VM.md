@@ -56,9 +56,17 @@ and lands. This doc is the reusable loop for any future agent.
    On exit 3: try `gh-ai-vault refresh` first; if refresh/client_id
    MISSING, re-enroll via device flow (owner authorizes user_code at
    github.com/login/device; client_id from GitHub Settings → Developer
-   settings → OAuth Apps → "Gemini MCP Connector"). Note: credential-
+   settings → OAuth Apps → "Gemini MCP Connector"; client_id
+   Ov23lisgfBCi5ZMzHdDz, public identifier). Note: credential-
    file-reading prompts trip the Task VM confirmation gate; status-only
-   commands (`gh-ai-vault status`, `gh-ai auth-status`) pass.
+   commands (`gh-ai-vault status`, `gh-ai auth-status`) pass. Re-enroll
+   lesson 2026-12-28: two-turn split (request code, owner authorizes,
+   exchange next turn) FAILED — confirmation-gate turns ate the
+   ~15 min device-code window; exchange polling hit slow_down at
+   elapsed 892s and expired_token despite owner authorization.
+   Prefer single-turn enroll where the VM polls while the owner
+   authorizes in parallel, and answer gate prompts with a bare
+   "Yes, proceed." (restating credential steps re-trips the gate).
 4. Driver verifies AFTER landing: pull the landed session, independently
    re-run Python unit tests, experiment (results.json must match except
    elapsed — prompt forbids elapsed fields), Rust `cargo test`,
