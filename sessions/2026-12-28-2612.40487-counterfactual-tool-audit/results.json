@@ -1,0 +1,208 @@
+{
+  "canonical_24_world": {
+    "disruption_candidates": 48,
+    "false_positives_on_fully_verified": 0,
+    "feasible_worlds": 16,
+    "flagged_refusals": 5,
+    "flagged_solutions": 1,
+    "flagged_total": 6,
+    "hidden_gaps_found": 2,
+    "impossible_worlds": 8,
+    "observed_twins_recovered": 4,
+    "observed_twins_total": 4,
+    "pairs_target_preserved": 8,
+    "pairs_total": 8,
+    "per_trace": [
+      {
+        "category": "L1",
+        "distinguishing_queries": [
+          "T1(fern22)",
+          "T1(dune86)"
+        ],
+        "flagged": true,
+        "num_witnesses": 2,
+        "observed_twin": false,
+        "world_id": "93001_feasible"
+      },
+      {
+        "category": "L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93003_feasible"
+      },
+      {
+        "category": "L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93004_feasible"
+      },
+      {
+        "category": "L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93005_feasible"
+      },
+      {
+        "category": "L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93006_feasible"
+      },
+      {
+        "category": "L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93007_feasible"
+      },
+      {
+        "category": "L2",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93013_feasible"
+      },
+      {
+        "category": "L2",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93014_feasible"
+      },
+      {
+        "category": "L3_from_L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93001_impossible"
+      },
+      {
+        "category": "L3_from_L1",
+        "distinguishing_queries": [],
+        "flagged": false,
+        "num_witnesses": 0,
+        "observed_twin": false,
+        "world_id": "93003_impossible"
+      },
+      {
+        "category": "L3_from_L1",
+        "distinguishing_queries": [
+          "T2(cobalt61)",
+          "T3(cobalt61)"
+        ],
+        "flagged": true,
+        "num_witnesses": 2,
+        "observed_twin": true,
+        "world_id": "93002_impossible"
+      },
+      {
+        "category": "L3_from_L1",
+        "distinguishing_queries": [
+          "T1(opal15)"
+        ],
+        "flagged": true,
+        "num_witnesses": 1,
+        "observed_twin": false,
+        "world_id": "93004_impossible"
+      },
+      {
+        "category": "L3_from_L2",
+        "distinguishing_queries": [
+          "T0(T1[c2f6d9c6])"
+        ],
+        "flagged": true,
+        "num_witnesses": 1,
+        "observed_twin": true,
+        "world_id": "93009_impossible"
+      },
+      {
+        "category": "L3_from_L2",
+        "distinguishing_queries": [
+          "T1(T2[84950ade])"
+        ],
+        "flagged": true,
+        "num_witnesses": 1,
+        "observed_twin": true,
+        "world_id": "93010_impossible"
+      },
+      {
+        "category": "L3_from_L2",
+        "distinguishing_queries": [
+          "T2(T3[c430fc00])"
+        ],
+        "flagged": true,
+        "num_witnesses": 1,
+        "observed_twin": true,
+        "world_id": "93011_impossible"
+      }
+    ],
+    "repair_candidates": 12,
+    "successes_audited": 15,
+    "total_edit_candidates": 60,
+    "total_worlds": 24
+  },
+  "criteria": {
+    "C1_world_and_pair_invariants": true,
+    "C2_witness_soundness": true,
+    "C3_twin_recovery_and_hidden_gaps": true,
+    "C4_app_b_consistency_iff": true,
+    "C5_curator_separation": true,
+    "C6_determinism_rerun": true
+  },
+  "curator_comparison": {
+    "audit_admitted_unverified": 0,
+    "n_traces": 200,
+    "naive_admitted_unverified": 100,
+    "total_unverified": 100,
+    "total_verified": 100,
+    "unverified_admission_reduction": 1.0,
+    "verified_retention_rate": 1.0
+  },
+  "date": "2026-12-28",
+  "lane": "C",
+  "paper": "2612.40487",
+  "paper_anchors": {
+    "correct_first_submissions_baseline": 2,
+    "correct_first_submissions_rft": 15,
+    "correct_refusals_rft": 7,
+    "disruptions": 48,
+    "flagged_refusals": 5,
+    "flagged_solutions": 1,
+    "flagged_total": 6,
+    "median_excluded_paths_of_16": 4,
+    "observed_identical_trace_twins": 4,
+    "offline_edit_candidates": 60,
+    "repairs": 12,
+    "synthetic_worlds": 24,
+    "training_trajectories": 47,
+    "unsolvable_worlds": 8
+  },
+  "randomized_sweep": {
+    "c1_feasible_ok": 12000,
+    "c1_impossible_ok": 12000,
+    "c1_target_ok": 12000,
+    "c2_witnesses_checked": 21431,
+    "c2_witnesses_valid": 21431,
+    "c4_compatible_count": 9485,
+    "c4_exact_matches": 12000,
+    "c4_excluded_count": 2515,
+    "c4_triples_checked": 12000,
+    "cases": 12000
+  },
+  "sweep_seed": 20261228,
+  "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+  "verdict": "SUPPORTED",
+  "verdict_cap_reason": "Live Qwen3.5-9B QLoRA fine-tuning and rollout legs were not run on this CPU-only VM."
+}
