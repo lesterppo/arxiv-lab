@@ -74,10 +74,18 @@ and lands. This doc is the reusable loop for any future agent.
    worsened slow_down. Before any next enroll: audit/fix the poller
    to poll no faster than the issued interval and back off +5s (or
    more) on every slow_down, never make side requests to the token
-   endpoint, and confirm enroll_result writing. As of 2026-12-28
-   vault state: dead token SET (length 40) / refresh MISSING /
-   client_id SET, auth-status exit 3 — Lane C self-land still
-   broken, patch fallback remains the landing route.
+   endpoint, and confirm enroll_result writing. RESOLVED 2026-12-28
+   21:30 HKT: single-turn enroll with fixed poller (10s floor,
+   slow_down backoff, flock) + Muse approving the user_code in the
+   owner's signed-in GitHub browser (sudo email-code confirmation
+   completed via protected code reference) — enroll_result
+   status=success access_len=40 refresh_len=80
+   (2026-12-28T13:30:40Z), vault token SET / refresh SET (80) /
+   client_id SET, `gh-ai auth-status` exit 0 login lesterppo, and
+   `gh-ai-vault refresh` test exit 0 with auth-status exit 0 after.
+   Access token expires in 8h, refresh in 6mo (app expiration ON):
+   on auth exit 3 run `gh-ai-vault refresh` first. Lane C self-land
+   restored; patch fallback remains the fallback only.
 4. Driver verifies AFTER landing: pull the landed session, independently
    re-run Python unit tests, experiment (results.json must match except
    elapsed — prompt forbids elapsed fields), Rust `cargo test`,
