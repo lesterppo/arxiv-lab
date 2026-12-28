@@ -42,8 +42,13 @@ from antigravity-vm-access). No DeepSeek tokens, no Gemini message, no
 plan quota (observed unchanged across dozens of dispatches 2026-12-24);
 occupies 1 of 3 environment slots. ~11s/dispatch — batch everything into
 one script; commands are base64-wrapped (multiline/large scripts safe;
-inlining them into the typed terminal line hangs). Upload base64 tarball,
-run Python+cargo in VM, fetch results sha256-verified, re-run locally.
+inlining them into the typed terminal line hangs). Setup, conversation
+addressing (DS_CONV_TITLE/ID, exit 69), and transfer routes are in
+`ANTIGRAVITY-VM.md` + the antigravity-vm-access README ("arxiv-lab
+Lane B") — read both before a first Lane B run. Move files by size:
+`--put`/`--get` small only (typed channel ~100 chars/s), `ds_transfer.py`
+Drive route for bulk; run Python+cargo in VM, fetch results
+sha256-verified, re-run locally (results.json byte-identical).
 Example: 2612.39528 Unforgettable RL SUPPORTED (C1–C6, results.json
 byte-identical VM vs local, Python 21/21, Rust 9/9, push 11/11).
 Variant B2 — DeepSeek agent inside the VM (`ds_remote.py "task"`, key via
