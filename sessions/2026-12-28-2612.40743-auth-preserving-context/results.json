@@ -1,0 +1,56 @@
+{
+  "all_pass": true,
+  "c1_meet_algebra": {
+    "cases": 11726,
+    "pass": true,
+    "violations": 0
+  },
+  "c2_transform": {
+    "accepted": 2500,
+    "empty_intersection_cases": 400,
+    "empty_intersection_rejected": 400,
+    "mutants": 2500,
+    "mutants_rejected": 2500,
+    "pass": true,
+    "valid": 2500
+  },
+  "c3_request_gate": {
+    "cases": 3000,
+    "defects": {
+      "cross-scope": 230,
+      "drop-element": 236,
+      "empty-coverage": 253,
+      "expired": 262,
+      "none": 510,
+      "permit-replay": 253,
+      "policy-stale": 252,
+      "purpose-outside": 267,
+      "revoked-epoch": 230,
+      "role-elevate": 260,
+      "unknown-parent": 247
+    },
+    "gate_matches_brute": 3000,
+    "pass": true,
+    "sealed": 510
+  },
+  "c4_claim_binding": {
+    "mutants": 1200,
+    "mutants_rejected": 1200,
+    "pass": true,
+    "valid_accepted": 1200,
+    "valid_chains": 1200
+  },
+  "c5_mobility": {
+    "cases": 1500,
+    "data_import_role_data": 1500,
+    "grant_replay_rejected": 1500,
+    "pass": true,
+    "violations": 0
+  },
+  "c6_parity": {
+    "cases": 2500,
+    "digest": "98dc7360be213acebedc29a05bf691220ca10e266d347d50203580e41050b1a3"
+  },
+  "lane": "A",
+  "paper": "2612.40743"
+}
