@@ -47,6 +47,18 @@ and lands. This doc is the reusable loop for any future agent.
    Fallback if gh-ai auth fails in the VM: patch-file route
    (`--agent-fetch-via auto` tmpfiles, sha256+size verified; `parts` for
    offline/private) and the driver lands it as before.
+   Auth lifetime (learned 2026-12-28): the enrolled `gho_` OAuth token
+   died server-side within ~3 days (auth-status exit 3, API 401 Bad
+   credentials; local env/modes/wrapper all valid) and the vault had
+   stored no refresh token. Vault patched 2026-12-28: `enroll` now also
+   stores `~/.config/gh-ai/client_id` + `refresh` (mode 600, lengths
+   only reported) and `gh-ai-vault refresh` renews the access token.
+   On exit 3: try `gh-ai-vault refresh` first; if refresh/client_id
+   MISSING, re-enroll via device flow (owner authorizes user_code at
+   github.com/login/device; client_id from GitHub Settings → Developer
+   settings → OAuth Apps → "Gemini MCP Connector"). Note: credential-
+   file-reading prompts trip the Task VM confirmation gate; status-only
+   commands (`gh-ai-vault status`, `gh-ai auth-status`) pass.
 4. Driver verifies AFTER landing: pull the landed session, independently
    re-run Python unit tests, experiment (results.json must match except
    elapsed — prompt forbids elapsed fields), Rust `cargo test`,
