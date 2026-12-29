@@ -1,0 +1,2 @@
+stage,n,accuracy,parse_rate,mean_entropy,mean_len
+base_held,120,0.5917,0.6417,0.1315,87.17
