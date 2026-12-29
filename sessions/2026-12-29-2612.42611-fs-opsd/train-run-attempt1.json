@@ -1,0 +1,11 @@
+{
+  "session": "train-1229-0424",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": null,
+  "downloaded": [],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-euw4b0-1vic9hyy6gx4c",
+  "pid": "1131"
+}
