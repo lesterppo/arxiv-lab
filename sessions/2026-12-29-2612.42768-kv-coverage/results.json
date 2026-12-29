@@ -1,0 +1,295 @@
+{
+  "paper": "2612.42768",
+  "title": "Coverage, Not Ranking: Re-examining KV-Staleness Signals for Block-Diffusion Language Models",
+  "lane": "Lane C \u2014 Gemini Task (cyc236ha)",
+  "seed": 20261229,
+  "verdict": "PARTIAL",
+  "criteria_passed": "5/6",
+  "criteria": {
+    "C1_dwell_confounding": true,
+    "C2_static_loses_to_random": true,
+    "C3_time_varying_beats_static": true,
+    "C4_starvation_horizon_scaling": true,
+    "C5_static_invariance_and_corr": true,
+    "C6_invariant_sweep_12k": false
+  },
+  "confounding": {
+    "n_tokens": 25600,
+    "dwell_rho": 0.6275,
+    "entropy": {
+      "raw_rho": 0.5857,
+      "residual_rho": 0.1085,
+      "abs_loss_pct": 81.48
+    },
+    "confidence": {
+      "raw_rho": -0.5759,
+      "residual_rho": -0.0979,
+      "abs_loss_pct": 83.0
+    },
+    "margin": {
+      "raw_rho": -0.5712,
+      "residual_rho": -0.0963,
+      "abs_loss_pct": 83.13
+    },
+    "d_i": {
+      "raw_rho": -0.2922,
+      "residual_rho": -0.3671,
+      "abs_loss_pct": -25.65
+    }
+  },
+  "policy_study": {
+    "n_prompts": 200,
+    "n_entries": 32,
+    "horizon": 67,
+    "budget_frac": 0.5,
+    "budget_k": 16,
+    "policies": {
+      "rotate": {
+        "agreement": 0.8523,
+        "delta_vs_random": 0.0781,
+        "mean_gap": 2.0,
+        "worst_gap": 2.0,
+        "gini": 0.0,
+        "budget_exact_rate": 1.0
+      },
+      "oracle_dynamic": {
+        "agreement": 0.8487,
+        "delta_vs_random": 0.0745,
+        "mean_gap": 2.2509,
+        "worst_gap": 3.595,
+        "gini": 0.098,
+        "budget_exact_rate": 1.0
+      },
+      "random": {
+        "agreement": 0.7742,
+        "delta_vs_random": 0.0,
+        "mean_gap": 6.3934,
+        "worst_gap": 11.005,
+        "gini": 0.1417,
+        "budget_exact_rate": 1.0
+      },
+      "d_i_rotate": {
+        "agreement": 0.8137,
+        "delta_vs_random": 0.0394,
+        "mean_gap": 2.7477,
+        "worst_gap": 5.75,
+        "gini": 0.2338,
+        "budget_exact_rate": 1.0
+      },
+      "entropy": {
+        "agreement": 0.5177,
+        "delta_vs_random": -0.2565,
+        "mean_gap": 34.0,
+        "worst_gap": 67.0,
+        "gini": 0.4853,
+        "budget_exact_rate": 1.0
+      },
+      "d_i": {
+        "agreement": 0.5552,
+        "delta_vs_random": -0.219,
+        "mean_gap": 34.0,
+        "worst_gap": 67.0,
+        "gini": 0.4853,
+        "budget_exact_rate": 1.0
+      },
+      "oracle_static": {
+        "agreement": 0.5414,
+        "delta_vs_random": -0.2329,
+        "mean_gap": 34.0,
+        "worst_gap": 67.0,
+        "gini": 0.4853,
+        "budget_exact_rate": 1.0
+      }
+    },
+    "static_max_profile_diff": 0.0,
+    "starvation_agreement_rho": -0.9411
+  },
+  "budget_grid": [
+    {
+      "budget_frac": 0.05,
+      "budget_k": 2,
+      "rotate_agreement": 0.2327,
+      "random_agreement": 0.2098,
+      "oracle_static_agreement": 0.1098,
+      "oracle_static_minus_rotate": -0.1229,
+      "d_i_rotate_worst_gap": 20.1333,
+      "rotate_worst_gap": 16.0
+    },
+    {
+      "budget_frac": 0.1,
+      "budget_k": 3,
+      "rotate_agreement": 0.3252,
+      "random_agreement": 0.2792,
+      "oracle_static_agreement": 0.1421,
+      "oracle_static_minus_rotate": -0.1831,
+      "d_i_rotate_worst_gap": 14.4667,
+      "rotate_worst_gap": 11.0
+    },
+    {
+      "budget_frac": 0.15,
+      "budget_k": 5,
+      "rotate_agreement": 0.4797,
+      "random_agreement": 0.3986,
+      "oracle_static_agreement": 0.2095,
+      "oracle_static_minus_rotate": -0.2702,
+      "d_i_rotate_worst_gap": 10.35,
+      "rotate_worst_gap": 7.0
+    },
+    {
+      "budget_frac": 0.25,
+      "budget_k": 8,
+      "rotate_agreement": 0.6406,
+      "random_agreement": 0.5384,
+      "oracle_static_agreement": 0.3018,
+      "oracle_static_minus_rotate": -0.3388,
+      "d_i_rotate_worst_gap": 7.8167,
+      "rotate_worst_gap": 4.0
+    },
+    {
+      "budget_frac": 0.5,
+      "budget_k": 16,
+      "rotate_agreement": 0.8523,
+      "random_agreement": 0.7732,
+      "oracle_static_agreement": 0.5404,
+      "oracle_static_minus_rotate": -0.3119,
+      "d_i_rotate_worst_gap": 5.7333,
+      "rotate_worst_gap": 2.0
+    },
+    {
+      "budget_frac": 0.75,
+      "budget_k": 24,
+      "rotate_agreement": 0.9262,
+      "random_agreement": 0.9109,
+      "oracle_static_agreement": 0.7824,
+      "oracle_static_minus_rotate": -0.1438,
+      "d_i_rotate_worst_gap": 4.8167,
+      "rotate_worst_gap": 2.0
+    }
+  ],
+  "horizon_scaling": [
+    {
+      "horizon": 16,
+      "rotate_worst_gap": 2.0,
+      "d_i_rotate_worst_gap": 5.0,
+      "random_worst_gap": 9.0,
+      "oracle_static_worst_gap": 16.0,
+      "ratio_d_i_rotate_to_rotate": 2.5
+    },
+    {
+      "horizon": 32,
+      "rotate_worst_gap": 2.0,
+      "d_i_rotate_worst_gap": 7.0,
+      "random_worst_gap": 9.0,
+      "oracle_static_worst_gap": 32.0,
+      "ratio_d_i_rotate_to_rotate": 3.5
+    },
+    {
+      "horizon": 64,
+      "rotate_worst_gap": 2.0,
+      "d_i_rotate_worst_gap": 5.0,
+      "random_worst_gap": 11.0,
+      "oracle_static_worst_gap": 64.0,
+      "ratio_d_i_rotate_to_rotate": 2.5
+    },
+    {
+      "horizon": 128,
+      "rotate_worst_gap": 2.0,
+      "d_i_rotate_worst_gap": 6.0,
+      "random_worst_gap": 12.0,
+      "oracle_static_worst_gap": 128.0,
+      "ratio_d_i_rotate_to_rotate": 3.0
+    },
+    {
+      "horizon": 256,
+      "rotate_worst_gap": 2.0,
+      "d_i_rotate_worst_gap": 5.0,
+      "random_worst_gap": 14.0,
+      "oracle_static_worst_gap": 256.0,
+      "ratio_d_i_rotate_to_rotate": 2.5
+    }
+  ],
+  "dwell_skew_grid": [
+    {
+      "dwell_skew": 0.5,
+      "dwell_rho": 0.5777,
+      "entropy_raw": 0.5008,
+      "entropy_res": 0.0768,
+      "entropy_loss_pct": 84.66,
+      "d_i_raw": -0.3314,
+      "d_i_res": -0.3959
+    },
+    {
+      "dwell_skew": 1.0,
+      "dwell_rho": 0.6348,
+      "entropy_raw": 0.5851,
+      "entropy_res": 0.0993,
+      "entropy_loss_pct": 83.02,
+      "d_i_raw": -0.2933,
+      "d_i_res": -0.3592
+    },
+    {
+      "dwell_skew": 1.5,
+      "dwell_rho": 0.6054,
+      "entropy_raw": 0.5772,
+      "entropy_res": 0.1228,
+      "entropy_loss_pct": 78.73,
+      "d_i_raw": -0.3013,
+      "d_i_res": -0.3654
+    },
+    {
+      "dwell_skew": 2.0,
+      "dwell_rho": 0.5652,
+      "entropy_raw": 0.553,
+      "entropy_res": 0.1293,
+      "entropy_loss_pct": 76.62,
+      "d_i_raw": -0.3284,
+      "d_i_res": -0.3938
+    }
+  ],
+  "signal_noise_grid": [
+    {
+      "signal_noise": 0.1,
+      "entropy_raw": 0.6787,
+      "entropy_res": 0.513,
+      "entropy_loss_pct": 24.41
+    },
+    {
+      "signal_noise": 0.3,
+      "entropy_raw": 0.6523,
+      "entropy_res": 0.2045,
+      "entropy_loss_pct": 68.65
+    },
+    {
+      "signal_noise": 0.55,
+      "entropy_raw": 0.6045,
+      "entropy_res": 0.111,
+      "entropy_loss_pct": 81.64
+    },
+    {
+      "signal_noise": 1.0,
+      "entropy_raw": 0.4653,
+      "entropy_res": 0.0535,
+      "entropy_loss_pct": 88.5
+    }
+  ],
+  "adversarial": {
+    "dwell_rho": 0.482,
+    "entropy_raw": 0.4843,
+    "entropy_res": 0.1546,
+    "d_i_raw": -0.2469,
+    "d_i_res": -0.2948,
+    "rotate_agreement": 0.8523,
+    "random_agreement": 0.7788,
+    "oracle_static_agreement": 0.6617,
+    "oracle_static_minus_random": -0.1171
+  },
+  "invariant_sweep": {
+    "n_cases": 12000,
+    "violations": 256,
+    "budget_failures": 0,
+    "static_starve_failures": 0,
+    "rotate_bound_failures": 0,
+    "gini_order_failures": 256
+  },
+  "parity_digest_2000": "a53c9cf04219ff50"
+}
