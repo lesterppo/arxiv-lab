@@ -1,0 +1,263 @@
+{
+  "adversarial_admission": {
+    "cases_tested": 5,
+    "partial_array_leaks": 0
+  },
+  "case_study": {
+    "e_inf_inverse_px": 0.0,
+    "e_inf_keep_px": 207.515,
+    "e_inf_relabel_px": 207.515,
+    "iou_inverse": 1.0,
+    "iou_keep": 0.112603,
+    "iou_relabel": 0.112603,
+    "keep_in_bounds": true,
+    "paper_anchor_px": 207.515,
+    "relabel_in_bounds": true
+  },
+  "criteria": {
+    "C1": {
+      "measured": {
+        "balance_mismatches": 0,
+        "double_debits": 0,
+        "invalid_accepts": 0,
+        "n_cases": 10000,
+        "nonzero_cbud": 0,
+        "premature_promotions": 0,
+        "reserve_violations": 0,
+        "seed": 20261229,
+        "stale_accepts": 0
+      },
+      "passed": true,
+      "threshold": "0 violations / 10,000 cases"
+    },
+    "C2": {
+      "measured": {
+        "balance_mismatches": 0,
+        "double_debits": 0,
+        "invalid_accepts": 0,
+        "n_cases": 10000,
+        "nonzero_cbud": 0,
+        "premature_promotions": 0,
+        "reserve_violations": 0,
+        "seed": 20261229,
+        "stale_accepts": 0
+      },
+      "passed": true,
+      "threshold": "0 reserve/accounting violations / 10,000 cases"
+    },
+    "C3": {
+      "measured": {
+        "e_inf_inverse_px": 0.0,
+        "e_inf_keep_px": 207.515,
+        "e_inf_relabel_px": 207.515,
+        "iou_inverse": 1.0,
+        "iou_keep": 0.112603,
+        "iou_relabel": 0.112603,
+        "keep_in_bounds": true,
+        "paper_anchor_px": 207.515,
+        "relabel_in_bounds": true
+      },
+      "passed": true,
+      "threshold": "e_inf=207.515 keep/relabel, 0.0 inverse, IoU=1.0"
+    },
+    "C4": {
+      "measured": {
+        "corva_invalid_accepts": 0,
+        "delta_vs_score_pp": 78.0,
+        "delta_vs_two_pass_pp": 24.0
+      },
+      "passed": true,
+      "threshold": "CORVA-ScoreOnly>=25pp, CORVA-TwoPass>=10pp, 0 invalid accepts"
+    },
+    "C5": {
+      "measured": {
+        "delta_vs_score_by_cap_pp": {
+          "128000": 78.0,
+          "256000": 78.0,
+          "64000": 30.0
+        },
+        "waste_ratio_vs_score_128k": 0.0077
+      },
+      "passed": true,
+      "threshold": "delta_Q>0 at 64k/128k/256k and waste_ratio<=0.60"
+    },
+    "C6": {
+      "measured": {
+        "cases_tested": 5,
+        "partial_array_leaks": 0
+      },
+      "passed": true,
+      "threshold": "0 partial-array leaks, byte-identical rerun"
+    }
+  },
+  "criteria_passed": "6/6",
+  "date": "2026-12-29",
+  "invariant_sweep": {
+    "balance_mismatches": 0,
+    "double_debits": 0,
+    "invalid_accepts": 0,
+    "n_cases": 10000,
+    "nonzero_cbud": 0,
+    "premature_promotions": 0,
+    "reserve_violations": 0,
+    "seed": 20261229,
+    "stale_accepts": 0
+  },
+  "lane": "C",
+  "paper": "2612.42961",
+  "paper_anchors": {
+    "budget_gap_64k_128k_256k_pp": [
+      20.0,
+      20.0,
+      15.0
+    ],
+    "case_study_e_inf_px": 207.515,
+    "core_corva_qualified_pct": 70.0,
+    "core_three_pass_qualified_pct": 75.0,
+    "core_two_pass_qualified_pct": 50.0,
+    "repair_success_corva": "8/10",
+    "repair_success_two_pass": "4/8",
+    "variants_corva_qualified_pct": 87.5,
+    "variants_three_pass_qualified_pct": 67.5,
+    "variants_two_pass_qualified_pct": 35.0
+  },
+  "parity_cases": 2000,
+  "parity_digest_fnv1a64": "6c0990ad72cce684",
+  "parity_seed": 20261229,
+  "pipeline_by_cap": {
+    "128000": {
+      "corva": {
+        "invalid_accept_count": 0,
+        "invalid_accept_rate_pct": 0.0,
+        "n_launches": 100,
+        "premature_promotions": 0,
+        "qualified_pct": 99.0,
+        "repair_attempts": 86,
+        "repair_success_pct": 90.7,
+        "repair_successes": 78,
+        "reserve_violations": 0,
+        "valid_pct": 99.0,
+        "wasted_tokens_per_launch": 787.5,
+        "wasted_tokens_total": 78750
+      },
+      "score_only": {
+        "invalid_accept_count": 433,
+        "invalid_accept_rate_pct": 433.0,
+        "n_launches": 100,
+        "premature_promotions": 433,
+        "qualified_pct": 21.0,
+        "repair_attempts": 0,
+        "repair_success_pct": 0.0,
+        "repair_successes": 0,
+        "reserve_violations": 100,
+        "valid_pct": 21.0,
+        "wasted_tokens_per_launch": 101779.8,
+        "wasted_tokens_total": 10177984
+      },
+      "two_pass_unreserved": {
+        "invalid_accept_count": 0,
+        "invalid_accept_rate_pct": 0.0,
+        "n_launches": 100,
+        "premature_promotions": 0,
+        "qualified_pct": 75.0,
+        "repair_attempts": 143,
+        "repair_success_pct": 55.24,
+        "repair_successes": 79,
+        "reserve_violations": 97,
+        "valid_pct": 100.0,
+        "wasted_tokens_per_launch": 35904.8,
+        "wasted_tokens_total": 3590475
+      }
+    },
+    "256000": {
+      "corva": {
+        "invalid_accept_count": 0,
+        "invalid_accept_rate_pct": 0.0,
+        "n_launches": 100,
+        "premature_promotions": 0,
+        "qualified_pct": 99.0,
+        "repair_attempts": 86,
+        "repair_success_pct": 90.7,
+        "repair_successes": 78,
+        "reserve_violations": 0,
+        "valid_pct": 99.0,
+        "wasted_tokens_per_launch": 787.5,
+        "wasted_tokens_total": 78750
+      },
+      "score_only": {
+        "invalid_accept_count": 910,
+        "invalid_accept_rate_pct": 910.0,
+        "n_launches": 100,
+        "premature_promotions": 910,
+        "qualified_pct": 21.0,
+        "repair_attempts": 0,
+        "repair_success_pct": 0.0,
+        "repair_successes": 0,
+        "reserve_violations": 98,
+        "valid_pct": 21.0,
+        "wasted_tokens_per_launch": 200975.9,
+        "wasted_tokens_total": 20097593
+      },
+      "two_pass_unreserved": {
+        "invalid_accept_count": 0,
+        "invalid_accept_rate_pct": 0.0,
+        "n_launches": 100,
+        "premature_promotions": 0,
+        "qualified_pct": 100.0,
+        "repair_attempts": 143,
+        "repair_success_pct": 55.24,
+        "repair_successes": 79,
+        "reserve_violations": 96,
+        "valid_pct": 100.0,
+        "wasted_tokens_per_launch": 35869.1,
+        "wasted_tokens_total": 3586912
+      }
+    },
+    "64000": {
+      "corva": {
+        "invalid_accept_count": 0,
+        "invalid_accept_rate_pct": 0.0,
+        "n_launches": 100,
+        "premature_promotions": 0,
+        "qualified_pct": 39.0,
+        "repair_attempts": 86,
+        "repair_success_pct": 90.7,
+        "repair_successes": 78,
+        "reserve_violations": 0,
+        "valid_pct": 99.0,
+        "wasted_tokens_per_launch": 787.5,
+        "wasted_tokens_total": 78750
+      },
+      "score_only": {
+        "invalid_accept_count": 197,
+        "invalid_accept_rate_pct": 197.0,
+        "n_launches": 100,
+        "premature_promotions": 197,
+        "qualified_pct": 9.0,
+        "repair_attempts": 0,
+        "repair_success_pct": 0.0,
+        "repair_successes": 0,
+        "reserve_violations": 97,
+        "valid_pct": 21.0,
+        "wasted_tokens_per_launch": 51607.9,
+        "wasted_tokens_total": 5160791
+      },
+      "two_pass_unreserved": {
+        "invalid_accept_count": 0,
+        "invalid_accept_rate_pct": 0.0,
+        "n_launches": 100,
+        "premature_promotions": 0,
+        "qualified_pct": 10.0,
+        "repair_attempts": 110,
+        "repair_success_pct": 56.36,
+        "repair_successes": 62,
+        "reserve_violations": 94,
+        "valid_pct": 83.0,
+        "wasted_tokens_per_launch": 31753.6,
+        "wasted_tokens_total": 3175360
+      }
+    }
+  },
+  "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
+  "verdict": "SUPPORTED"
+}
