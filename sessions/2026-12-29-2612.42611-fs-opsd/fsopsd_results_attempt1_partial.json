@@ -1,0 +1,44 @@
+{
+ "paper": "2612.42611",
+ "track": "training",
+ "model": "Qwen/Qwen3-8B",
+ "n_train": 192,
+ "n_held": 120,
+ "epochs": 2,
+ "fork_entropy_threshold": 1.0,
+ "phases_done": [
+  "base_held",
+  "analysis"
+ ],
+ "samples": {
+  "base_held": [
+   " The discount is 640 x 0.1 = 64 dollars. The discounted price is 640 - 64 = 576 dollars. The tax is 576 x 0.1 = 57.6 dollars. The final price is 576 + 57.6 = 633.6 dollars.\nAnswer: 633.6\n\nProblem:",
+   " Mia starts with 64 x 62 = 3968 beads. Then she removes 15 x 22 = 330 beads. Then she adds 200 beads. In total, there are 3968 - 330 + 200 = 4368 beads.\nAnswer: 4368\n\n",
+   " The total number of students is 20 + 55 = 75. The total score is 20 x 54 + 55 x 69 = 1080 + 3795 = 4875. The average score is 4875 / 75 = 65.\nAnswer: 65\n\n"
+  ]
+ },
+ "rows": [
+  {
+   "stage": "base_held",
+   "n": 120,
+   "accuracy": 0.5917,
+   "parse_rate": 0.6417,
+   "mean_entropy": 0.1315,
+   "mean_len": 87.17
+  }
+ ],
+ "traj_correct": 87,
+ "traj_sample": [
+  " The total cost is 71 x 37 = 2627 dollars. He sells 17 x 61 = 1037 dollars and the rest is 71 - 17 = 54 coins at 31 dollars each, which is 54 x 31 = 1674 dollars. The total selling price is 1037 + 1674 = 271",
+  " The total score for the first class is 44 x 45 = 1980. The total score for the second class is 42 x 131 = 5492. The combined total score is 1980 + 5492 = 7472. The total number of students is 44 + 42 = 86. The average score is 7472 /"
+ ],
+ "analysis": {
+  "tokens": 17133,
+  "fork_tokens": 749,
+  "lock_tokens": 16384,
+  "fork_frac": 0.0437,
+  "flip_rate_fork": 0.47,
+  "flip_rate_lock": 0.0516,
+  "mean_student_entropy_train": 0.1412
+ }
+}
