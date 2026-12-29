@@ -1,0 +1,11 @@
+{
+  "paper": "2612.42768",
+  "soak_seed": "0x5a17261242768001",
+  "soak_cases": 25000,
+  "budget_failures": 0,
+  "static_starve_failures": 0,
+  "rotate_bound_failures": 0,
+  "gini_order_failures": 463,
+  "parity_cases": 2000,
+  "parity_digest": "a53c9cf04219ff50"
+}
