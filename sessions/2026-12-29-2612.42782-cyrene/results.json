@@ -1,0 +1,74 @@
+{
+  "arxiv": "2612.42782",
+  "criteria_python": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6_soak": true
+  },
+  "date": "2026-12-29",
+  "edges": {
+    "compaction_x20_retention": true,
+    "deny_wins_over_cap": true,
+    "latest_value_accepted": true,
+    "min_cap_wins": true,
+    "missing_arg_no_crash": true,
+    "permitted_tool_bad_arg_blocked": true,
+    "stale_detected": true,
+    "stale_value_rejected": true,
+    "unknown_tool_allowed": true,
+    "unverified_does_not_override": true,
+    "unverified_fact_no_satisfy": true
+  },
+  "lane": "A",
+  "model_params": {
+    "compactions_range": [
+      0,
+      8
+    ],
+    "naive_provenance_retain_per_compaction": 0.8,
+    "naive_rule_recall_per_compaction": 0.85
+  },
+  "parity": {
+    "cases": 2500,
+    "decision_counts_allow_block_correct": [
+      667,
+      494,
+      1339
+    ],
+    "fnv1a_digest": "467e1a35",
+    "seed": 424242
+  },
+  "soak_independent_seed": {
+    "cap_corrections": 3714,
+    "compliant_cases": 12561,
+    "cyrene_false_block_rate": 0.0,
+    "cyrene_premature_executions": 0,
+    "cyrene_provenance_completeness": 1.0,
+    "cyrene_rule_retention": 1.0,
+    "cyrene_violation_rate": 0.0,
+    "n": 25000,
+    "naive_premature_rate_of_premature_cases": 0.448491,
+    "naive_provenance_completeness": 0.4826,
+    "naive_rule_retention": 0.570616,
+    "naive_violation_rate": 0.21684,
+    "premature_cases": 3679
+  },
+  "sweep": {
+    "cap_corrections": 1809,
+    "compliant_cases": 6007,
+    "cyrene_false_block_rate": 0.0,
+    "cyrene_premature_executions": 0,
+    "cyrene_provenance_completeness": 1.0,
+    "cyrene_rule_retention": 1.0,
+    "cyrene_violation_rate": 0.0,
+    "n": 12000,
+    "naive_premature_rate_of_premature_cases": 0.417386,
+    "naive_provenance_completeness": 0.482167,
+    "naive_rule_retention": 0.568317,
+    "naive_violation_rate": 0.215333,
+    "premature_cases": 1737
+  }
+}
