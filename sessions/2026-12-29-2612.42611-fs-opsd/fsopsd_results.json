@@ -1,0 +1,44 @@
+{
+ "paper": "2612.42611",
+ "track": "training",
+ "model": "Qwen/Qwen3-4B",
+ "n_train": 128,
+ "n_held": 100,
+ "epochs": 2,
+ "fork_entropy_threshold": 1.0,
+ "phases_done": [
+  "base_held",
+  "analysis"
+ ],
+ "samples": {
+  "base_held": [
+   " The discount is 640 x 0.10 = 64 dollars. The discounted price is 640 - 64 = 576 dollars. The tax is 576 x 0.10 = 57.60 dollars. The final price is 576 + 57.60 = 633",
+   " The boxes hold 64 x 62 = 4048 beads. The crates had 15 x 22 = 330 beads. So, 4048 - 330 + 200 = 3918 beads.\nAnswer: 3918\n\n",
+   " The total score for the first class is 20 x 54 = 1080. The total score for the second class is 55 x 69 = 3795. The total number of students is 20 + 55 = 75. The combined average is (1080 + 3795) / "
+  ]
+ },
+ "rows": [
+  {
+   "stage": "base_held",
+   "n": 100,
+   "accuracy": 0.22,
+   "parse_rate": 0.32,
+   "mean_entropy": 0.2421,
+   "mean_len": 76.18
+  }
+ ],
+ "traj_correct": 38,
+ "traj_sample": [
+  " Cost price is 71 x 37 = 2627. Sales price is (17 x 61) + (71 - 17) x 31 = 1037 + 54 x 31 = 1037 + 1674 = 2711. Profit is 271",
+  " The total score for the first class is 44 x 45 = 1980. The total score for the second class is 42 x 131 = 5402. The total number of students is 44 + 42 = 86. The average is (1980 + 5402) / "
+ ],
+ "analysis": {
+  "tokens": 9886,
+  "fork_tokens": 653,
+  "lock_tokens": 9233,
+  "fork_frac": 0.0661,
+  "flip_rate_fork": 0.4931,
+  "flip_rate_lock": 0.0602,
+  "mean_student_entropy_train": 0.2688
+ }
+}
