@@ -1,0 +1,73 @@
+{
+ "paper": "2612.42611",
+ "track": "training",
+ "account": "cyc236es",
+ "gpu": "T4",
+ "attempts": [
+  {
+   "model": "Qwen/Qwen3-8B",
+   "n_train": 192,
+   "n_held": 120,
+   "outcome": "STOPPED_BY_DRIVER",
+   "note": "base eval + trajectories + fork/lock analysis banked; uniform-arm training did not finish epoch 0 (48 steps) in >23 min (gradient checkpointing + NF4, 14.7GB, allocator OOM-retry warnings during distribution pass); session stopped by driver, teardown verified",
+   "base_held": {
+    "stage": "base_held",
+    "n": 120,
+    "accuracy": 0.5917,
+    "parse_rate": 0.6417,
+    "mean_entropy": 0.1315,
+    "mean_len": 87.17
+   },
+   "traj_correct": 87,
+   "analysis": {
+    "tokens": 17133,
+    "fork_tokens": 749,
+    "lock_tokens": 16384,
+    "fork_frac": 0.0437,
+    "flip_rate_fork": 0.47,
+    "flip_rate_lock": 0.0516,
+    "mean_student_entropy_train": 0.1412
+   }
+  },
+  {
+   "model": "Qwen/Qwen3-4B",
+   "n_train": 128,
+   "n_held": 100,
+   "outcome": "DIED",
+   "note": "automatic fallback (smaller proven model + shrink/speed fixes: NO_GC=1 BATCH_TRAIN=8 MAX_NEW=80); base eval + trajectories + analysis banked and downloaded; CUDA OOM in uniform-arm training forward (batch 8, no gradient checkpointing); session torn down by train monitor, verified no active sessions",
+   "base_held": {
+    "stage": "base_held",
+    "n": 100,
+    "accuracy": 0.22,
+    "parse_rate": 0.32,
+    "mean_entropy": 0.2421,
+    "mean_len": 76.18
+   },
+   "traj_correct": 38,
+   "analysis": {
+    "tokens": 9886,
+    "fork_tokens": 653,
+    "lock_tokens": 9233,
+    "fork_frac": 0.0661,
+    "flip_rate_fork": 0.4931,
+    "flip_rate_lock": 0.0602,
+    "mean_student_entropy_train": 0.2688
+   }
+  }
+ ],
+ "criteria": {
+  "C1_flip_diff>=0.10": {
+   "qwen3-8b": true,
+   "qwen3-4b": true,
+   "flip_diff_8b": 0.4184,
+   "flip_diff_4b": 0.4329
+  },
+  "C2_uniform_entropy<base": null,
+  "C3_fs_acc>=uniform_acc": null,
+  "C4_fs_entropy>uniform": null,
+  "C5_fs_acc>=base-0.02": null,
+  "loss_decreases_both": null
+ },
+ "verdict": "PARTIAL",
+ "resume": "rerun colab_fsopsd.py MODEL=Qwen/Qwen3-4B N_TRAIN=128 N_HELD=100 EPOCHS=2 BATCH_TRAIN=2 MAX_NEW=64 (gradient checkpointing ON, NO_GC unset) on fresh T4; chunk the gathered-token log_softmax if OOM recurs. Base/analysis numbers above reproduce from fixed seeds."
+}
