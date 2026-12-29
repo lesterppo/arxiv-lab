@@ -1,0 +1,7 @@
+[package]
+name = "corva_rs"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust second-stage port of CORVA (arXiv:2612.42961)"
+
+[dependencies]
