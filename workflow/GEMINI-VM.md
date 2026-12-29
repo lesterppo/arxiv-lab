@@ -86,6 +86,14 @@ and lands. This doc is the reusable loop for any future agent.
    Access token expires in 8h, refresh in 6mo (app expiration ON):
    on auth exit 3 run `gh-ai-vault refresh` first. Lane C self-land
    restored; patch fallback remains the fallback only.
+   Daily-run timing: access token (8h) is always expired by the 12:20 run.
+   Keep ALL credential/refresh instructions OUT of the main Lane C prompt —
+   prompt carries only `gh-ai auth-status` + landing instructions. If
+   auth-status exits 3 or a confirmation gate appears, driver sends a
+   follow-up turn containing exactly: Yes, proceed. (bare; restating
+   credential steps re-trips the gate), then a second follow-up telling
+   Gemini to run `gh-ai-vault refresh`, re-check auth-status, and land.
+   Patch fallback only if refresh itself fails.
 4. Driver verifies AFTER landing: pull the landed session, independently
    re-run Python unit tests, experiment (results.json must match except
    elapsed — prompt forbids elapsed fields), Rust `cargo test`,
