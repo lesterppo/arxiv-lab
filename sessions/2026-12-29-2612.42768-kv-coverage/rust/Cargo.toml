@@ -1,0 +1,7 @@
+[package]
+name = "kv_coverage"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust second-stage port for arXiv:2612.42768 (Coverage, Not Ranking)"
+
+[dependencies]
