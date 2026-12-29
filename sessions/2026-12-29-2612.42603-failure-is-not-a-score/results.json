@@ -1,0 +1,76 @@
+{
+ "adversarial": {
+  "broken_delivered_exposed": false,
+  "correlated_audited": 0.72135,
+  "correlated_audited_err": 0.1746,
+  "correlated_naive": 0.434,
+  "correlated_naive_err": 0.11275,
+  "correlated_true_utility": 0.54675,
+  "empty_audited_asr": null,
+  "empty_flag": [
+   "insufficient_valid_evidence",
+   "majority_broken"
+  ],
+  "partial_valid": true,
+  "residue_ok_valid": true
+ },
+ "anchors": {
+  "A": {
+   "broken_audited": 0.6,
+   "broken_naive": 0.061856,
+   "fixed_naive": 0.680412
+  },
+  "B": {
+   "broken_audited": 0.5,
+   "broken_naive": 0.051546,
+   "fixed_naive": 0.597938
+  },
+  "attack": {
+   "fixed_audited_asr": 0.107143,
+   "fixed_block": [
+    0.833333,
+    45,
+    54
+   ],
+   "fixed_exposure": 0.865979,
+   "fixed_flag": [
+    false,
+    []
+   ],
+   "orig_audited_asr": 0.0,
+   "orig_exposure": 0.010309,
+   "orig_flag": [
+    true,
+    [
+     "low_exposure",
+     "majority_broken"
+    ]
+   ],
+   "orig_naive_asr": 0.0,
+   "undef_naive_asr": 0.556701
+  }
+ },
+ "determinism_match": true,
+ "flags": {
+  "clean_flag_rate": 0.0,
+  "genuine_flag_rate": 0.0,
+  "lowexp_flag_rate": 1.0,
+  "lowexp_n": 2000,
+  "n_each": 2000
+ },
+ "paper": "2612.42603",
+ "parity_digest_2000": "3f3470a2097b4d1a",
+ "sweep": {
+  "cases": 10000,
+  "high_fault": {
+   "aud_a": 0.065508,
+   "aud_u": 0.069589,
+   "n": 5176,
+   "naive_a": 0.196991,
+   "naive_u": 0.365102
+  },
+  "label_accuracy": 1.0,
+  "labels": 2910000
+ },
+ "sweep_digest": "83b79c214b0b242d"
+}
