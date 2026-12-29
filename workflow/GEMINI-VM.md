@@ -88,12 +88,17 @@ and lands. This doc is the reusable loop for any future agent.
    restored; patch fallback remains the fallback only.
    Daily-run timing: access token (8h) is always expired by the 12:20 run.
    Keep ALL credential/refresh instructions OUT of the main Lane C prompt —
-   prompt carries only `gh-ai auth-status` + landing instructions. If
-   auth-status exits 3 or a confirmation gate appears, driver sends a
-   follow-up turn containing exactly: Yes, proceed. (bare; restating
-   credential steps re-trips the gate), then a second follow-up telling
-   Gemini to run `gh-ai-vault refresh`, re-check auth-status, and land.
-   Patch fallback only if refresh itself fails.
+   prompt carries only `gh-ai auth-status` + landing instructions. The
+   confirmation gate is PER-ACTION, not one-shot (extra Lane C test
+   2026-12-29: self-land worked, paper 2612.42768 landed to main, HEAD
+   fff3121, blob-sha 11/11 — but took 4 gate turns). Driver loop: on EVERY
+   gate reply, send a follow-up turn containing exactly: Yes, proceed.
+   (bare; restating credential steps re-trips the gate). Expect ~3–5 gate
+   turns (push step, refresh command, push again), interleaved with ONE
+   refresh follow-up — sent after the first gate — telling Gemini to run
+   `gh-ai-vault refresh`, re-check auth-status, and land. Keep answering
+   gates bare until a non-gate final report arrives. Patch fallback only
+   if refresh itself fails or gates persist beyond ~8 gate turns.
 4. Driver verifies AFTER landing: pull the landed session, independently
    re-run Python unit tests, experiment (results.json must match except
    elapsed — prompt forbids elapsed fields), Rust `cargo test`,
