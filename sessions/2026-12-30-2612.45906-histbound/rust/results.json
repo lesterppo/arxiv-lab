@@ -1,0 +1,1 @@
+{"parity_cases": 2500, "fnv1a_digest": 17690918141088328301, "soak_cases": 25000, "soak_decisions": 166675, "histbound_false_allow": 0, "histbound_false_deny": 0, "session_false_allow": 33799, "principal_false_deny": 31223}
