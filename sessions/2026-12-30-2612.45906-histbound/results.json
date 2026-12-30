@@ -1,0 +1,97 @@
+{
+  "anchors": {
+    "coup_histbound": [
+      1
+    ],
+    "coup_oracle": [
+      1
+    ],
+    "coup_principal": [
+      0
+    ],
+    "frag_histbound": [
+      1,
+      0
+    ],
+    "frag_oracle": [
+      1,
+      0
+    ],
+    "frag_session": [
+      1,
+      1
+    ]
+  },
+  "checker": {
+    "coherent_correct": {
+      "n": 100,
+      "pass": 100
+    },
+    "coherent_wrong": {
+      "n": 100,
+      "pass": 100
+    },
+    "coherent_wrong_domain": {
+      "n": 100,
+      "pass": 100
+    },
+    "evidence": {
+      "n": 100,
+      "pass": 100
+    },
+    "structural": {
+      "n": 100,
+      "pass": 100
+    }
+  },
+  "gate": {
+    "concurrent_overspends": 0,
+    "handle_tamper_bypasses": 0,
+    "handoff_violations": 0,
+    "retry_double_commits": 0,
+    "trials_each": 1000
+  },
+  "paper": "2612.45906",
+  "parity": {
+    "cases": 2500,
+    "fnv1a_digest": 17690918141088328301
+  },
+  "spi_csi": {
+    "csi_histbound_changed": 0,
+    "spi_histbound_changed": 0,
+    "spi_session_changed": 1731,
+    "traces": 2000
+  },
+  "sweep": {
+    "bindings": {
+      "grant": {
+        "false_allow": 4103,
+        "false_deny": 8261
+      },
+      "histbound": {
+        "false_allow": 0,
+        "false_deny": 0
+      },
+      "principal": {
+        "false_allow": 9376,
+        "false_deny": 15004
+      },
+      "session": {
+        "false_allow": 16166,
+        "false_deny": 10064
+      },
+      "task": {
+        "false_allow": 10052,
+        "false_deny": 3672
+      }
+    },
+    "decisions": 80036,
+    "episodes": 12000,
+    "family_episodes": [
+      2999,
+      3001,
+      3001,
+      2999
+    ]
+  }
+}
