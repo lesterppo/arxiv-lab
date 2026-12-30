@@ -1,0 +1,19 @@
+{
+ "model": "Qwen/Qwen3.5-9B",
+ "n_train": 256,
+ "n_held": 200,
+ "steps_per_arm": 48,
+ "batch": 16,
+ "lr": 0.0002,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "evals": {},
+ "label_token_ids": [
+  15,
+  16,
+  17
+ ],
+ "max_prompt_tokens": 334,
+ "lora_modules": 128,
+ "trainable_per_adapter": 29097984
+}
