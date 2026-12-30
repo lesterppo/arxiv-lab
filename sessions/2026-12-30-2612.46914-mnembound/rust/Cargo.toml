@@ -1,0 +1,5 @@
+[package]
+name = "mnembound"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of MnemBound (arXiv:2612.46914) boundary-integrity verifiers"
