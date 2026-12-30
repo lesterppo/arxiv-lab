@@ -1,0 +1,14 @@
+{
+  "session": "train-1230-0432",
+  "account": "ppoppo205",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DIED",
+  "downloaded": [
+    "orbittune_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-use1c0-8csfkdeo4iut",
+  "pid": "713",
+  "log_tail": "he optimized kernel.\n[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n[W1230 04:38:46.190003916 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5309988864 bytes (free: 3298623488, total: 15637086208).\n[W1230 04:39:00.268847460 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 10617880576 bytes (free: 2034040832, total: 15637086208).\n[W1230 04:39:10.815278836 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 10617880576 bytes (free: 2210201600, total: 15637086208).\nTraceback (most recent call last):\n  File \"/content/colab_orbittune.py\", line 358, in <module>\n    main()\n    ~~~~^^\n  File \"/content/colab_orbittune.py\", line 276, in main\n    evaluate(\"base\")\n    ~~~~~~~~^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/content/colab_orbittune.py\", line 253, in evaluate\n    ll = label_logits(prompts)\n  File \"/content/colab_orbittune.py\", line 191, in label_logits\n    logits = model(input_ids=ids, attention_mask=attn).logits.float()\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 9.89 GiB. GPU 0 has a total capacity of 14.56 GiB of which 2.06 GiB is free. Including non-PyTorch memory, this process has 12.50 GiB memory in use. Of the allocated memory 12.29 GiB is allocated by PyTorch, and 88.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"
+}
