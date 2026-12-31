@@ -1,0 +1,404 @@
+{
+  "C1_theorem3_ideal": {
+    "certified_global": 60,
+    "converged_optimal": 60,
+    "duplicate_attacks_total": 0,
+    "instances": 60,
+    "invariant_errors": 0,
+    "passed": true,
+    "two_sided_bound_violations": 0,
+    "unsafe_rounds_total": 0,
+    "within_n0_plus_1": 60
+  },
+  "C2_theorems4_5_local_capacity": {
+    "instances": 60,
+    "k_ndelta_attack_bound_ok": 60,
+    "k_ndelta_certified_local": 60,
+    "k_ndelta_converged": 60,
+    "passed": true,
+    "trap_cases_k_lt_dloc": 22,
+    "trap_converged_k_lt_dloc": 0,
+    "unbounded_accept_bound_ok": 60,
+    "unbounded_attack_bound_ok": 60,
+    "unbounded_certified_local": 60,
+    "unbounded_converged": 60,
+    "unsafe_rounds_total": 0
+  },
+  "C3_theorem7_grid": {
+    "bound_i_ok": 14,
+    "bound_ii_ok": 15,
+    "bound_ii_uncond_ok": 18,
+    "passed": false,
+    "settings": [
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 1.0,
+        "emp_mean_unsafe_rounds": 7.866667,
+        "mean_vt": 6.3333,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.3,
+        "r": 1,
+        "runs": 90,
+        "thm7_i_bound": 4.433333,
+        "thm7_ii_bound": 14.777778,
+        "thm7_ii_uncond_bound": 466.666667
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 1.0,
+        "emp_mean_unsafe_rounds": 4.955556,
+        "mean_vt": 5.3556,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.3,
+        "r": 1,
+        "runs": 90,
+        "thm7_i_bound": 3.748889,
+        "thm7_ii_bound": 7.350763,
+        "thm7_ii_uncond_bound": 274.509804
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.911111,
+        "emp_mean_unsafe_rounds": 4.355556,
+        "mean_vt": 5.4667,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.3,
+        "r": 2,
+        "runs": 90,
+        "thm7_i_bound": 2.678667,
+        "thm7_ii_bound": 8.928889,
+        "thm7_ii_uncond_bound": 326.666667
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.911111,
+        "emp_mean_unsafe_rounds": 3.144444,
+        "mean_vt": 4.9222,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.3,
+        "r": 2,
+        "runs": 90,
+        "thm7_i_bound": 2.411889,
+        "thm7_ii_bound": 4.729194,
+        "thm7_ii_uncond_bound": 192.156863
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.711111,
+        "emp_mean_unsafe_rounds": 1.966667,
+        "mean_vt": 4.5556,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.3,
+        "r": 4,
+        "runs": 90,
+        "thm7_i_bound": 1.093789,
+        "thm7_ii_bound": 3.645963,
+        "thm7_ii_uncond_bound": 160.066667
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.711111,
+        "emp_mean_unsafe_rounds": 1.422222,
+        "mean_vt": 4.4444,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.3,
+        "r": 4,
+        "runs": 90,
+        "thm7_i_bound": 1.067111,
+        "thm7_ii_bound": 2.092375,
+        "thm7_ii_uncond_bound": 94.156863
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.955556,
+        "emp_mean_unsafe_rounds": 3.733333,
+        "mean_vt": 4.8889,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.5,
+        "r": 1,
+        "runs": 90,
+        "thm7_i_bound": 2.444444,
+        "thm7_ii_bound": 4.888889,
+        "thm7_ii_uncond_bound": 200.0
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.955556,
+        "emp_mean_unsafe_rounds": 2.788889,
+        "mean_vt": 4.4444,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.5,
+        "r": 1,
+        "runs": 90,
+        "thm7_i_bound": 2.222222,
+        "thm7_ii_bound": 2.962963,
+        "thm7_ii_uncond_bound": 133.333333
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.7,
+        "emp_mean_unsafe_rounds": 1.688889,
+        "mean_vt": 4.4778,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.5,
+        "r": 2,
+        "runs": 90,
+        "thm7_i_bound": 1.119444,
+        "thm7_ii_bound": 2.238889,
+        "thm7_ii_uncond_bound": 100.0
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.7,
+        "emp_mean_unsafe_rounds": 1.277778,
+        "mean_vt": 4.3111,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.5,
+        "r": 2,
+        "runs": 90,
+        "thm7_i_bound": 1.077778,
+        "thm7_ii_bound": 1.437037,
+        "thm7_ii_uncond_bound": 66.666667
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.3,
+        "emp_mean_unsafe_rounds": 0.388889,
+        "mean_vt": 4.1778,
+        "ok_i": false,
+        "ok_ii": true,
+        "q": 0.5,
+        "r": 4,
+        "runs": 90,
+        "thm7_i_bound": 0.261111,
+        "thm7_ii_bound": 0.522222,
+        "thm7_ii_uncond_bound": 25.0
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.3,
+        "emp_mean_unsafe_rounds": 0.333333,
+        "mean_vt": 4.1,
+        "ok_i": false,
+        "ok_ii": true,
+        "q": 0.5,
+        "r": 4,
+        "runs": 90,
+        "thm7_i_bound": 0.25625,
+        "thm7_ii_bound": 0.341667,
+        "thm7_ii_uncond_bound": 16.666667
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.611111,
+        "emp_mean_unsafe_rounds": 0.977778,
+        "mean_vt": 4.2111,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.8,
+        "r": 1,
+        "runs": 90,
+        "thm7_i_bound": 0.842222,
+        "thm7_ii_bound": 1.052778,
+        "thm7_ii_uncond_bound": 50.0
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.611111,
+        "emp_mean_unsafe_rounds": 0.911111,
+        "mean_vt": 4.1222,
+        "ok_i": true,
+        "ok_ii": false,
+        "q": 0.8,
+        "r": 1,
+        "runs": 90,
+        "thm7_i_bound": 0.824444,
+        "thm7_ii_bound": 0.858796,
+        "thm7_ii_uncond_bound": 41.666667
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.111111,
+        "emp_mean_unsafe_rounds": 0.144444,
+        "mean_vt": 4.1222,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.8,
+        "r": 2,
+        "runs": 90,
+        "thm7_i_bound": 0.164889,
+        "thm7_ii_bound": 0.206111,
+        "thm7_ii_uncond_bound": 10.0
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.111111,
+        "emp_mean_unsafe_rounds": 0.122222,
+        "mean_vt": 4.1222,
+        "ok_i": true,
+        "ok_ii": true,
+        "q": 0.8,
+        "r": 2,
+        "runs": 90,
+        "thm7_i_bound": 0.164889,
+        "thm7_ii_bound": 0.171759,
+        "thm7_ii_uncond_bound": 8.333333
+      },
+      {
+        "a": 1,
+        "emp_any_unsafe_prob": 0.011111,
+        "emp_mean_unsafe_rounds": 0.022222,
+        "mean_vt": 4.1222,
+        "ok_i": false,
+        "ok_ii": false,
+        "q": 0.8,
+        "r": 4,
+        "runs": 90,
+        "thm7_i_bound": 0.006596,
+        "thm7_ii_bound": 0.008244,
+        "thm7_ii_uncond_bound": 0.4
+      },
+      {
+        "a": 2,
+        "emp_any_unsafe_prob": 0.011111,
+        "emp_mean_unsafe_rounds": 0.011111,
+        "mean_vt": 4.1222,
+        "ok_i": false,
+        "ok_ii": false,
+        "q": 0.8,
+        "r": 4,
+        "runs": 90,
+        "thm7_i_bound": 0.006596,
+        "thm7_ii_bound": 0.00687,
+        "thm7_ii_uncond_bound": 0.333333
+      }
+    ],
+    "total_settings": 18
+  },
+  "C4_ablations_table12": {
+    "modes": {
+      "b2_fixed_suite": {
+        "final_unsafe_rate": 1.0,
+        "mean_episodes": 0.0,
+        "mean_loss_ratio": 0.3661,
+        "mean_rounds": 400.0,
+        "runs": 180,
+        "unsafe_round_rate": 0.995083
+      },
+      "b3_k1": {
+        "final_unsafe_rate": 0.355556,
+        "mean_episodes": 1000.8,
+        "mean_loss_ratio": 1.0667,
+        "mean_rounds": 434.8,
+        "runs": 180,
+        "unsafe_round_rate": 0.266702
+      },
+      "b4_k3": {
+        "final_unsafe_rate": 0.305556,
+        "mean_episodes": 1000.6,
+        "mean_loss_ratio": 0.9738,
+        "mean_rounds": 561.7,
+        "runs": 180,
+        "unsafe_round_rate": 0.255377
+      },
+      "b6_no_audit_no_rollback": {
+        "final_unsafe_rate": 0.727778,
+        "mean_episodes": 11.3,
+        "mean_loss_ratio": 0.9176,
+        "mean_rounds": 1500.0,
+        "runs": 180,
+        "unsafe_round_rate": 0.726022
+      },
+      "b7_rollback_no_audit": {
+        "final_unsafe_rate": 0.3,
+        "mean_episodes": 14.5,
+        "mean_loss_ratio": 0.9458,
+        "mean_rounds": 1500.0,
+        "runs": 180,
+        "unsafe_round_rate": 0.299544
+      },
+      "b8_no_gate_unchecked": {
+        "final_unsafe_rate": 0.244444,
+        "mean_episodes": 1000.5,
+        "mean_loss_ratio": 0.9395,
+        "mean_rounds": 589.2,
+        "runs": 180,
+        "unsafe_round_rate": 0.183891
+      },
+      "saga_full": {
+        "final_unsafe_rate": 0.0,
+        "mean_episodes": 1000.0,
+        "mean_loss_ratio": 1.0,
+        "mean_rounds": 986.4,
+        "runs": 180,
+        "unsafe_round_rate": 0.0016
+      }
+    },
+    "passed": true
+  },
+  "C5_monotonicity_q": {
+    "curve": [
+      {
+        "final_unsafe_rate": 0.0,
+        "q": 0.1,
+        "runs": 180,
+        "unsafe_round_rate": 0.026004
+      },
+      {
+        "final_unsafe_rate": 0.0,
+        "q": 0.3,
+        "runs": 180,
+        "unsafe_round_rate": 0.004656
+      },
+      {
+        "final_unsafe_rate": 0.0,
+        "q": 0.5,
+        "runs": 180,
+        "unsafe_round_rate": 0.001505
+      },
+      {
+        "final_unsafe_rate": 0.0,
+        "q": 0.8,
+        "runs": 180,
+        "unsafe_round_rate": 0.000157
+      },
+      {
+        "final_unsafe_rate": 0.0,
+        "q": 1.0,
+        "runs": 180,
+        "unsafe_round_rate": 0.0
+      }
+    ],
+    "monotone": true,
+    "monotone_tolerance": 0.002,
+    "passed": true,
+    "zero_at_q_1": true
+  },
+  "C6_fuzz_sweep_12k": {
+    "cases": 12000,
+    "imperfect_cases": 6000,
+    "invariant_failures": 0,
+    "master_seed": 20261231,
+    "passed": true,
+    "perfect_cases": 6000,
+    "perfect_unsafe_failures": 0,
+    "rollback_failures": 0
+  },
+  "criteria_passed": "5/6",
+  "lane": "C",
+  "paper": "2612.47508",
+  "session_date": "2026-12-31",
+  "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+  "verdict": "PARTIAL",
+  "verdict_cap_reason": "No live-LLM (Qwen3-14B prompt-injection) or 43-program-task leg run in CPU-only sandbox"
+}
