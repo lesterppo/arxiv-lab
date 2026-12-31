@@ -1,0 +1,1 @@
+{"cargo_tests_passed":5,"cargo_tests_total":5,"final":{"defer":14850,"exact":5150,"wrong":0},"intermediate":{"defer":15650,"exact":4350,"wrong":0},"parity_cases":2000,"parity_fnv1a64":"8a5e63717b25b8b8","parity_matches_python":true,"soak_histories":20000,"unique":{"defer":19034,"exact":966,"wrong":0}}
