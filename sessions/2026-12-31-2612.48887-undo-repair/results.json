@@ -1,0 +1,86 @@
+{
+  "adversarial": {
+    "ambiguous_chain_no_erasure": {
+      "cases": 50,
+      "deferred": 50
+    },
+    "conflicting_example": {
+      "cases": 50,
+      "deferred": 50,
+      "empty_candidate_set": 50
+    },
+    "depends_on_undone_cell_pinned": {
+      "cases": 50,
+      "exact": 50
+    },
+    "divergent_add_vs_assign": {
+      "cases": 50,
+      "deferred": 50
+    },
+    "erasure_by_overwrite": {
+      "cases": 50,
+      "final_exact": 50,
+      "intermediate_deferred": 50
+    },
+    "invisible_ceil_unchanged": {
+      "cases": 50,
+      "coverage_miss": 50,
+      "deferred": 50
+    },
+    "undefined_branch": {
+      "cases": 50,
+      "deferred": 50
+    }
+  },
+  "arms": {
+    "final": {
+      "defer": 14850,
+      "exact": 5150,
+      "wrong": 0
+    },
+    "final_no_example": {
+      "defer": 18767,
+      "exact": 1233,
+      "wrong": 0
+    },
+    "final_omit_copy_floor": {
+      "defer": 16970,
+      "exact": 2989,
+      "wrong": 41
+    },
+    "intermediate": {
+      "defer": 15650,
+      "exact": 4350,
+      "wrong": 0
+    },
+    "unique": {
+      "defer": 19034,
+      "exact": 966,
+      "wrong": 0
+    }
+  },
+  "coverage": {
+    "covered": 59915,
+    "total_later_edits": 59915
+  },
+  "criteria": {
+    "C1_soundness_coverage": true,
+    "C2_gain_over_unique": true,
+    "C3_ordering_erasure": true,
+    "C4_signoff_value": true,
+    "C5_deferral_discipline": true,
+    "C6_false_agreement_ablation": true
+  },
+  "criteria_passed": 6,
+  "criteria_total": 6,
+  "erasure_gains_final_over_intermediate": 800,
+  "lane": "A",
+  "mean_candidates_with_example": 3.961813,
+  "mean_candidates_without_example": 6.02128,
+  "n_histories": 20000,
+  "paper": "2612.48887",
+  "parity_cases": 2000,
+  "parity_fnv1a64": "8a5e63717b25b8b8",
+  "seed": 20261231,
+  "truth_undefined": 449
+}
