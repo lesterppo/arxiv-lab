@@ -1,0 +1,153 @@
+{
+  "arxiv": "2612.47799",
+  "c1_exhaustive_n_le_3": {
+    "mismatches": 0,
+    "pairs": 5224620,
+    "per_n": {
+      "1": {
+        "belief_sets": 3,
+        "pairs": 120,
+        "plans": 40
+      },
+      "2": {
+        "belief_sets": 15,
+        "pairs": 12300,
+        "plans": 820
+      },
+      "3": {
+        "belief_sets": 255,
+        "pairs": 5212200,
+        "plans": 20440
+      }
+    }
+  },
+  "c2_exhaustive_n4": {
+    "belief_sets": 65535,
+    "lh_classes": 81,
+    "mismatches": 0,
+    "pairs": 435349005,
+    "plans": 6643
+  },
+  "c3_lh_collapse": {
+    "expected_3_pow_n": {
+      "1": 3,
+      "2": 9,
+      "3": 27,
+      "4": 81,
+      "5": 243
+    },
+    "interval_pair_counts": {
+      "1": 3,
+      "2": 9,
+      "3": 27,
+      "4": 81,
+      "5": 243
+    },
+    "n3_groups": 27,
+    "n3_multi_member_groups": 7,
+    "n3_plans_checked": 757,
+    "n4_belief_sets": 65535,
+    "n4_distinct_lh": 81,
+    "plan_set_disagreements": 0
+  },
+  "c4_necessity": {
+    "GU_valid_anywhere": false,
+    "UGU_valid_anywhere": false,
+    "UU_valid_anywhere": false,
+    "ever_valid_shapes": [
+      "G",
+      "GG",
+      "GGG",
+      "GGGG",
+      "U",
+      "UG",
+      "UGG",
+      "UGGG",
+      "eps"
+    ],
+    "mismatches": 0,
+    "projection_strings": 31,
+    "witnesses": {
+      "H_only": {
+        "lh1": [
+          0,
+          0
+        ],
+        "lh2": [
+          0,
+          1
+        ],
+        "u_plan_valid": [
+          true,
+          false
+        ]
+      },
+      "L_only": {
+        "empty_plan_valid": [
+          true,
+          false
+        ],
+        "lh1": [
+          3,
+          3
+        ],
+        "lh2": [
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "c5_solver_and_prop1": {
+    "disagreements": 0,
+    "instances": 2200,
+    "prop1": {
+      "full_brute_plan_depth4": null,
+      "full_lh_plan": null,
+      "has_a_false_branch": [
+        0
+      ],
+      "has_a_true_branch": [
+        1
+      ],
+      "pairs": {
+        "drop_0": {
+          "brute_plan": [
+            0
+          ],
+          "lh_plan": [
+            0
+          ]
+        },
+        "drop_1": {
+          "brute_plan": [
+            1
+          ],
+          "lh_plan": [
+            1
+          ]
+        },
+        "drop_2": {
+          "brute_plan": [
+            2
+          ],
+          "lh_plan": [
+            2
+          ]
+        }
+      }
+    },
+    "solvable": 772
+  },
+  "c6_randomized": {
+    "cases": 20000,
+    "mismatches": 0,
+    "valid_plans": 34
+  },
+  "lane": "B",
+  "parity": {
+    "cases": 2500,
+    "fnv1a64_digest": "70e2115f588ce7dc",
+    "mismatches": 0
+  }
+}
