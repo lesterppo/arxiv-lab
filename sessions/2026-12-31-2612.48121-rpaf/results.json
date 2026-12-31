@@ -1,0 +1,72 @@
+{
+ "paper": "2612.48121",
+ "track": "training",
+ "date": "2026-12-31",
+ "account": "cyc236es",
+ "model_actual": "Qwen/Qwen3.5-4B",
+ "model_attempted_first": "Qwen/Qwen3.5-9B",
+ "n_train": 384,
+ "n_held": 192,
+ "epochs": 2,
+ "batch": 8,
+ "teacher": {
+  "arm": "rf",
+  "gate_rate": 1.0,
+  "mean_conf": 1.0
+ },
+ "evals": {
+  "base": {
+   "n": 192,
+   "acc": 0.276,
+   "nll": 1.4262,
+   "mean_conf": 0.3888,
+   "top1_in_labelset": 0.0,
+   "tokens_to_decision": 0
+  },
+  "rf_decode": {
+   "n": 128,
+   "acc": 1.0,
+   "parsed_rate": 1.0,
+   "mean_tokens_to_decision": 59.81
+  },
+  "af": {
+   "n": 192,
+   "acc": 0.2552,
+   "nll": 1.387,
+   "mean_conf": 0.2572,
+   "top1_in_labelset": 1.0,
+   "tokens_to_decision": 0
+  },
+  "ao": {
+   "n": 192,
+   "acc": 0.25,
+   "nll": 1.3931,
+   "mean_conf": 0.2705,
+   "top1_in_labelset": 1.0,
+   "tokens_to_decision": 0
+  },
+  "rpaf": {
+   "n": 192,
+   "acc": 0.25,
+   "nll": 1.3929,
+   "mean_conf": 0.2815,
+   "top1_in_labelset": 1.0,
+   "tokens_to_decision": 0
+  }
+ },
+ "criteria": {
+  "C1_discrimination": true,
+  "C2_rpaf_gain": false,
+  "C3_vs_reasoning_first": false,
+  "C4_vs_answer_only": true,
+  "C5_psi": false
+ },
+ "verdict": "NEGATIVE",
+ "peak_vram_gb": 6.12,
+ "attempts": [
+  "9B n768 b4 self-stop pace",
+  "9B n384 b4 self-stop pace",
+  "9B n256 b8 CUDA OOM",
+  "4B n384 b8 DONE (automatic fallback)"
+ ]
+}
