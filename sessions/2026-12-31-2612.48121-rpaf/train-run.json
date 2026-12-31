@@ -1,0 +1,15 @@
+{
+  "session": "train-1231-0543",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DONE",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-31-2612.48121-rpaf/rpaf_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2026-12-31-2612.48121-rpaf/rpaf_results.json"
+  ],
+  "pid": "1137",
+  "watch_only": true,
+  "endpoint": "gpu-t4-s-ft-usw4a1-3c78muc8utmd8",
+  "log_tail": "_decision\": 59.81}\nTEACHER {\"arm\": \"rf\", \"gate_rate\": 1.0, \"mean_conf\": 1.0}\n[W1231 06:23:33.472815347 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 503316480 bytes (free: 406650880, total: 15637086208).\nTRAIN af step 48/96 loss 0.0394\nTRAIN af step 96/96 loss 0.0227\nTRAIN af done loss_first24=0.0557 loss_last24=0.0224\nEVAL af psi {\"n\": 192, \"acc\": 0.2552, \"nll\": 1.387, \"mean_conf\": 0.2572, \"top1_in_labelset\": 1.0, \"tokens_to_decision\": 0}\nTRAIN ao step 48/96 loss 0.8795\nTRAIN ao step 96/96 loss 0.7003\nTRAIN ao done loss_first24=1.0459 loss_last24=0.6924\nEVAL ao psi {\"n\": 192, \"acc\": 0.25, \"nll\": 1.3931, \"mean_conf\": 0.2705, \"top1_in_labelset\": 1.0, \"tokens_to_decision\": 0}\nTRAIN rpaf step 48/96 loss 1.7181\nTRAIN rpaf step 96/96 loss 1.4331\nTRAIN rpaf done loss_first24=1.9546 loss_last24=1.4138\nEVAL rpaf psi {\"n\": 192, \"acc\": 0.25, \"nll\": 1.3929, \"mean_conf\": 0.2815, \"top1_in_labelset\": 1.0, \"tokens_to_decision\": 0}\nCRITERIA {\"C1_discrimination\": true, \"C2_rpaf_gain\": false, \"C3_vs_reasoning_first\": false, \"C4_vs_answer_only\": true, \"C5_psi\": false}\nSUMMARY {\"model\": \"Qwen/Qwen3.5-4B\", \"teacher\": {\"arm\": \"rf\", \"gate_rate\": 1.0, \"mean_conf\": 1.0}, \"evals\": {\"base\": {\"n\": 192, \"acc\": 0.276, \"nll\": 1.4262, \"mean_conf\": 0.3888, \"top1_in_labelset\": 0.0, \"tokens_to_decision\": 0}, \"rf_decode\": {\"n\": 128, \"acc\": 1.0, \"parsed_rate\": 1.0, \"mean_tokens_to_decision\": 59.81}, \"af\": {\"n\": 192, \"acc\": 0.2552, \"nll\": 1.387, \"mean_conf\": 0.2572, \"top1_in_labelset\": 1.0, \"tokens_to_decision\": 0}, \"ao\": {\"n\": 192, \"acc\": 0.25, \"nll\": 1.3931, \"mean_conf\": 0.2705, \"top1_in_labelset\": 1.0, \"tokens_to_decision\": 0}, \"rpaf\": {\"n\": 192, \"acc\": 0.25, \"nll\": 1.3929, \"mean_conf\": 0.2815, \"top1_in_labelset\": 1.0, \"tokens_to_decision\": 0}}, \"criteria\": {\"C1_discrimination\": true, \"C2_rpaf_gain\": false, \"C3_vs_reasoning_first\": false, \"C4_vs_answer_only\": true, \"C5_psi\": false}, \"driver_verdict\": \"NEGATIVE\", \"peak_vram_gb\": 6.12}\nTRAIN_DONE\n"
+}
