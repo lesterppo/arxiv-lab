@@ -1,0 +1,12 @@
+{
+  "arxiv": "2612.47799",
+  "exhaustive_mismatches": 0,
+  "exhaustive_pairs_n_le_3": 5224620,
+  "parity_cases": 2500,
+  "parity_digest": "70e2115f588ce7dc",
+  "parity_digest_matches_python": true,
+  "parity_mismatches": 0,
+  "soak_cases": 30000,
+  "soak_mismatches": 0,
+  "soak_valid_plans": 28
+}
