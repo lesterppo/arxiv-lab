@@ -1,0 +1,7 @@
+[package]
+name = "memory_instability"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of arXiv:2612.49782 repeat-controlled decision instability and category-adjusted hypergeometric convolution estimators."
+
+[dependencies]
