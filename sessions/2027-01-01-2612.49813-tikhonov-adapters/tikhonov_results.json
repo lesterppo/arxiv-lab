@@ -1,0 +1,141 @@
+{
+ "paper": "2612.49813",
+ "model": "Qwen/Qwen3.5-9B",
+ "n_ent": 256,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "epochs": 2,
+ "batch_lora": 8,
+ "lr": 0.0002,
+ "evals": {
+  "teacher": {
+   "n": 256,
+   "acc": 1.0,
+   "nll": 2.3049,
+   "kl_teacher": ""
+  },
+  "base": {
+   "n": 256,
+   "acc": 0.043,
+   "nll": 9.3421,
+   "kl_teacher": 1.8907
+  },
+  "ridge75": {
+   "n": 256,
+   "acc": 0.1211,
+   "nll": 8.8692,
+   "kl_teacher": 1.3784
+  },
+  "ridge_last": {
+   "n": 256,
+   "acc": 0.2227,
+   "nll": 9.3673,
+   "kl_teacher": 1.8614
+  },
+  "ridge_both": {
+   "n": 256,
+   "acc": 0.2578,
+   "nll": 10.5423,
+   "kl_teacher": 2.3236
+  },
+  "ridge64": {
+   "n": 256,
+   "acc": 0.082,
+   "nll": 8.9465,
+   "kl_teacher": 1.4401
+  },
+  "ridge_quarter": {
+   "n": 256,
+   "acc": 0.0859,
+   "nll": 8.9484,
+   "kl_teacher": 1.4194
+  },
+  "base_unseen": {
+   "n": 64,
+   "acc": 0.1406,
+   "nll": 9.2012,
+   "kl_teacher": 2.578
+  },
+  "ridge75_unseen": {
+   "n": 64,
+   "acc": 0.0625,
+   "nll": 9.2551,
+   "kl_teacher": 2.3456
+  },
+  "lora": {
+   "n": 256,
+   "acc": 0.2617,
+   "nll": 2.4017,
+   "kl_teacher": 11.7669
+  },
+  "lora_unseen": {
+   "n": 64,
+   "acc": 0.0938,
+   "nll": 2.9069,
+   "kl_teacher": 12.0551
+  }
+ },
+ "arms": {
+  "ridge_layer23": {
+   "alpha": 0.1,
+   "lambda": 1561.069140625,
+   "val_mse": 0.1109,
+   "val_mse_identity": 1.693,
+   "rows": 10108,
+   "d": 4096
+  },
+  "ridge_layer31": {
+   "alpha": 0.1,
+   "lambda": 10350.2,
+   "val_mse": 1.3001,
+   "val_mse_identity": 13.9025,
+   "rows": 10108,
+   "d": 4096
+  },
+  "ridge": {
+   "fit_time_s": 384.3,
+   "collect_s": 380.4,
+   "solve_s": 3.9,
+   "peak_gb": 8.978,
+   "incr_gb": 1.214
+  },
+  "lora": {
+   "fit_time_s": 602.2,
+   "steps": 128,
+   "loss_first16": 2.4144,
+   "loss_last16": 1.247,
+   "peak_gb": 8.732,
+   "incr_gb": 0.648
+  }
+ },
+ "n_layers": 32,
+ "layer_75": 23,
+ "layer_last": 31,
+ "lora_modules": 128,
+ "lora_trainable": 29097984,
+ "max_teacher_tokens": 91,
+ "max_student_tokens": 22,
+ "spectral_coverage_L75": {
+  "full": {
+   "eff_rank": 30.2,
+   "top64_var_frac": 0.9455,
+   "rows": 10108
+  },
+  "quarter": {
+   "eff_rank": 29.4,
+   "top64_var_frac": 0.9484,
+   "rows": 2527
+  }
+ },
+ "recovery_fraction_ridge75": 0.0672,
+ "recovery_fraction_quarter": 0.0559,
+ "criteria": {
+  "valid_task": true,
+  "C1_recovery": false,
+  "C2_vs_lora": true,
+  "C3_memory": false,
+  "C4_speed": false,
+  "C5_quarter_retention": true
+ },
+ "driver_verdict": "NEGATIVE"
+}
