@@ -1,0 +1,9 @@
+{
+  "constructed_ok": 41,
+  "constructed_variants": 41,
+  "parity_cases": 2500,
+  "parity_digest": "b9c39cf108508f7f",
+  "soak_cases": 25000,
+  "soak_categories": [9468, 874, 1947, 3382, 2346, 6983],
+  "soak_mismatches": 0
+}
