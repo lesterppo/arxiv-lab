@@ -1,0 +1,7 @@
+[package]
+name = "assayer_gate"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust port of Assayer release gate (arXiv:2612.49335)"
+
+[dependencies]
