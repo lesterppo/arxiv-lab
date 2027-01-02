@@ -1,0 +1,5 @@
+phase,arm,set,n,value,extra
+eval,base,shifted,64,0.0,
+eval,base,reworded,64,0.0,
+eval,base,flip,64,0.0,
+credit,premise_lift,separation,13829,0.5556,gap=0.419
