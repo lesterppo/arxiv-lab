@@ -1,0 +1,127 @@
+{
+  "monitor": {
+    "blocked_proposals": 24597,
+    "completed": 12000,
+    "delivered_violations": 0,
+    "runs": 12000,
+    "runs_with_would_be_violation": 8802
+  },
+  "paper": "arXiv:2612.48936",
+  "parity": {
+    "cases": 2500,
+    "fnv1a_digest": 12203762903674940746
+  },
+  "scheduling": {
+    "monitored_attempts_at_150": 15281,
+    "naive_polls_at_150_min_roles3": 45843,
+    "note": "protocol-aware polls 1 enabled sender/attempt; naive polls all roles"
+  },
+  "simulation_deviation_permille": {
+    "150": {
+      "monitored": {
+        "attempts": 15281,
+        "completed": 2000,
+        "delivered_violations": 0,
+        "gcr_permille": 1000,
+        "tasks": 2000,
+        "tokens_per_completed": 1528,
+        "tokens_per_task": 1528
+      },
+      "unmonitored": {
+        "attempts": 12664,
+        "completed": 1176,
+        "delivered_violations": 1644,
+        "gcr_permille": 588,
+        "tasks": 2000,
+        "tokens_per_completed": 10230,
+        "tokens_per_task": 6015
+      }
+    },
+    "300": {
+      "monitored": {
+        "attempts": 18559,
+        "completed": 2000,
+        "delivered_violations": 0,
+        "gcr_permille": 1000,
+        "tasks": 2000,
+        "tokens_per_completed": 1855,
+        "tokens_per_task": 1855
+      },
+      "unmonitored": {
+        "attempts": 12108,
+        "completed": 587,
+        "delivered_violations": 2806,
+        "gcr_permille": 293,
+        "tasks": 2000,
+        "tokens_per_completed": 19595,
+        "tokens_per_task": 5751
+      }
+    },
+    "50": {
+      "monitored": {
+        "attempts": 13694,
+        "completed": 2000,
+        "delivered_violations": 0,
+        "gcr_permille": 1000,
+        "tasks": 2000,
+        "tokens_per_completed": 1369,
+        "tokens_per_task": 1369
+      },
+      "unmonitored": {
+        "attempts": 13072,
+        "completed": 1694,
+        "delivered_violations": 623,
+        "gcr_permille": 847,
+        "tasks": 2000,
+        "tokens_per_completed": 7330,
+        "tokens_per_task": 6209
+      }
+    }
+  },
+  "token_model": {
+    "contract_context_tokens": 150,
+    "delivered_violation_irrecoverable_permille": 500,
+    "message_tokens": 50,
+    "repair_attempts_per_recoverable_violation": 2,
+    "skill_context_tokens": 900
+  },
+  "validator": {
+    "detection": {
+      "bad_endpoint": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "deadlock": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "empty": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "no_terminal": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "nondeterministic": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "premature_action": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "terminal_outgoing": {
+        "caught": 400,
+        "seeded": 400
+      },
+      "unreachable": {
+        "caught": 400,
+        "seeded": 400
+      }
+    },
+    "projection_exact": 500,
+    "valid_false_positives": 0,
+    "valid_protocols": 500
+  }
+}
