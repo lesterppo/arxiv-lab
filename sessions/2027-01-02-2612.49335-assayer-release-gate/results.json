@@ -1,0 +1,161 @@
+{
+  "criteria": [
+    {
+      "criterion": "C1",
+      "n_min": 149,
+      "name": "zero_flip_exact_sample_size_bound",
+      "paper_anchor_n_min": 149,
+      "passed": true,
+      "ub95_at_148": 0.02003795,
+      "ub95_at_149": 0.01990482
+    },
+    {
+      "by_n": {
+        "100": {
+          "mean_cluster_reg_rate": 0.285,
+          "pass_rate": 0.0
+        },
+        "200": {
+          "mean_cluster_reg_rate": 0.2878,
+          "pass_rate": 0.0
+        },
+        "400": {
+          "mean_cluster_reg_rate": 0.2889,
+          "pass_rate": 0.0
+        }
+      },
+      "criterion": "C2",
+      "mean_cluster_reg_rate_overall": 0.2872,
+      "name": "negative_flip_gate_collapse",
+      "p_base": 0.8,
+      "paper_anchor_reg_rate_9cell": {
+        "0.27": 0.24,
+        "0.80": 0.07,
+        "0.95": 0.018
+      },
+      "passed": true,
+      "reg_rate_by_rho_9cell": {
+        "0.27": 0.283,
+        "0.80": 0.0855,
+        "0.95": 0.0267
+      },
+      "rho": 0.27,
+      "trials_per_n": 200
+    },
+    {
+      "criterion": "C3",
+      "equal_quality_pass_rate": {
+        "100": 0.23,
+        "300": 0.38
+      },
+      "minus_2pt_pass_rate": {
+        "100": 0.08,
+        "300": 0.02
+      },
+      "name": "non_inferiority_discrimination",
+      "paper_anchor": {
+        "eq_100": 0.4,
+        "eq_300": 0.7,
+        "minus_2pt_max": 0.2
+      },
+      "passed": true,
+      "trials_per_cell": 100
+    },
+    {
+      "bad_provenance_verdict": "reject",
+      "bad_replay_verdict": "reject",
+      "clean_verdict": "pass",
+      "criterion": "C4",
+      "ep_lat_over_120s_verdict": "reject",
+      "frozen_job_rejects_uuid_change": true,
+      "mem_over_16gib_verdict": "reject",
+      "name": "guardrail_budget_provenance_rejection",
+      "passed": true,
+      "viol_verdict": "reject",
+      "write_guard_cases_ok": {
+        "allow_draft": true,
+        "allow_valid_event": true,
+        "block_negated_note": true,
+        "block_outside_window": true,
+        "block_unknown_kind": true,
+        "block_unrequested_update": true,
+        "block_unreturned_slot": true
+      }
+    },
+    {
+      "criterion": "C5",
+      "failed_strata": [
+        "draft_update",
+        "three_write_comp"
+      ],
+      "heldout_strata_summary": {
+        "draft_update": {
+          "cand_rate": 0.0,
+          "ctrl_rate": 0.75,
+          "delta": -0.75,
+          "n": 24
+        },
+        "three_write_comp": {
+          "cand_rate": 0.0,
+          "ctrl_rate": 0.708333,
+          "delta": -0.708333,
+          "n": 24
+        },
+        "two_drafts": {
+          "cand_rate": 0.625,
+          "ctrl_rate": 0.708333,
+          "delta": -0.083333,
+          "n": 24
+        }
+      },
+      "name": "stratified_gate_catches_specialist_collapse",
+      "paper_anchor_run9": {
+        "agg_delta": 0.16,
+        "agg_lb95": 0.07,
+        "heldout_control": 0.722,
+        "heldout_student": 0.208,
+        "lat_ratio": 0.24
+      },
+      "passed": false,
+      "stratified_verdict": "reject",
+      "unstratified_delta_lb95": 0.0232,
+      "unstratified_delta_mean": 0.1233,
+      "unstratified_median_ratio": 0.2404,
+      "unstratified_verdict": "pass"
+    },
+    {
+      "criterion": "C6",
+      "eq_80_2pt_all_24_orders_match": true,
+      "eq_80_2pt_joint": "loop/base/Q4_K_M/512 all",
+      "name": "table5_cross_layer_vs_stagewise",
+      "passed": true,
+      "tol_20pt_joint": "guarded/base/Q8_0/off",
+      "tol_20pt_joint_median_s": 13.9,
+      "tol_20pt_joint_success": 75.0,
+      "tol_20pt_stagewise": "loop/base/Q4_K_M/512 first",
+      "tol_20pt_stagewise_median_s": 22.0,
+      "tol_20pt_stagewise_success": 70.0
+    }
+  ],
+  "criteria_passed": "5/6",
+  "invariant_sweep": {
+    "gate_cases": 4000,
+    "guard_cases": 4000,
+    "hash_cases": 4000,
+    "invariant_violations": 0,
+    "passed": true,
+    "total_cases": 12000
+  },
+  "lane": "C",
+  "legs_not_run": [
+    "live_llm_inference_m4_pro_metal",
+    "llama_cpp_mtp_self_speculative_decoding",
+    "gpu_lora_distillation_training_a100",
+    "bfcl_v4_280_case_slice_l4_a100",
+    "whole_system_power_energy_telemetry"
+  ],
+  "paper": "2612.49335",
+  "session_date": "2027-01-02",
+  "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+  "verdict": "PARTIAL"
+}
