@@ -1,0 +1,15 @@
+{
+  "session": "premise-lift-0102",
+  "account": "cyc236es",
+  "gpu": "T4",
+  "log": "/content/train_run.log",
+  "outcome": "DIED",
+  "downloaded": [
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2027-01-02-2612.51113-premise-lift/premise_lift_metrics.csv",
+    "/home/hatch/workspace/arxiv-lab-build/sessions/2027-01-02-2612.51113-premise-lift/premise_lift_results.json"
+  ],
+  "create_attempts": [],
+  "endpoint": "gpu-t4-s-ft-usw4b0-2h9d99ktzocsz",
+  "pid": "3613",
+  "log_tail": "Process:\\n\\n1.  **Analyze the Request:**\\n    *   Task: Solve a puzzle based on a specific rule.\\n    *   Rule: `score = crates x per-crate + loose']\n[ 1068.9s] credit pass orig+edit on 640 items\n[W102 04:48:02.811585913 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1923088384 bytes (free: 1484587008, total: 15637086208).\n[W102 04:48:06.268755467 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1923088384 bytes (free: 1851588608, total: 15637086208).\n[W102 04:48:06.268939976 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1923088384 bytes (free: 1851588608, total: 15637086208).\nTraceback (most recent call last):\n  File \"/content/colab_premise_lift.py\", line 446, in <module>\n    main()\n    ~~~~^^\n  File \"/content/colab_premise_lift.py\", line 211, in main\n    lp_orig = resp_logps([t[\"prompt\"] for t in train], [t[\"response\"] for t in train])\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/content/colab_premise_lift.py\", line 202, in resp_logps\n    lp = F.log_softmax(logits.float(), dim=-1)\n  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py\", line 2321, in log_softmax\n    ret = input.log_softmax(dim)\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.79 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.72 GiB is free. Including non-PyTorch memory, this process has 12.84 GiB memory in use. Of the allocated memory 11.67 GiB is allocated by PyTorch, and 1.04 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"
+}
