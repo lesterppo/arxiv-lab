@@ -1,0 +1,47 @@
+{
+ "paper": "2612.51113",
+ "model": "Qwen/Qwen3.5-4B",
+ "n_train": 384,
+ "n_eval": 64,
+ "epochs": 2,
+ "batch": 8,
+ "lr": 0.0001,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "seed": 20270102,
+ "evals": {
+  "base": {
+   "shifted": 0.0,
+   "reworded": 0.0,
+   "flip": 0.0,
+   "mean": 0.0
+  }
+ },
+ "credit": {
+  "n_coupled": 9221,
+  "n_boiler": 4608,
+  "mean_delta_coupled": 0.4422272741635211,
+  "mean_delta_boiler": 0.023601231024612288,
+  "auc": 0.5556498945831676,
+  "mean_weight_coupled_proxy": null,
+  "delta_gap": 0.4186260431389088
+ },
+ "neutrality": {},
+ "arms": {},
+ "verdict": "BLOCKED",
+ "attempts": [
+  {
+   "attempt": 1,
+   "model": "Qwen/Qwen3.5-9B",
+   "account": "cyc236es",
+   "outcome": "DIED OOM in credit pass (full-vocab fp32 log_softmax batch16); base eval 0/96 all sets (format floor, 64-token cap)"
+  },
+  {
+   "attempt": 2,
+   "model": "Qwen/Qwen3.5-4B",
+   "account": "cyc236es",
+   "outcome": "DIED OOM in first training arm (no gradient checkpointing; DeltaNet activations); base 0/64 all sets; credit AUC 0.5556 gap 0.4186 nats"
+  }
+ ],
+ "resume_state": "Re-run colab_premise_lift.py (now with gradient_checkpointing_enable+enable_input_require_grads, untested) via colab.py train --account <next rotation> --env MODEL_ID=Qwen/Qwen3.5-4B N_TRAIN=384 N_EVAL=64 (or 9B defaults if budget allows); criteria in PREREG.md unchanged. Consider narrowing coupled-token definition to K-derived numbers only in a NEW prereg (attempt-2 AUC diluted by B/C/D tokens invariant under K edit) - do not change post-hoc for this session."
+}
