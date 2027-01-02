@@ -1,0 +1,17 @@
+{
+  "paper": "arXiv:2612.50002",
+  "parity_cases": 2000,
+  "parity_fnv1a64_digest": "55e97c83c4b4bc76",
+  "symbolic_exhaustive_solved": 256,
+  "symbolic_exhaustive_mean_queries": 8,
+  "symbolic_exhaustive_max_queries": 8,
+  "invariant_sweep_cases": 10000,
+  "invariant_sweep_steps_checked": 80000,
+  "invariant_sweep_violations": 0,
+  "invariant_sweep_stop_mismatches": 0,
+  "invariant_sweep_selector_violations": 0,
+  "invariant_sweep_cases_ending_singleton": 4688,
+  "edge_contradiction_status": "CONTRADICTION",
+  "edge_already_singleton_queries": 0,
+  "edge_indistinguishable_reason": "INDETERMINABLE"
+}
