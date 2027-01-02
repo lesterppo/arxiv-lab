@@ -1,0 +1,103 @@
+{
+  "all_C1_C4_pass": true,
+  "arms": {
+    "random_noisy_stopping": {
+      "budget_hit_rate": 0.0,
+      "correct_guess_rate": 0.2345,
+      "episodes": 2000,
+      "evidence_supported_completion_rate": 0.141,
+      "max_queries": 45,
+      "mean_late_queries": 0.0645,
+      "mean_queries": 8.5425,
+      "median_queries": 7.0,
+      "premature_stop_rate": 0.859
+    },
+    "random_solver_stopping": {
+      "budget_hit_rate": 0.0135,
+      "correct_guess_rate": 0.994,
+      "episodes": 2000,
+      "evidence_supported_completion_rate": 0.9865,
+      "max_queries": 60,
+      "mean_late_queries": 0.0,
+      "mean_queries": 24.247,
+      "median_queries": 22.0,
+      "premature_stop_rate": 0.0
+    },
+    "symbolic_noisy_stopping": {
+      "budget_hit_rate": 0.0,
+      "correct_guess_rate": 0.5295,
+      "episodes": 2000,
+      "evidence_supported_completion_rate": 0.464,
+      "max_queries": 14,
+      "mean_late_queries": 0.1855,
+      "mean_queries": 5.84,
+      "median_queries": 7.0,
+      "premature_stop_rate": 0.536
+    },
+    "symbolic_solver_stopping": {
+      "budget_hit_rate": 0.0,
+      "correct_guess_rate": 1.0,
+      "episodes": 2000,
+      "evidence_supported_completion_rate": 1.0,
+      "max_queries": 8,
+      "mean_late_queries": 0.0,
+      "mean_queries": 8.0,
+      "median_queries": 8.0,
+      "premature_stop_rate": 0.0
+    }
+  },
+  "criteria_C1_C4": {
+    "C1_solver_soundness": true,
+    "C2_stopping_gain": true,
+    "C3_selector_efficiency": true,
+    "C4_edge_cases": true
+  },
+  "edge_cases": {
+    "already_singleton": {
+      "evidence_supported_completion": true,
+      "n_queries": 0,
+      "reason": "SOLVED"
+    },
+    "contradictory_evidence": {
+      "consistent_count": 0,
+      "should_stop": false,
+      "status": "CONTRADICTION"
+    },
+    "indistinguishable_answers": {
+      "random_n_queries_capped": 60,
+      "symbolic_n_queries": 1,
+      "symbolic_reason": "INDETERMINABLE",
+      "symbolic_remaining": [
+        0,
+        1
+      ]
+    }
+  },
+  "invariant_sweep": {
+    "cases": 10000,
+    "cases_ending_singleton": 4688,
+    "selector_violations": 0,
+    "steps_checked": 80000,
+    "stop_iff_singleton_mismatches": 0,
+    "truth_eliminated_or_nonmonotone_violations": 0
+  },
+  "lane": "A",
+  "mean_query_ratio_symbolic_over_random": 0.329938,
+  "paper": "arXiv:2612.50002",
+  "parity": {
+    "cases": 2000,
+    "fnv1a64_digest": "55e97c83c4b4bc76"
+  },
+  "stopping_gain_pp_random_policy": 84.55,
+  "stopping_gain_pp_symbolic_policy": 53.6,
+  "task": {
+    "answer_space": "4 attributes x {0,1,2,3} = 256 codes",
+    "baselines_are_simulations": true,
+    "budget_queries": 60,
+    "episodes_per_arm": 2000,
+    "noisy_stopping_p_early": 0.1,
+    "noisy_stopping_p_late": 0.3,
+    "paired_truths": true,
+    "predicate_pool_size": 65
+  }
+}
