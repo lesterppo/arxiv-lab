@@ -1,0 +1,23 @@
+{
+ "paper": "2612.51113",
+ "model": "Qwen/Qwen3.5-9B",
+ "n_train": 640,
+ "n_eval": 96,
+ "epochs": 2,
+ "batch": 8,
+ "lr": 0.0001,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "seed": 20270102,
+ "evals": {
+  "base": {
+   "shifted": 0.0,
+   "reworded": 0.0,
+   "flip": 0.0,
+   "mean": 0.0
+  }
+ },
+ "credit": {},
+ "neutrality": {},
+ "arms": {}
+}
